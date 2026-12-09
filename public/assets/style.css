@@ -230,3 +230,7 @@ blockquote.story{margin:.8rem 0;padding:.9rem 1.1rem;border:var(--vien) solid va
 .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem;align-items:center}
 .hero img{width:min(260px,70%);margin:0 auto;display:block}
 @media(min-width:720px){.hero{grid-template-columns:1.3fr 1fr}.hero img{width:100%}}
+
+/* Link và URL dài (danh sách nguồn) được ngắt dòng, không làm tràn khổ điện thoại */
+main a,main li,main td,main th{overflow-wrap:anywhere}
+.table-wrap,.tbl{max-width:100%}
