@@ -9,7 +9,7 @@
     ngon.forEach(function (x) { x.classList.toggle('chon', x === g); });
     var d = g.dataset;
     loi.innerHTML = '<span class="so">' + (Number(d.i) + 1) + '</span><b>' + esc(d.tq) + '</b><span>' + esc(d.ten) + ' · ' + esc(d.mo) +
-      ' <a href="' + esc(d.link) + '">Xem bài</a></span>';
+      ' <a href="' + esc(d.link) + '">' + esc(loi.dataset.xem || 'Xem bài') + '</a></span>';
     loi.querySelector('.so').style.setProperty('--m', d.mau);
   }
   if (loi && ngon.length) {

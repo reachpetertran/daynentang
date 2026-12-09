@@ -76,13 +76,42 @@ def figure_block_en(code):
 
 VI_ONLY = ' <span class="vi-only">(Vietnamese)</span>'
 
-# ======================= Trang chủ =======================
+# ======================= Trang chủ (giao diện "Nền", cùng khung với trang chủ tiếng Việt) =======================
+from nen_home import ban_tay, bia
+U28E, U28V = '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/'
+NGON_EN = [  # cùng thứ tự với NGON trong pages.py; chỉ tuần 1 đã có bản tiếng Anh
+ ('Thumb', 'I can do it myself', 'Week 1. Your child does one chosen job alone.', U28E + 'week-1/t1-i-can-do-it-myself/'),
+ ('Index finger', 'See the goal, then go', 'Week 3. Your child sets one small goal and checks it. (Vietnamese)', U28V + 'tuan-3/t3-nhin-dich-roi-di/'),
+ ('Middle finger', 'Important things first', 'Week 5. Big rocks into the box first, paper scraps after. (Vietnamese)', U28V + 'tuan-5/t5-viec-quan-trong-lam-truoc/'),
+ ('Ring finger', 'Listen, understand, have fun together', 'Week 7. Listen to the end, repeat the other person’s idea, then give yours. (Vietnamese)', U28V + 'tuan-7/t7-gay-noi-chuyen/'),
+ ('Little finger', 'Look after my plant', 'Week 9. Sleep, food, movement, calm: look after your body like a plant. (Vietnamese)', U28V + 'tuan-9/t9-cham-cay-cua-minh/'),
+]
+tay_en = ban_tay(NGON_EN, 'The Foundation Hand: tap each finger to see a habit', 'Five fingers, five habits',
+                 'The Foundation Hand of the Family 2–8 course. Tap each finger.', 'See the lesson')
+
+KHOA_EN = [  # tên, số tuần, mô tả, nhóm tuổi, màu, hình, link EN (None = chỉ có tiếng Việt), link VI
+ ('Family 2–8: The Foundation Hand', 12, 'Three sessions a week, 30 minutes each. Self-reliant habits, hands-on science and kind values with things you already have at home. No screens for the child.', '2-8', 'sun', 'tay', U28E, U28V),
+ ('Family 0–2: Serve and return', 8, 'Five minutes a day: answer your baby’s “serve”, read early, move together, sleep safely.', '0-2', 'coral', 'cham', None, '/khoa-hoc/gia-dinh-0-2/'),
+ ('Families with children 10–14', 7, 'One-to-one time, listening so your child wants to talk, phones and social media, peer pressure.', '10-14', 'plum', 'song', None, '/khoa-hoc/gia-dinh-10-14/'),
+ ('Our family values', 4, 'Choose 3–5 values, turn them into actions, set house rules and hold a 15-minute family meeting each week.', 'ca-nha', 'coral', 'tim', None, '/khoa-hoc/gia-tri-nha-minh/'),
+ ('Our family money', 6, 'Track income and spending, build an emergency fund, avoid loan sharks. Children learn needs and wants and the three-jar system.', 'ca-nha 2-8', 'teal', 'xu', None, '/khoa-hoc/tien-nha-minh/'),
+ ('Sharing housework fairly', 4, 'See every household task, including the thinking part, share it fairly and teach children jobs that fit their age.', 'ca-nha 2-8', 'sun', 'soc', None, '/khoa-hoc/viec-nha-chia-deu/'),
+ ('Parents as one team', 6, 'One team when raising children: start gently when you disagree, pause when angry, keep children out of it.', 'ca-nha', 'plum', 'tim', None, '/khoa-hoc/vo-chong-dong-long/'),
+ ('A tidy, safe home', 4, 'Room-by-room safety check, fire safety and e-bike charging, a maintenance calendar, first aid for burns.', 'ca-nha 0-2 2-8', 'grass', 'soc', None, '/khoa-hoc/nha-gon-nha-an-toan/'),
+ ('Family and community', 4, 'Grandparents and family stories, a network of help, a family screen plan, good deeds as a family.', 'ca-nha', 'teal', 'cham', None, '/khoa-hoc/gia-dinh-va-cong-dong/'),
+]
+def _khoa_en(n, w, d, t, m, h, le, lv):
+    href, extra = (le, '') if le else (lv, ' hreflang="vi"')
+    tag = f'Trial version · {w} weeks' + (' · Week 1 in English' if le else ' · Vietnamese only')
+    return (f'<a class="khoa" href="{href}"{extra} data-tuoi="{t}"><span class="bia">{bia(h, m)}</span><span class="noi"><h3>{html.escape(n)}</h3><p>{html.escape(d)}</p>'
+            f'<span class="chan"><span class="tag">{tag}</span></span></span></a>')
+khoa_en = ''.join(_khoa_en(*k) for k in KHOA_EN)
+
 page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynentang.com',
  'Free, evidence-based courses that help families and individuals learn four foundations: skills, character, mind and body.',
- f'''
-<section class="hero">
+ f"""
+<section class="hero-nen band"><div class="rong">
   <div>
-    <p class="eyebrow">Free self-study</p>
     <h1>Foundations for life, starting at home</h1>
     <p class="lead">daynentang.com helps every family and every person learn four foundations for free: skills, character, mind and body.
     Each lesson is based on evidence and can be used right away, even with no money and no teacher.</p>
@@ -92,36 +121,50 @@ page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynent
       <a class="btn warm" href="/en/get-help/">I need help now</a>
     </div>
   </div>
-  <img src="/assets/logo/daynentang-logo.svg" alt="Day Nen Tang logo: mountains, a sun and animals under a ribbon banner" width="400" height="428">
-</section>
+  {tay_en}
+</div></section>
 
-<div class="box">
-  <h3>About the English pages</h3>
-  <p>The site is written in Vietnamese for Vietnamese families. We are translating it step by step.
-  The first English course week is <a href="/en/courses/family-2-8/">Family 2–8: Week 1</a>.
-  Pages marked <span class="vi-only">(Vietnamese)</span> are not translated yet; your browser’s Translate option can help with those.</p>
-</div>
+<section class="band"><div class="rong">
+  <div class="box">
+    <h3>About the English pages</h3>
+    <p>The site is written in Vietnamese for Vietnamese families. We are translating it step by step.
+    The first English course week is <a href="/en/courses/family-2-8/">Family 2–8: Week 1</a>.
+    Pages marked <span class="vi-only">(Vietnamese)</span> or “Vietnamese only” are not translated yet; your browser’s Translate option can help with those.</p>
+  </div>
+  <h2>Every course makes two promises</h2>
+  <div class="hua">
+    <div class="card"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="32" fill="#fde3e9" stroke="#1f2a48" stroke-width="3"/><path d="M38 14 24 40h12l-4 18 16-28H36z" fill="#e8506e" stroke="#1f2a48" stroke-width="3" stroke-linejoin="round"/></svg>
+      <div><h3>Help now</h3><p>A real result you can see within 1–2 weeks.</p></div></div>
+    <div class="card"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="32" fill="#d3f2ec" stroke="#1f2a48" stroke-width="3"/><path d="M36 58V30M36 38c-10 0-14-8-14-14 8 0 14 4 14 14zM36 32c0-10 6-16 16-16 0 8-6 16-16 16z" fill="#12a08a" stroke="#1f2a48" stroke-width="3" stroke-linejoin="round"/></svg>
+      <div><h3>Build for the long term</h3><p>One way of thinking and one skill you can use for years.</p></div></div>
+  </div>
+</div></section>
 
-<h2>Every course makes two promises</h2>
-<div class="two">
-  <div class="card"><h3>Help now</h3><p>A real result you can see within 1–2 weeks.</p></div>
-  <div class="card"><h3>Build for the long term</h3><p>One way of thinking and one skill you can use for years.</p></div>
-</div>
+<section class="band dai-khoa" id="courses"><div class="rong">
+  <h2>Courses open for families</h2>
+  <div class="loc" role="group" aria-label="Filter by your child’s age" id="locKhoa" hidden>
+    <span class="small muted">Your child:</span>
+    <button type="button" aria-pressed="true" data-loc="tat">All</button><button type="button" aria-pressed="false" data-loc="0-2">0–2 years</button>
+    <button type="button" aria-pressed="false" data-loc="2-8">2–8 years</button><button type="button" aria-pressed="false" data-loc="10-14">10–14 years</button><button type="button" aria-pressed="false" data-loc="ca-nha">Whole family</button>
+  </div>
+  <div class="luoi" id="luoiKhoa">{khoa_en}</div>
+</div></section>
 
-<h2>Four pillars</h2>
-<div class="grid">
-  <div class="card"><h3>Skills</h3><p>Looking after yourself, planning, putting first things first, managing money and housework.</p></div>
-  <div class="card"><h3>Character</h3><p>Honesty, gratitude, kindness, responsibility, a good work ethic.</p></div>
-  <div class="card"><h3>Mind</h3><p>Naming feelings, short breathing, staying calm when angry, knowing when to ask for help.</p></div>
-  <div class="card"><h3>Body</h3><p>Sleep, movement, family meals, safety at home.</p></div>
-</div>
-
-<div class="box">
-  <h3>How we work</h3>
-  <p>Every lesson lists its sources and a label for how certain each claim is. We borrow only ideas from copyrighted programmes and rewrite everything.
-  Lessons are tried first in the author’s own family. <a href="/en/about/">Read our principles</a>.</p>
-</div>
-''', current='/en/', lang='en')
+<section class="band"><div class="rong">
+  <h2>Four pillars</h2>
+  <div class="tru">
+    <div class="card mau-T"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 16l3-8 4 5 3-9"/></svg></div><h3>Skills</h3><p>Looking after yourself, planning, putting first things first, managing money and housework.</p></div>
+    <div class="card mau-G"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/></svg></div><h3>Character</h3><p>Honesty, gratitude, kindness, responsibility, a good work ethic.</p></div>
+    <div class="card mau-K"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div><h3>Mind</h3><p>Naming feelings, short breathing, staying calm when angry, knowing when to ask for help.</p></div>
+    <div class="card mau-X"><div class="dau-tru"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v6M8 21l4-8 4 8M7 10h10"/></svg></div><h3>Body</h3><p>Sleep, movement, family meals, safety at home.</p></div>
+  </div>
+  <div class="box">
+    <h3>How we work</h3>
+    <p>Every lesson lists its sources and a label for how certain each claim is. We borrow only ideas from copyrighted programmes and rewrite everything.
+    Lessons are tried first in the author’s own family. <a href="/en/about/">Read our principles</a>.</p>
+  </div>
+</div></section>
+""", current='/en/', lang='en', full=True, scripts=('/assets/trang-chu.js',))
 
 # ======================= Gia đình =======================
 FAM = [
