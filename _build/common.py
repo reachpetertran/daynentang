@@ -78,7 +78,7 @@ def _hint(path):
     return (f'<div class="lang-hint no-print" id="lang-hint" lang="en" hidden><div class="wrap"><p>{msg}. '
             f'<button type="button" class="linkish" id="lang-stay">Stay in Vietnamese</button></p></div></div>')
 
-def page(path, title, desc, body, current=None, lang='vi'):
+def page(path, title, desc, body, current=None, lang='vi', full=False, scripts=()):
     en = lang == 'en'
     cur = ' aria-current="page"'
     nav_items = NAV_EN if en else NAV
@@ -92,6 +92,8 @@ def page(path, title, desc, body, current=None, lang='vi'):
         if path in EN_PAGES:
             nav += f'<a class="lang" href="{EN_PAGES[path]}" hreflang="en" lang="en" data-lang-set="en">English</a>'
         nav += '<a class="help" href="/can-giup-ngay/">Cần giúp ngay</a>'
+    main_cls = ' class="toan"' if full else ''
+    extra_js = ''.join(f'<script src="{s}" defer></script>\n' for s in (('/assets/bai.js',) if '<div class="lesson">' in body else ()) + tuple(scripts))
     full_title = title if title.endswith('daynentang.com') else f'{title} – daynentang.com'
     # hreflang
     alt = ''
@@ -132,7 +134,7 @@ def page(path, title, desc, body, current=None, lang='vi'):
       </div>
     </div>'''
     html = f'''<!doctype html>
-<html lang="{'en' if en else 'vi'}">
+<html lang="{'en' if en else 'vi'}" data-site="daynentang" data-muc="giadinh">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -142,11 +144,13 @@ def page(path, title, desc, body, current=None, lang='vi'):
 {alt}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#1b2a41">
+<meta name="theme-color" content="#f5b700">
 <meta property="og:title" content="{full_title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{SITE}/assets/logo/daynentang-logo-1024.png">
 <meta property="og:locale" content="{'en_US' if en else 'vi_VN'}">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/nen.css">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -158,7 +162,7 @@ def page(path, title, desc, body, current=None, lang='vi'):
     <nav class="nav" aria-label="{navlab}">{nav}</nav>
   </div>
 </header>
-<main id="noi-dung"><div class="wrap">
+<main id="noi-dung"{main_cls}><div class="wrap">
 {body}
 </div></main>
 <footer class="site-foot">
@@ -167,7 +171,7 @@ def page(path, title, desc, body, current=None, lang='vi'):
   </div>
 </footer>
 {LANG_SCRIPT}
-</body>
+{extra_js}</body>
 </html>
 '''
     out = os.path.join(ROOT, path.lstrip('/'))
