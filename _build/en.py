@@ -41,6 +41,36 @@ FIG_TEXT = {
               '"Cảm ơn cháu nói thật"': '"Thanks for telling me"'},
  'g1-3.svg': {'Ba bước Dừng – Thở – Nói': 'Three steps: Stop – Breathe – Tell', 'Dừng – Thở – Nói': 'Stop – Breathe – Tell',
               'DỪNG': 'STOP', '1. Dừng lại': '1. Stop', '2. Thở 1 hơi': '2. One breath', '3. Nói thật': '3. Tell the truth'},
+ # Tuần 3, 5, 7, 9 – bài T (dịch 10/12/2026)
+ 't3-1.svg': {'Ném tất vào rổ': 'Sock toss', 'Nhìn đích trước rồi mới ném': 'Look at the goal, then throw'},
+ 't3-2.svg': {'Bảng đích ngày mai': 'Tomorrow’s goal chart', 'Đích: tự xếp cặp': 'Goal: pack my bag',
+              'Bước 1: để cặp cạnh bàn': 'Step 1: bag by the desk', 'Bước 2: xếp theo thời khóa biểu': 'Step 2: pack by timetable',
+              'Đích ngày mai': 'Tomorrow’s goal'},
+ 't3-3.svg': {'Hai tranh để con nhỏ chọn': 'Two pictures for the toddler', 'Cất dép': 'Put shoes away',
+              'Tưới cây': 'Water the plant', 'Con chọn việc nào?': 'Which job will you do?'},
+ 't5-1.svg': {'Nguyên lý đá to vào trước': 'Big rocks first', 'Đá to vào trước': 'Big rocks first',
+              'Đá to trước: vừa hết': 'Rocks first: all fit', 'Sỏi trước: đá không vừa': 'Pebbles first: no room'},
+ 't5-2.svg': {'Thứ tự trong ngày': 'Order of the day', 'Thứ tự của con hôm nay': 'My order today',
+              '1. Việc chính': '1. Main job', '(bài, xếp cặp)': '(homework)', '2. Việc nhà': '2. Housework',
+              '(cất đồ)': '(tidy up)', '3. Chơi': '3. Play', '(thật vui!)': '(have fun!)'},
+ 't5-3.svg': {'Đầu tiên – rồi': 'First – then', 'Đầu tiên: xếp cặp': 'First: pack bag', 'Rồi: chơi xe': 'Then: toy car',
+              '"Đầu tiên… rồi…"': '"First… then…"'},
+ 't7-1.svg': {'Vòng gậy nói chuyện': 'The talking-stick circle', 'Gậy nói chuyện': 'Talking stick', 'Cầm gậy': 'Hold stick',
+              'thì nói': 'and talk', 'Người khác': 'Others', 'nghe': 'listen', 'Nhắc lại': 'Repeat', 'ý bạn': 'the idea',
+              'Chuyền': 'Pass', 'gậy': 'the stick'},
+ 't7-2.svg': {'Nghe bằng cả cơ thể': 'Whole-body listening', 'Mắt nhìn người nói': 'Eyes on the speaker',
+              'Tai nghe': 'Ears listen', 'Miệng chờ': 'Mouth waits', 'Tay yên': 'Hands still', 'Chân đứng yên': 'Feet still'},
+ 't7-3.svg': {'Cả nhà ngồi vòng tròn': 'The family sits in a circle', '"Con nghĩ là…"': '"I think…"',
+              'Ai cầm gậy thì nói': 'Hold the stick to talk'},
+ 't9-1.svg': {'Cây cần gì – con cần gì': 'What plants need – what I need', 'Cây': 'Plant', 'Con': 'Me',
+              'Nước': 'Water', 'Ăn uống': 'Food', 'Nắng': 'Sunlight', 'Vận động': 'Movement', 'Đất tốt': 'Good soil', 'Giấc ngủ': 'Sleep'},
+ 't9-2.svg': {'Nếp trước giờ ngủ': 'Bedtime routine', 'Tắm,': 'Bath,', 'thay đồ': 'pyjamas', 'Đánh': 'Brush', 'răng': 'teeth',
+              'Đọc': 'Read', 'truyện': 'a story', 'Tắt đèn,': 'Lights off,', 'chúc ngủ': 'say good', 'ngon': 'night',
+              'Cùng giờ mỗi tối, kể cả cuối tuần': 'Same time every night, weekends too'},
+ 't9-3.svg': {'Số giờ ngủ khuyến nghị theo tuổi': 'Recommended sleep by age', 'Ngủ bao lâu mỗi ngày?': 'How much sleep a day?',
+              '1–2 tuổi': 'Age 1–2', '11–14 giờ': '11–14 hours', '3–5 tuổi': 'Age 3–5', '10–13 giờ': '10–13 hours',
+              '6–12 tuổi': 'Age 6–12', '9–12 giờ': '9–12 hours',
+              'Theo khuyến nghị AASM 2016 (có tính giấc trưa cho trẻ nhỏ)': 'AASM 2016 (naps count for young children)'},
 }
 
 def _fig_text(fn, mapping):
@@ -68,6 +98,18 @@ FIGS_EN = {
  'G1': [('g1-1.svg', 'Ti the Dinosaur breaks a flower pot', 'Ti breaks Grandma’s flower pot and thinks about running away.'),
         ('g1-2.svg', 'Ti tells Grandma the truth', 'Grandma hugs Ti and thanks Ti for telling the truth.'),
         ('g1-3.svg', 'Stop – Breathe – Tell', 'Three steps after a mistake: stop, take one breath, tell the truth.')],
+ 'T3': [('t3-1.svg', 'Sock toss', 'Round 1 eyes closed, round 2 look at the basket first. Which round scores more?'),
+        ('t3-2.svg', 'Tomorrow’s goal chart', 'The child draws a goal and 2 steps to reach it, then marks it the next evening.'),
+        ('t3-3.svg', 'Two pictures for the toddler', 'The toddler picks 1 of 2 pictures and does that job straight away.')],
+ 'T5': [('t5-1.svg', 'Big rocks first', 'Important things are like big rocks: put them in first and everything fits. Leave them to last and there is no room.'),
+        ('t5-2.svg', 'Order of the day', 'Each day: main job first, housework next, then play time.'),
+        ('t5-3.svg', 'First – then', 'For the toddler: one job to do, then something they like.')],
+ 'T7': [('t7-1.svg', 'The talking-stick circle', 'Whoever holds the stick talks; the others listen and repeat the idea before their turn.'),
+        ('t7-2.svg', 'Whole-body listening', 'Five signs of someone who is listening. The child checks each one.'),
+        ('t7-3.svg', 'The family sits in a circle', 'Use a wooden spoon or a big pen as the “talking stick”.')],
+ 'T9': [('t9-1.svg', 'What plants need – what I need', 'Plants need water, sunlight and good soil. Children need food, movement and enough sleep.'),
+        ('t9-2.svg', 'Bedtime routine', 'The same four steps every night help children fall asleep on time.'),
+        ('t9-3.svg', 'Recommended sleep by age', 'Recommended hours of sleep per 24 hours, from the American Academy of Sleep Medicine (AASM).')],
 }
 def figure_block_en(code):
     items = ''.join(f'<figure><img src="/assets/minh-hoa/en/{fn}" alt="{html.escape(alt)}" width="320" height="200" loading="lazy">'
@@ -79,12 +121,12 @@ VI_ONLY = ' <span class="vi-only">(Vietnamese)</span>'
 # ======================= Trang chủ (giao diện "Nền", cùng khung với trang chủ tiếng Việt) =======================
 from nen_home import ban_tay, bia
 U28E, U28V = '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/'
-NGON_EN = [  # cùng thứ tự với NGON trong pages.py; chỉ tuần 1 đã có bản tiếng Anh
+NGON_EN = [  # cùng thứ tự với NGON trong pages.py; cả 5 ngón đã có bài tiếng Anh (10/12/2026)
  ('Thumb', 'I can do it myself', 'Week 1. Your child does one chosen job alone.', U28E + 'week-1/t1-i-can-do-it-myself/'),
- ('Index finger', 'See the goal, then go', 'Week 3. Your child sets one small goal and checks it. (Vietnamese)', U28V + 'tuan-3/t3-nhin-dich-roi-di/'),
- ('Middle finger', 'Important things first', 'Week 5. Big rocks into the box first, paper scraps after. (Vietnamese)', U28V + 'tuan-5/t5-viec-quan-trong-lam-truoc/'),
- ('Ring finger', 'Listen, understand, have fun together', 'Week 7. Listen to the end, repeat the other person’s idea, then give yours. (Vietnamese)', U28V + 'tuan-7/t7-gay-noi-chuyen/'),
- ('Little finger', 'Look after my plant', 'Week 9. Sleep, food, movement, calm: look after your body like a plant. (Vietnamese)', U28V + 'tuan-9/t9-cham-cay-cua-minh/'),
+ ('Index finger', 'See the goal, then go', 'Week 3. Your child sets one small goal and checks it.', U28E + 'week-3/t3-look-at-the-goal-then-go/'),
+ ('Middle finger', 'Important things first', 'Week 5. Big rocks into the box first, paper scraps after.', U28E + 'week-5/t5-important-things-first/'),
+ ('Ring finger', 'Listen, understand, have fun together', 'Week 7. Listen to the end, repeat the other person’s idea, then give yours.', U28E + 'week-7/t7-the-talking-stick/'),
+ ('Little finger', 'Look after my plant', 'Week 9. Sleep, food, movement, calm: look after your body like a plant.', U28E + 'week-9/t9-look-after-my-plant/'),
 ]
 tay_en = ban_tay(NGON_EN, 'The Foundation Hand: tap each finger to see a habit', 'Five fingers, five habits',
                  'The Foundation Hand of the Family 2–8 course. Tap each finger.', 'See the lesson')
@@ -102,7 +144,7 @@ KHOA_EN = [  # tên, số tuần, mô tả, nhóm tuổi, màu, hình, link EN (
 ]
 def _khoa_en(n, w, d, t, m, h, le, lv):
     href, extra = (le, '') if le else (lv, ' hreflang="vi"')
-    tag = f'Trial version · {w} weeks' + (' · Week 1 in English' if le else ' · Vietnamese only')
+    tag = f'Trial version · {w} weeks' + (' · Some lessons in English' if le else ' · Vietnamese only')
     return (f'<a class="khoa" href="{href}"{extra} data-tuoi="{t}"><span class="bia">{bia(h, m)}</span><span class="noi"><h3>{html.escape(n)}</h3><p>{html.escape(d)}</p>'
             f'<span class="chan"><span class="tag">{tag}</span></span></span></a>')
 khoa_en = ''.join(_khoa_en(*k) for k in KHOA_EN)
@@ -128,7 +170,7 @@ page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynent
   <div class="box">
     <h3>About the English pages</h3>
     <p>The site is written in Vietnamese for Vietnamese families. We are translating it step by step.
-    The first English course week is <a href="/en/courses/family-2-8/">Family 2–8: Week 1</a>.
+    In English so far: <a href="/en/courses/family-2-8/">Family 2–8</a>, Week 1 and the habits lessons of weeks 3, 5, 7 and 9 (the five fingers of the Foundation Hand).
     Pages marked <span class="vi-only">(Vietnamese)</span> or “Vietnamese only” are not translated yet; your browser’s Translate option can help with those.</p>
   </div>
   <h2>Every course makes two promises</h2>
@@ -168,7 +210,7 @@ page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynent
 
 # ======================= Gia đình =======================
 FAM = [
- ('Family 2–8: The Foundation Hand', 'Self-reliant habits, hands-on science and kind values through 30 minutes of play.', '12 weeks', '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/', 'Week 1 in English'),
+ ('Family 2–8: The Foundation Hand', 'Self-reliant habits, hands-on science and kind values through 30 minutes of play.', '12 weeks', '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/', 'Some lessons in English'),
  ('Our family values', 'Agree on 3–5 family values and house rules; a 15-minute family meeting each week.', '4 weeks', None, '/khoa-hoc/gia-tri-nha-minh/', ''),
  ('Our family money', 'A monthly budget, an emergency fund, teaching children to earn, save and spend.', '6 weeks', None, '/khoa-hoc/tien-nha-minh/', ''),
  ('Sharing housework fairly', 'Divide housework fairly; age-appropriate chore charts for children.', '4 weeks', None, '/khoa-hoc/viec-nha-chia-deu/', ''),
@@ -305,6 +347,7 @@ Materials from other organisations belong to them; we only link to them.</p>
 
 <h2>Change log (English pages)</h2>
 <ul>
+<li>10 December 2026: Four more English lessons: T3, T5, T7 and T9 of Family 2–8, so every finger of the Foundation Hand now opens an English lesson.</li>
 <li>3 November 2026: First English pages: home, Family, Personal, About, Get help now, Evidence, and Week 1 of Family 2–8. The full change log is on the <a href="/gioi-thieu/" hreflang="vi">Vietnamese About page</a>.</li>
 </ul>
 ''', current='/en/about/', lang='en')
@@ -353,13 +396,13 @@ VB = '/khoa-hoc/gia-dinh-2-8/'
 WEEKS_EN = [
  ('1', f'<a href="{T1}">I can do it myself</a>', f'<a href="{K1}">Float or sink?</a>', f'<a href="{G1}">Honest and light</a>', 'Older child: does the chosen job alone ≥4 of 7 days. Toddler: puts away 3 toys when reminded'),
  ('2', 'Try – fail – try again', 'Water: pour, measure, soak', 'Three thank-yous', 'Older: says “I’ll try another way”. Toddler: pours water from a small jug'),
- ('3', 'Look at the goal, then go', 'Bean seeds sprouting', 'Secret good deeds', 'Older: sets 1 goal and checks it. Toddler: picks 1 of 2 job pictures'),
+ ('3', f'<a href="{CB}week-3/t3-look-at-the-goal-then-go/">Look at the goal, then go</a>', 'Bean seeds sprouting', 'Secret good deeds', 'Older: sets 1 goal and checks it. Toddler: picks 1 of 2 job pictures'),
  ('4', 'Before – During – After', 'How tall is the sprout?', 'Stop – Breathe – Talk', 'Older: draws a 3-step plan. Toddler: points to 2 feeling faces'),
- ('5', 'Important things first', 'Light and shadow', 'My own housework', 'Older: main job first ≥4 of 7 days. Toddler: tidies up with a song'),
+ ('5', f'<a href="{CB}week-5/t5-important-things-first/">Important things first</a>', 'Light and shadow', 'My own housework', 'Older: main job first ≥4 of 7 days. Toddler: tidies up with a song'),
  ('6', 'Red light – green light', 'Slopes and force', 'Owning and fixing mistakes', 'Older: stops on signal ≥8/10. Toddler: ≥5/10'),
- ('7', 'The talking stick', 'Mystery bag', 'Feelings detective', 'Older: repeats what someone said. Toddler: waits for a turn once'),
+ ('7', f'<a href="{CB}week-7/t7-the-talking-stick/">The talking stick</a>', 'Mystery bag', 'Feelings detective', 'Older: repeats what someone said. Toddler: waits for a turn once'),
  ('8', 'Big sibling teaches', 'Weather around the house', 'Thanking workers', 'Older: teaches the sibling 1 task. Toddler: follows 1 step'),
- ('9', 'Grow well: sleep, food, movement', 'Dinosaurs and fossils', 'Walk slowly, eat slowly', 'Regular bedtime ≥5 of 7 days (both children)'),
+ ('9', f'<a href="{CB}week-9/t9-look-after-my-plant/">Look after my plant: sleep, food, movement</a>', 'Dinosaurs and fossils', 'Walk slowly, eat slowly', 'Regular bedtime ≥5 of 7 days (both children)'),
  ('10', 'A calm-down corner', 'Design a boat that carries the most', 'Keeping small promises', 'Older: uses the calm corner once. Toddler: accepts a hug or breathing together'),
  ('11', 'The whole hand: a family vegetable pot', 'I ask – I test', 'Being kind to yourself', 'Older: asks a question and predicts. Toddler: names 3 plant parts'),
  ('12', 'Foundation Hand celebration', 'Family science fair', 'Review values, draw a wish', 'End-of-course review'),
@@ -379,7 +422,7 @@ self-reliant habits, a curious, testing mind, and kind values. And there is less
 <tr><th>For</th><td>Parents, grandparents and carers of children aged 2–8</td></tr>
 <tr><th>Length</th><td>12 weeks × 3 sessions × 30 minutes. About 30 minutes of preparation per week</td></tr>
 <tr><th>You need</th><td>Things already at home, paper, chunky crayons. Children need no screens</td></tr>
-<tr><th>Status</th><td>All 12 weeks written in Vietnamese. Week 1 is translated and was tried in one family; weeks 2–12 are not yet tried</td></tr>
+<tr><th>Status</th><td>All 12 weeks written in Vietnamese. Week 1 is translated and was tried in one family. The habits lessons of weeks 3, 5, 7 and 9 are translated but not yet tried</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -404,7 +447,7 @@ self-reliant habits, a curious, testing mind, and kind values. And there is less
 
 <h2>The 12 weeks</h2>
 <p>Three sessions each week: <strong>T</strong> Habits, <strong>K</strong> Hands-on science (Look → Guess → Try → Tell), <strong>G</strong> Values and mindfulness.
-Week 1 is in English. For weeks 2–12, open the <a href="{VB}" hreflang="vi">Vietnamese course page</a>; your browser can translate it.</p>
+Linked lessons are in English: all of week 1 and the habits (T) lessons of weeks 3, 5, 7 and 9. For the others, open the <a href="{VB}" hreflang="vi">Vietnamese course page</a>; your browser can translate it.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Week</th><th>T – Habits</th><th>K – Science</th><th>G – Values</th><th>Measurable goal</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
@@ -463,22 +506,25 @@ JOURNAL_EN = '''<div class="table-wrap journal"><table><tbody>
 <tr><th>What to change</th><td></td></tr>
 </tbody></table></div>'''
 
+DRAFT_EN = ('<div class="box warn no-print"><p><strong>Not yet tried.</strong> This lesson follows the course plan but has not yet been tried in a family. '
+            'If you try it, please tell us how it went through the <a href="/chia-se/#gui" hreflang="vi">sharing page</a> (in Vietnamese, adults 18+).</p></div>')
+
 def sec(n, title, body):
     return f'<section class="sec"><h2><span class="n">{n}.</span>{title}</h2>{body}</section>'
 
-def lesson(path, code, title, desc, meta, sections, prev=None, nxt=None, vi_path=''):
-    navl = f'<a href="{prev[0]}">← {prev[1]}</a>' if prev else '<span></span>'
+def lesson(path, code, title, desc, meta, sections, prev=None, nxt=None, vi_path='', week=1, draft=False, updated='3 November 2026'):
+    navl = f'<a href="{prev[0]}"{prev[2] if len(prev) > 2 else ""}>← {prev[1]}</a>' if prev else '<span></span>'
     navr = f'<a href="{nxt[0]}"{nxt[2] if len(nxt) > 2 else ""}>{nxt[1]} →</a>' if nxt else '<span></span>'
     body = f'''<div class="lesson">
-<p class="eyebrow no-print"><a href="{CB}">Family 2–8</a> · Week 1 · {code}</p>
+<p class="eyebrow no-print"><a href="{CB}">Family 2–8</a> · Week {week} · {code}</p>
 <h1>{title}</h1>
-<div class="lesson-meta">{''.join(f'<span>{m}</span>' for m in meta)}</div>
+<div class="lesson-meta">{''.join(f'<span>{m}</span>' for m in meta)}</div>{DRAFT_EN if draft else ''}
 {PRINT_ROW_EN}
 {''.join(sections[:3])}
 {figure_block_en(code)}
 {''.join(sections[3:])}
 <div class="box share-cta no-print"><h3>Tried this lesson?</h3><p>Tell us what was hard or what worked, through our <a href="/chia-se/?bai=g3-{code.lower()}#gui" hreflang="vi">sharing page</a> (in Vietnamese, adults 18+).</p></div>
-<p class="print-only small">daynentang.com · CC BY-NC-SA 4.0 · Translated from Vietnamese · Updated 3 November 2026</p>
+<p class="print-only small">daynentang.com · CC BY-NC-SA 4.0 · Translated from Vietnamese · Updated {updated}</p>
 <nav class="lesson-nav no-print" aria-label="Previous and next lesson">{navl}{navr}</nav>
 </div>'''
     page(path, f'{code} – {title}', desc, body, current='/en/family/', lang='en')
@@ -662,5 +708,169 @@ lesson(G1, 'G1', 'Honest and light',
 <li>{E} “Ti the Dinosaur” is a completely new story; it borrows only the idea of praising the truth-teller.</li></ul>'''),
  ], prev=(K1, 'K1 – Float or sink?'),
  nxt=('/khoa-hoc/gia-dinh-2-8/tuan-2/t2-thu-sai-thu-lai/', 'Week 2: T2 – Try, fail, try again (Vietnamese)', ' hreflang="vi"'))
+
+# ======================= Tuần 3, 5, 7, 9 – bài T (ngón trỏ, giữa, áp út, út); dịch 10/12/2026 =======================
+T3 = CB + 'week-3/t3-look-at-the-goal-then-go/'
+T5 = CB + 'week-5/t5-important-things-first/'
+T7 = CB + 'week-7/t7-the-talking-stick/'
+T9 = CB + 'week-9/t9-look-after-my-plant/'
+UPD = '10 December 2026'
+HARVARD_EN = '<a href="https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/">Harvard Center on the Developing Child</a>'
+SMALL_EN = 'Everything within the toddler’s reach must be bigger than a toilet-paper tube.'
+def vi(slug, label): return (VB + slug + '/', label + ' (Vietnamese)', ' hreflang="vi"')
+def ul(items): return '<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
+def ol(items): return '<ol>' + ''.join(f'<li>{x}</li>' for x in items) + '</ol>'
+def mom_en(need, steps, notes):
+    li = ''.join(f'<li><strong>{a}</strong> {b}</li>' for a, b in steps)
+    nt = ''.join(f'<p><strong>{a}</strong> {b}</p>' for a, b in notes)
+    return f'<div class="mom"><p><em>You only need: {need}</em></p><ol>{li}</ol>{nt}</div>'
+
+# ---------- T3 ----------
+lesson(T3, 'T3', 'Look at the goal, then go',
+ 'Habits lesson for week 3: the child looks at the goal before starting. A sock-toss game and a “tomorrow’s goal” chart.',
+ ['Strand A – Habits (Index finger)', 'Week 3, session 1', '20–30 minutes'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> sets 1 goal for tomorrow, draws 2 steps to get there, and marks it the next evening.',
+   '<strong>Toddler:</strong> picks 1 of 2 job pictures (put shoes away or water the plant) and does that job.'])),
+ sec(2, 'Get ready (5 minutes)', ul(['5 pairs of rolled-up socks, 1 basket.', 'Paper and chunky crayons. Two simple drawings: a pair of shoes and a plant.'])),
+ sec(3, 'Opening (2 minutes)', '<p>Point your index finger at the basket: “This finger points at the goal. To hit it, we look at the goal first.”</p>'),
+ sec(4, 'Main activity', '<h3>Warm-up (whole family, 5 minutes): Sock toss</h3>' + ol([
+   'Everyone throws 5 times from behind a line. Round 1: eyes closed. Round 2: look at the basket, then throw.',
+   'Count the hits. Ask: “Which round got more in? Why?”']) +
+   '<h3>Older child (12–15 minutes): “Tomorrow’s goal” chart</h3>' + ol([
+   'The child draws a target circle. Inside, they draw 1 thing they want to do tomorrow. For example: pack the school bag alone, finish 2 pages of a book.',
+   'Below, the child draws 2 steps to reach the goal. For example: “Step 1: put the bag by the desk. Step 2: pack books by the timetable.”',
+   'Put the chart next to the morning chart (lesson T1).',
+   'Tomorrow evening, the child colours the target in if they did it. If not yet, they draw a question mark and say: “Which step will I change tomorrow?”']) +
+   '<h3>Toddler (5 minutes): Pick a picture</h3>' + ol([
+   'Hold up the 2 pictures, shoes and plant: “Which job do you want to do?”',
+   'Whichever picture the toddler points to, do that job together straight away: put the shoes on the rack, or water the plant with a small cup.',
+   'When it’s done, the toddler points to the picture again: “Done!”'])),
+ sec(5, 'Questions to talk about', ol(['Was it hard to hit the basket without looking? Is it the same with other jobs?',
+   'What is your goal for tomorrow? Which step is the hardest?', 'If you don’t reach the goal yet, what will you do?'])),
+ sec(6, 'Safety', ul(['Throw only rolled-up socks, nothing hard.', 'Move anything breakable out of the throwing area.',
+   'Water the plant with a small cup; wipe up spills at once.'])),
+ sec(7, 'For the parent teaching alone', mom_en('5 pairs of socks, 1 basket, paper, crayons. 20 minutes in total.', [
+   ('Minutes 0–5 – Sock toss.', 'Two rounds: eyes closed, then looking at the goal. Count the hits.'),
+   ('Minutes 5–10 – Toddler picks a picture.', 'The toddler picks and does 1 job. The older child helps.'),
+   ('Minutes 10–18 – Tomorrow’s goal.', 'The older child draws the goal and 2 steps. You only ask questions; don’t draw it for them.'),
+   ('Minutes 18–20 – Put the chart up.', 'Put it where the child can see it.')], [
+   ('Keep the goal small:', 'something the child can finish in 1 day. If they pick something too big, ask: “Which part can you do tomorrow?”'),
+   ('The next evening:', 'remind the child to mark it themselves. You don’t give a score.'),
+   ('Send the other parent one line:', 'the child’s goal for tomorrow.')])),
+ sec(8, 'Review', ul(['<strong>After 1 day:</strong> the child colours the target or draws a question mark, then sets a new goal.',
+   '<strong>After 1 week:</strong> count the targets the child coloured in. Ask: “Which step helped you most?”'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{V} The activities guide from the {HARVARD_EN} suggests games that help children aged 5–7 practise attention, memory and planning.',
+   f'{E} The “tomorrow’s goal” chart and the sock toss were designed by daynentang.com; there is no study of them.']))
+ ], prev=vi('tuan-2/g2-ba-dieu-cam-on', 'G2 – Three thank-yous'), nxt=vi('tuan-3/k3-hat-dau-nay-mam', 'K3 – Bean seeds sprouting'),
+ week=3, draft=True, updated=UPD)
+
+# ---------- T5 ----------
+lesson(T5, 'T5', 'Important things first',
+ 'Habits lesson for week 5: important things first. The “big rocks first” game and a chart for the order of the day.',
+ ['Strand A – Habits (Middle finger)', 'Week 5, session 1', '20–30 minutes'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> puts 3 jobs of the day in the order “main job – housework – play” and does the main job first on at least 4 of 7 days.',
+   '<strong>Toddler:</strong> does 1 small job on hearing “First…, then…” (for example, put the car away, then bath time).'])),
+ sec(2, 'Get ready (5 minutes)', ul(['1 clear plastic box or small basket.', '4–5 big Duplo bricks (the “big rocks”) and a handful of scrunched-up paper scraps (the “pebbles”).',
+   'Paper and crayons. 2 small pictures for the toddler: a school bag and a toy car.'])),
+ sec(3, 'Opening (2 minutes)', '<p>Hold up your middle finger, the tallest one: “This finger reminds us: important things first.” Ask: “What was the most important job this morning?”</p>'),
+ sec(4, 'Main activity', '<h3>Older child (15–20 minutes): Big rocks first</h3>' + ol([
+   '<strong>Try 1:</strong> the child pours the paper scraps (“pebbles”) into the box first, then adds the big bricks (“big rocks”). Do the bricks fit?',
+   '<strong>Try 2:</strong> do it again, big bricks first, then sprinkle the paper scraps into the gaps. What happens this time?',
+   'Say: “The big bricks are like important jobs: homework, packing your bag. The paper scraps are like fun things: looking at pictures, playing.”',
+   'The child draws tomorrow’s order chart: <em>1. Main job · 2. Housework · 3. Play</em>. Put it next to the morning chart.']) +
+   '<h3>Toddler (5 minutes): First… then…</h3>' + ol(['Hold up the 2 pictures: “First put the bag away, then play with the car.”',
+   'Do the first job together. When it’s done, hand over the car straight away: “Play time!”', 'Repeat during the day with 1–2 other pairs of jobs.'])),
+ sec(5, 'Questions to talk about', ol(['Why did the big bricks fit the second time?', 'Which of your jobs is the “big rock” each day?',
+   'If you play first and do homework after, what might happen?'])),
+ sec(6, 'Safety', ul(['Paper scraps are for the older child only; put them away right after the session.', SMALL_EN])),
+ sec(7, 'For the parent teaching alone', mom_en('a plastic box, 4 big bricks, paper scraps, paper and crayons. 20 minutes in total.', [
+   ('Minutes 0–2 – Opening.', 'Hold up your middle finger: “Important things first.”'),
+   ('Minutes 2–10 – Big rocks first.', 'The older child does it twice: paper first, then bricks first.'),
+   ('Minutes 10–13 – Toddler.', '“First put the bag away, then play with the car.” Do it together.'),
+   ('Minutes 13–20 – Order chart.', 'The older child draws tomorrow’s 3 jobs in order.')], [
+   ('Keep your word:', 'once you say “then play”, really let the child play. Promises kept help the child trust the order.'),
+   ('Send the other parent one line:', 'what the child’s “big rock” is tomorrow.')])),
+ sec(8, 'Review', ul(['<strong>After 1 day:</strong> next afternoon, ask: “What is today’s big rock? Have you done it first?”',
+   '<strong>After 1 week:</strong> count the days the child did the main job first. Goal: 4 of 7 days.'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{E} “Big rocks first” is a common metaphor for setting priorities; daynentang.com only borrows the idea and designed the activity itself.',
+   f'{C} “First… then…” is based on the Premack principle from behaviour analysis (less-liked activity first, liked activity after). We have not been able to check how strong the evidence is when parents use it on their own at home.',
+   f'{V} The {HARVARD_EN} suggests that children aged 5–7 practise planning and self-control through games.']))
+ ], prev=vi('tuan-4/g4-dung-tho-noi', 'G4 – Stop – Breathe – Talk'), nxt=vi('tuan-5/k5-anh-sang-va-bong', 'K5 – Light and shadow'),
+ week=5, draft=True, updated=UPD)
+
+# ---------- T7 ----------
+lesson(T7, 'T7', 'The talking stick',
+ 'Habits lesson for week 7: listening with a talking stick. Whoever holds the stick talks; the others listen and repeat the idea.',
+ ['Strand A – Habits (Ring finger)', 'Week 7, session 1', '20 minutes'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> correctly repeats what the last person said before giving their own idea, at least twice in the session.',
+   '<strong>Toddler:</strong> waits for a turn with the “stick” once, then passes it on.'])),
+ sec(2, 'Get ready (5 minutes)', ul(['1 “talking stick”: a wooden spoon, a big pen or a small soft toy (bigger than a toilet-paper tube).',
+   'The family sits in a circle on the floor or around the table.'])),
+ sec(3, 'Opening (2 minutes)', '<p>Two adults talk at the same time on purpose. Ask the child: “Could you hear anyone? Why was it hard?”</p>'),
+ sec(4, 'Main activity', '<h3>Whole family (12 minutes)</h3>' + ol([
+   'Rule: whoever holds the stick talks; everyone else listens with their whole body (see the picture).',
+   'Round 1 topic: “My favourite food.” Everyone says 1 sentence, then passes the stick.',
+   'Round 2 (older child): before talking, repeat the last person’s idea: “Mum likes sour soup. And I like…”',
+   'Round 3, a harder topic: “Did anything make you sad today?” Listeners only repeat back; no advice.']) +
+   '<h3>Toddler</h3><p>Sits in the circle. On their turn, the toddler holds the stick, says 1 word or points to something, then passes it on. Everyone claps when the toddler passes the stick.</p>'),
+ sec(5, 'Questions to talk about', ol(['How did it feel when someone repeated your idea?', 'Which part of “whole-body listening” is hardest?',
+   'When could our family use the talking stick? (at dinner, during an argument)'])),
+ sec(6, 'Safety', ul(['The stick is soft or light and not pointed; it is never used for hitting.', SMALL_EN])),
+ sec(7, 'For the parent teaching alone', mom_en('1 wooden spoon or soft toy. 15–20 minutes in total; you can do it at dinner.', [
+   ('Minutes 0–2 – Opening.', 'You and the older child talk at the same time on purpose, then ask: “Could we hear each other?”'),
+   ('Minutes 2–8 – Round 1.', 'Favourite food. The toddler joins in.'),
+   ('Minutes 8–15 – Rounds 2 and 3.', 'The older child repeats the idea before talking.'),
+   ('Minutes 15–17 – Close.', 'Ask: “How does it feel to be listened to all the way through?”')], [
+   ('Video call with the other parent:', 'they can join a round too (they “hold the stick” when you point the phone at them).'),
+   ('Send the other parent one line:', 'what the child shared in round 3.')])),
+ sec(8, 'Review', ul(['<strong>After 1 day:</strong> use the talking stick at dinner for 5 minutes.',
+   '<strong>After 1 week:</strong> when the two children argue, hand over the stick: “One turn each, and the other repeats back.”'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{V} The {HARVARD_EN} suggests turn-taking and question-and-answer games for children aged 5–7 to practise attention and self-control.',
+   f'{E} The talking stick and the “repeat the idea” step were added by daynentang.com under the habit “Listen – understand – have fun together”.']))
+ ], prev=vi('tuan-6/g6-nhan-loi-va-sua-loi', 'G6 – Owning and fixing mistakes'), nxt=vi('tuan-7/k7-tui-bi-an', 'K7 – Mystery bag'),
+ week=7, draft=True, updated=UPD)
+
+# ---------- T9 ----------
+AASM_EN = '<a href="https://www.sciencedaily.com/releases/2016/06/160613122419.htm">AASM 2016</a>'
+lesson(T9, 'T9', 'Look after my plant',
+ 'Habits lesson for week 9: the child learns that they need sleep, food and movement the way a plant needs water and sunlight, and sets up a bedtime routine.',
+ ['Strand A – Habits (Little finger)', 'Week 9, session 1', '20–25 minutes'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> names 3 things the body needs (sleep, food, movement) and does all 4 bedtime steps alone on at least 5 of 7 nights.',
+   '<strong>Toddler:</strong> follows the picture bedtime routine with an adult and goes to bed at the same time on at least 5 of 7 nights.'])),
+ sec(2, 'Get ready (5 minutes)', ul(['1 houseplant (or the bean-sprout pot from lesson K3).', 'Paper and crayons to draw 4 bedtime pictures.', 'Tape to put the pictures up by the bed.'])),
+ sec(3, 'Opening (2 minutes)', '<p>Point to the plant: “If we forget to water it, what happens to the plant? And you, if you don’t get enough sleep?”</p>'),
+ sec(4, 'Main activity', '<h3>Older child (15–20 minutes)</h3>' + ol([
+   'Look at the chart “What plants need – what I need”. The child matches: water ↔ food and drink, sunlight ↔ movement, good soil ↔ sleep.',
+   'The child tells you what they ate today, where they ran and jumped, and what time they went to sleep last night.',
+   'The child draws 4 bedtime pictures: bath – brush teeth – read a story – lights off. Put them up by the bed.',
+   'The family picks a fixed bedtime. Parents check the sleep-by-age chart to choose a suitable time.']) +
+   '<h3>Toddler (5 minutes)</h3>' + ol(['Point to each bedtime picture together.', 'Tonight, do all 4 steps and point to the picture after each one.'])),
+ sec(5, 'Questions to talk about', ol(['On a day when you slept less, how did you feel the next morning?', 'What kind of movement do you like most?',
+   'Which bedtime step do you like best?'])),
+ sec(6, 'Safety', ul(['No screens in the hour before bedtime, as part of your family routine.',
+   'If the child snores loudly, stops breathing during sleep or has trouble sleeping for a long time, ask a paediatrician.'])),
+ sec(7, 'For the parent teaching alone', mom_en('a plant, paper, crayons, tape. 20 minutes in total.', [
+   ('Minutes 0–2 – Opening.', 'Ask about the plant nobody watered.'),
+   ('Minutes 2–8 – The chart.', 'The older child matches what plants need with what they need.'),
+   ('Minutes 8–18 – Draw the routine.', 'The older child draws 4 pictures; the toddler colours in too.'),
+   ('Minutes 18–20 – Put the pictures up.', 'Put them by the bed and agree on a bedtime.')], [
+   ('Keep it regular:', 'the same time every night, weekends too. A steady routine matters more than one perfect night.'),
+   ('Video call with the other parent:', 'if they call, call before the “read a story” step; they can read the story over the phone.'),
+   ('Send the other parent one line:', 'the bedtime the family chose.')])),
+ sec(8, 'Review', ul(['<strong>Every night:</strong> the child points to the bedtime pictures.',
+   '<strong>After 1 week:</strong> count the nights in bed on time. Goal: 5 of 7 nights.'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{V} Recommended sleep per 24 hours: ages 1–2, 11–14 hours; ages 3–5, 10–13 hours (including naps); ages 6–12, 9–12 hours ({AASM_EN}, <em>Journal of Clinical Sleep Medicine</em>).',
+   f'{V} <a href="https://www.who.int/publications/i/item/9789241550536">WHO 2019</a> recommends that children under 5 are physically active throughout the day and limit long periods sitting in front of screens.',
+   f'{E} The “what plants need – what I need” chart and the 4-step bedtime routine were designed by daynentang.com.']))
+ ], prev=vi('tuan-8/g8-cam-on-nguoi-lao-dong', 'G8 – Thanking workers'), nxt=vi('tuan-9/k9-khung-long-va-hoa-thach', 'K9 – Dinosaurs and fossils'),
+ week=9, draft=True, updated=UPD)
 
 print('EN pages built')
