@@ -39,7 +39,7 @@ def link(k):
 def make(k, desc, meta, sections):
     w, slug, code, title = L[k]; i = ORDER.index(k)
     prev = link(ORDER[i-1]) if i else (U + 'tuan-12/g12-on-gia-tri-va-uoc-nguyen/', 'G12 – Ôn giá trị và ước nguyện')
-    nxt = link(ORDER[i+1]) if i < len(ORDER)-1 else (U, 'Về trang khóa học')
+    nxt = link(ORDER[i+1]) if i < len(ORDER)-1 else (U + 'tuan-17/t17-so-quan-sat-2-phut/', 'T17 – Sổ quan sát 2 phút mỗi tối')
     lesson(slug, code, title, '', desc, meta, sections, prev=prev, nxt=nxt, week=w, draft=True)
 def mom(need, steps, notes):
     li = ''.join(f'<li><strong>{a}</strong> {b}</li>' for a, b in steps)

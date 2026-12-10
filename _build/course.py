@@ -24,11 +24,18 @@ EXT_WEEKS = [
  ('15','<a href="tuan-15/t15-can-hay-muon/">Cần hay muốn?</a>','<a href="tuan-15/k15-khong-khi-co-that-khong/">Không khí có thật không?</a>','<a href="tuan-15/g15-rac-nha-minh-di-dau/">Rác nhà mình đi đâu?</a>','7t: chờ 7 ngày cho món "muốn"; tắt vòi khi đánh răng ≥5/7 ngày'),
  ('16','<a href="tuan-16/t16-ke-hoach-theo-ban-tay/">Kế hoạch theo bàn tay</a>','<a href="tuan-16/k16-thu-cong-bang/">Thử công bằng</a>','<a href="tuan-16/g16-thu-cam-on/">Thư cảm ơn, nhìn lại 16 tuần</a>','Đánh giá sau 16 tuần'),
 ]
+EXT2_WEEKS = [
+ ('17','<a href="tuan-17/t17-so-quan-sat-2-phut/">Sổ quan sát 2 phút mỗi tối</a>','<a href="tuan-17/k17-ai-song-quanh-nha/">Ai sống quanh nhà mình?</a>','<a href="tuan-17/g17-moi-nguoi-mot-khac/">Mỗi người một khác</a>','7t: ghi sổ quan sát ≥5/7 tối. 2t: chỉ trăng hoặc mây'),
+ ('18','<a href="tuan-18/t18-viec-to-cat-nho/">Việc to, cắt nhỏ</a>','<a href="tuan-18/k18-hat-bay-xa/">Hạt bay xa: chong chóng giấy</a>','<a href="tuan-18/g18-can-dam-nho/">Can đảm nhỏ</a>','7t: tự chia bước cho 2 việc to. 2t: cất đồ theo từng rổ'),
+ ('19','<a href="tuan-19/t19-tu-doc-lai-tu-sua/">Tự đọc lại, tự sửa</a>','<a href="tuan-19/k19-dat-nao-giu-nuoc/">Đất nào giữ nước cho cây?</a>','<a href="tuan-19/g19-vui-khi-ban-lam-duoc/">Vui khi bạn làm được</a>','7t: tự sửa trước khi nộp 3 lần; 3 lời khen cụ thể'),
+ ('20','<a href="tuan-20/t20-con-lam-thay-giao/">Con làm thầy giáo</a>','<a href="tuan-20/k20-so-quan-sat-ke-gi/">Sổ quan sát kể gì?</a>','<a href="tuan-20/g20-mon-qua-khong-can-mua/">Món quà không cần mua, nhìn lại 20 tuần</a>','Nhìn lại sau 20 tuần'),
+]
 rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in WEEKS)
 ext_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT_WEEKS)
+ext2_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT2_WEEKS)
 
 page(BASE, 'Gia đình 2–8 tuổi: Bàn tay nền tảng',
- 'Khóa 12 tuần (thêm 4 tuần mở rộng) miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
+ 'Khóa 12 tuần (thêm 8 tuần mở rộng) miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
 f'''
 <p class="eyebrow">Gia đình · Khóa G3 · Đang thử nghiệm</p>
 <h1>Gia đình 2–8 tuổi: Bàn tay nền tảng</h1>
@@ -38,9 +45,9 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <tbody>
 <tr><th>Dành cho</th><td>Bố mẹ, ông bà, người chăm sóc trẻ 2–8 tuổi</td></tr>
-<tr><th>Thời lượng</th><td>12 tuần chính + 4 tuần mở rộng, mỗi tuần 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
+<tr><th>Thời lượng</th><td>12 tuần chính + 8 tuần mở rộng, mỗi tuần 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
 <tr><th>Cần có</th><td>Đồ có sẵn trong nhà, giấy, bút sáp to. Trẻ không cần màn hình</td></tr>
-<tr><th>Tình trạng</th><td>Đủ 16 tuần (tuần 2–16 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
+<tr><th>Tình trạng</th><td>Đủ 20 tuần (tuần 2–20 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -73,6 +80,11 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
 <tbody>{ext_rows}</tbody></table></div>
+<h3>Mở rộng 4 tuần: Bàn tay quan sát (tuần 17–20)</h3>
+<p>Con nhìn kỹ, ghi lại, tự sửa và dạy lại: sổ quan sát mỗi tối, sinh vật nhỏ quanh nhà, hạt bay, đất và nước. Tuần 20 con đọc lại sổ bằng biểu đồ.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
+<tbody>{ext2_rows}</tbody></table></div>
 <p class="small muted">7t = con khoảng 7 tuổi; 2t = con khoảng 2 tuổi. Điều chỉnh theo tuổi con nhà bạn.</p>
 
 <h2>Một buổi 30 phút</h2>
@@ -89,7 +101,7 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <p>Gặp khó khăn hay nghĩ ra cách hay? <a href="/chia-se/?bai=chung#gui">Chia sẻ</a> ẩn danh hoặc công khai. Chia sẻ của các gia đình giúp chúng tôi sửa bài sát thực tế hơn.</p>
 
 <h2>Theo dõi tiến bộ</h2>
-<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12 (và tuần 16 nếu làm phần mở rộng): 0 = chưa, 1 = cần nhắc, 2 = tự làm.
+<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12 (và tuần 16, 20 nếu làm phần mở rộng): 0 = chưa, 1 = cần nhắc, 2 = tự làm.
 Ghi thêm số lần bố mẹ khen cụ thể và số lần la mắng trong 3 ngày. Đây là cách tự theo dõi, không phải bài kiểm tra.</p>
 
 <h2>Căn cứ phương pháp</h2>
