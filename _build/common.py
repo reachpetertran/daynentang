@@ -33,6 +33,8 @@ EN_PAGES = {
     '/khoa-hoc/gia-dinh-2-8/tuan-1/k1-noi-hay-chim/': '/en/courses/family-2-8/week-1/k1-float-or-sink/',
     '/khoa-hoc/gia-dinh-2-8/tuan-1/g1-noi-that-long-nhe/': '/en/courses/family-2-8/week-1/g1-honest-and-light/',
     '/khoa-hoc/gia-dinh-2-8/tuan-3/t3-nhin-dich-roi-di/': '/en/courses/family-2-8/week-3/t3-look-at-the-goal-then-go/',
+    '/khoa-hoc/gia-dinh-2-8/tuan-3/k3-hat-dau-nay-mam/': '/en/courses/family-2-8/week-3/k3-bean-seeds-sprouting/',
+    '/khoa-hoc/gia-dinh-2-8/tuan-3/g3-viec-tot-bi-mat/': '/en/courses/family-2-8/week-3/g3-secret-good-deeds/',
     '/khoa-hoc/gia-dinh-2-8/tuan-5/t5-viec-quan-trong-lam-truoc/': '/en/courses/family-2-8/week-5/t5-important-things-first/',
     '/khoa-hoc/gia-dinh-2-8/tuan-7/t7-gay-noi-chuyen/': '/en/courses/family-2-8/week-7/t7-the-talking-stick/',
     '/khoa-hoc/gia-dinh-2-8/tuan-9/t9-cham-cay-cua-minh/': '/en/courses/family-2-8/week-9/t9-look-after-my-plant/',

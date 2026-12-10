@@ -67,6 +67,16 @@ FIG_TEXT = {
  't9-2.svg': {'Nếp trước giờ ngủ': 'Bedtime routine', 'Tắm,': 'Bath,', 'thay đồ': 'pyjamas', 'Đánh': 'Brush', 'răng': 'teeth',
               'Đọc': 'Read', 'truyện': 'a story', 'Tắt đèn,': 'Lights off,', 'chúc ngủ': 'say good', 'ngon': 'night',
               'Cùng giờ mỗi tối, kể cả cuối tuần': 'Same time every night, weekends too'},
+ 'k3-1.svg': {'Hai cốc thí nghiệm ngày 0': 'Two test cups on day 0', 'Có nước': 'Water', 'Không nước': 'No water',
+              'Ngày 0: gieo hạt, chỉ khác nước': 'Day 0: same cups, only water differs'},
+ 'k3-2.svg': {'Đếm hạt đậu': 'Counting the beans', 'Người lớn': 'An adult', 'giữ túi hạt': 'holds the bag',
+              'Đếm hạt trước và sau buổi': 'Count the beans before and after', '8 hạt mỗi cốc': '8 beans per cup'},
+ 'k3-3.svg': {'Nhật ký mầm': 'Sprout diary', 'Ngày 0': 'Day 0', 'Ngày 1': 'Day 1', 'Ngày 2': 'Day 2', 'Ngày 3': 'Day 3', 'Ngày 4': 'Day 4',
+              'Nhật ký mầm: mỗi ngày vẽ 1 hình': 'Sprout diary: draw 1 picture a day'},
+ 'g3-1.svg': {'Mèo Mướp xếp dép': 'Muop the Cat lines up the slippers', 'Mướp xếp dép cho ông': 'Muop tidies slippers'},
+ 'g3-2.svg': {'Sổ việc tốt bí mật': 'Secret good-deed notebook', 'Sổ bí mật': 'Secret notebook', 'Xếp dép cho ông': 'Grandpa’s slippers',
+              'Gấp khăn cho mẹ': 'Fold Mum’s towel', 'Rót nước cho bố': 'Water for Dad'},
+ 'g3-3.svg': {'Con nhỏ giúp mang khăn': 'The toddler carries a towel', '"Cảm ơn con đã giúp!"': '"Thank you for helping!"'},
  't9-3.svg': {'Số giờ ngủ khuyến nghị theo tuổi': 'Recommended sleep by age', 'Ngủ bao lâu mỗi ngày?': 'How much sleep a day?',
               '1–2 tuổi': 'Age 1–2', '11–14 giờ': '11–14 hours', '3–5 tuổi': 'Age 3–5', '10–13 giờ': '10–13 hours',
               '6–12 tuổi': 'Age 6–12', '9–12 giờ': '9–12 hours',
@@ -101,6 +111,12 @@ FIGS_EN = {
  'T3': [('t3-1.svg', 'Sock toss', 'Round 1 eyes closed, round 2 look at the basket first. Which round scores more?'),
         ('t3-2.svg', 'Tomorrow’s goal chart', 'The child draws a goal and 2 steps to reach it, then marks it the next evening.'),
         ('t3-3.svg', 'Two pictures for the toddler', 'The toddler picks 1 of 2 pictures and does that job straight away.')],
+ 'K3': [('k3-1.svg', 'Two test cups on day 0', 'Two identical cups with only one difference: water or no water.'),
+        ('k3-2.svg', 'Counting the beans', 'Dry beans are small objects: an adult holds the bag and counts before and after.'),
+        ('k3-3.svg', 'Sprout diary', 'The child draws one picture a day to see how the beans change.')],
+ 'G3': [('g3-1.svg', 'Muop the Cat lines up the slippers', 'Muop quietly lines up Grandpa’s slippers, with no need for praise.'),
+        ('g3-2.svg', 'Secret good-deed notebook', 'The older child writes down 3 secret good deeds for 3 days.'),
+        ('g3-3.svg', 'The toddler carries a towel', 'The toddler carries something light to someone and is thanked.')],
  'T5': [('t5-1.svg', 'Big rocks first', 'Important things are like big rocks: put them in first and everything fits. Leave them to last and there is no room.'),
         ('t5-2.svg', 'Order of the day', 'Each day: main job first, housework next, then play time.'),
         ('t5-3.svg', 'First – then', 'For the toddler: one job to do, then something they like.')],
@@ -170,7 +186,7 @@ page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynent
   <div class="box">
     <h3>About the English pages</h3>
     <p>The site is written in Vietnamese for Vietnamese families. We are translating it step by step.
-    In English so far: <a href="/en/courses/family-2-8/">Family 2–8</a>, Week 1 and the habits lessons of weeks 3, 5, 7 and 9 (the five fingers of the Foundation Hand).
+    In English so far: <a href="/en/courses/family-2-8/">Family 2–8</a>, weeks 1 and 3, and the habits lessons of weeks 5, 7 and 9 (the five fingers of the Foundation Hand).
     Pages marked <span class="vi-only">(Vietnamese)</span> or “Vietnamese only” are not translated yet; your browser’s Translate option can help with those.</p>
   </div>
   <h2>Every course makes two promises</h2>
@@ -347,6 +363,7 @@ Materials from other organisations belong to them; we only link to them.</p>
 
 <h2>Change log (English pages)</h2>
 <ul>
+<li>10 December 2026 (later): Week 3 is now fully in English: K3 Bean seeds sprouting and G3 Secret good deeds.</li>
 <li>10 December 2026: Four more English lessons: T3, T5, T7 and T9 of Family 2–8, so every finger of the Foundation Hand now opens an English lesson.</li>
 <li>3 November 2026: First English pages: home, Family, Personal, About, Get help now, Evidence, and Week 1 of Family 2–8. The full change log is on the <a href="/gioi-thieu/" hreflang="vi">Vietnamese About page</a>.</li>
 </ul>
@@ -396,7 +413,7 @@ VB = '/khoa-hoc/gia-dinh-2-8/'
 WEEKS_EN = [
  ('1', f'<a href="{T1}">I can do it myself</a>', f'<a href="{K1}">Float or sink?</a>', f'<a href="{G1}">Honest and light</a>', 'Older child: does the chosen job alone ≥4 of 7 days. Toddler: puts away 3 toys when reminded'),
  ('2', 'Try – fail – try again', 'Water: pour, measure, soak', 'Three thank-yous', 'Older: says “I’ll try another way”. Toddler: pours water from a small jug'),
- ('3', f'<a href="{CB}week-3/t3-look-at-the-goal-then-go/">Look at the goal, then go</a>', 'Bean seeds sprouting', 'Secret good deeds', 'Older: sets 1 goal and checks it. Toddler: picks 1 of 2 job pictures'),
+ ('3', f'<a href="{CB}week-3/t3-look-at-the-goal-then-go/">Look at the goal, then go</a>', f'<a href="{CB}week-3/k3-bean-seeds-sprouting/">Bean seeds sprouting</a>', f'<a href="{CB}week-3/g3-secret-good-deeds/">Secret good deeds</a>', 'Older: sets 1 goal and checks it. Toddler: picks 1 of 2 job pictures'),
  ('4', 'Before – During – After', 'How tall is the sprout?', 'Stop – Breathe – Talk', 'Older: draws a 3-step plan. Toddler: points to 2 feeling faces'),
  ('5', f'<a href="{CB}week-5/t5-important-things-first/">Important things first</a>', 'Light and shadow', 'My own housework', 'Older: main job first ≥4 of 7 days. Toddler: tidies up with a song'),
  ('6', 'Red light – green light', 'Slopes and force', 'Owning and fixing mistakes', 'Older: stops on signal ≥8/10. Toddler: ≥5/10'),
@@ -422,7 +439,7 @@ self-reliant habits, a curious, testing mind, and kind values. And there is less
 <tr><th>For</th><td>Parents, grandparents and carers of children aged 2–8</td></tr>
 <tr><th>Length</th><td>12 core weeks + 4 extension weeks, each with 3 sessions × 30 minutes. About 30 minutes of preparation per week</td></tr>
 <tr><th>You need</th><td>Things already at home, paper, chunky crayons. Children need no screens</td></tr>
-<tr><th>Status</th><td>All 16 weeks written in Vietnamese (weeks 13–16 added December 2026, Vietnamese only). Week 1 is translated and was tried in one family. The habits lessons of weeks 3, 5, 7 and 9 are translated but not yet tried</td></tr>
+<tr><th>Status</th><td>All 16 weeks written in Vietnamese (weeks 13–16 added December 2026, Vietnamese only). Week 1 is translated and was tried in one family. All of week 3 and the habits lessons of weeks 5, 7 and 9 are translated but not yet tried</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -447,7 +464,7 @@ self-reliant habits, a curious, testing mind, and kind values. And there is less
 
 <h2>The 12 weeks</h2>
 <p>Three sessions each week: <strong>T</strong> Habits, <strong>K</strong> Hands-on science (Look → Guess → Try → Tell), <strong>G</strong> Values and mindfulness.
-Linked lessons are in English: all of week 1 and the habits (T) lessons of weeks 3, 5, 7 and 9. For the others, open the <a href="{VB}" hreflang="vi">Vietnamese course page</a>; your browser can translate it.</p>
+Linked lessons are in English: all of weeks 1 and 3, and the habits (T) lessons of weeks 5, 7 and 9. For the others, open the <a href="{VB}" hreflang="vi">Vietnamese course page</a>; your browser can translate it.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Week</th><th>T – Habits</th><th>K – Science</th><th>G – Values</th><th>Measurable goal</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
@@ -713,6 +730,8 @@ lesson(G1, 'G1', 'Honest and light',
 # ======================= Tuần 3, 5, 7, 9 – bài T (ngón trỏ, giữa, áp út, út); dịch 10/12/2026 =======================
 T3 = CB + 'week-3/t3-look-at-the-goal-then-go/'
 T5 = CB + 'week-5/t5-important-things-first/'
+K3 = CB + 'week-3/k3-bean-seeds-sprouting/'
+G3 = CB + 'week-3/g3-secret-good-deeds/'
 T7 = CB + 'week-7/t7-the-talking-stick/'
 T9 = CB + 'week-9/t9-look-after-my-plant/'
 UPD = '10 December 2026'
@@ -764,7 +783,7 @@ lesson(T3, 'T3', 'Look at the goal, then go',
  sec(10, 'Sources and labels', ul([
    f'{V} The activities guide from the {HARVARD_EN} suggests games that help children aged 5–7 practise attention, memory and planning.',
    f'{E} The “tomorrow’s goal” chart and the sock toss were designed by daynentang.com; there is no study of them.']))
- ], prev=vi('tuan-2/g2-ba-dieu-cam-on', 'G2 – Three thank-yous'), nxt=vi('tuan-3/k3-hat-dau-nay-mam', 'K3 – Bean seeds sprouting'),
+ ], prev=vi('tuan-2/g2-ba-dieu-cam-on', 'G2 – Three thank-yous'), nxt=(K3, 'K3 – Bean seeds sprouting'),
  week=3, draft=True, updated=UPD)
 
 # ---------- T5 ----------
@@ -873,5 +892,89 @@ lesson(T9, 'T9', 'Look after my plant',
    f'{E} The “what plants need – what I need” chart and the 4-step bedtime routine were designed by daynentang.com.']))
  ], prev=vi('tuan-8/g8-cam-on-nguoi-lao-dong', 'G8 – Thanking workers'), nxt=vi('tuan-9/k9-khung-long-va-hoa-thach', 'K9 – Dinosaurs and fossils'),
  week=9, draft=True, updated=UPD)
+
+# ---------- K3 (dịch 10/12/2026) ----------
+WARNEKEN08 = '<a href="https://scholars.duke.edu/publication/1458228">source</a>'
+lesson(K3, 'K3', 'Bean seeds sprouting',
+ 'Science lesson for week 3: plant mung beans, guess what a seed needs to sprout, and start a sprout diary.',
+ ['Strand B – Hands-on science', 'Week 3, session 2', '20–25 minutes + 2 minutes a day'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> sets up 2 test cups (with water and without water), makes a guess and draws day 0 in the diary.',
+   '<strong>Toddler:</strong> waters the bean cup with a spoon and points to the cup when asked “Where’s the plant?”.'])),
+ sec(2, 'Get ready (5 minutes)', ul(['About 20 dry mung beans (an adult holds the bag).', '2 clear plastic cups, cotton wool or a folded paper towel.',
+   'Tape and a pen for the labels “Water” and “No water”.', 'A sheet of paper ruled as a 7-day diary.'])),
+ sec(3, 'Opening (2 minutes)', '<p>Show the child one bean: “This seed is so small. How can it become a plant? What does a seed need?” Write down the child’s ideas.</p>'),
+ sec(4, 'Main activity – Look → Guess → Try → Tell', '<h3>Older child (15–20 minutes)</h3>' + ol([
+   '<strong>Look:</strong> the child looks at a bean, feels the skin and draws it in the “Day 0” box.',
+   '<strong>Guess:</strong> the “Water” cup and the “No water” cup: which one will sprout? The child writes down a guess.',
+   '<strong>Try:</strong> line both cups with cotton wool. The child counts 8 beans into each cup. Only the cotton in the “Water” cup is made wet.',
+   'Put the 2 cups side by side in a bright place out of strong sun. The two cups must be the same except for the water.',
+   '<strong>Tell:</strong> the child explains to the toddler what they did. Every day the child looks and draws 1 picture.']) +
+   '<h3>Toddler (5 minutes)</h3>' + ol(['An adult holds the beans; the toddler does not hold any.', 'The toddler waters the “Water” cup with a small spoon (an adult holds the cup).',
+   'Every morning ask: “Where’s the plant?” The toddler points to the cup. When the sprouts come up, let the toddler touch them gently.'])),
+ sec(5, 'Questions to talk about', ol(['Why must the two cups be the same except for the water?', 'How many days do you think it will take for sprouts to appear?',
+   'Apart from water, what else might a seed need? What shall we test next time?'])),
+ sec(6, 'Safety', ul(['<strong>Dry beans are small objects and a choking risk for children under 3.</strong> An adult holds the bag; count the beans before and after the session.',
+   'The toddler only waters and watches, and never holds the beans.', 'Do not eat the beans or the sprouts from the experiment.',
+   'Throw away any cup that goes mouldy and wash hands. Wash hands every time after touching the beans.'])),
+ sec(7, 'For the parent teaching alone', mom_en('16 mung beans, 2 clear plastic cups, cotton wool, a pen. 20 minutes in total.', [
+   ('Minutes 0–2 – Opening.', 'Ask: “What does a seed need to become a plant?” Write down the child’s ideas.'),
+   ('Minutes 2–5 – Labels.', 'The older child sticks on the labels “Water” and “No water”.'),
+   ('Minutes 5–12 – Planting.', 'The older child counts 8 beans per cup. You hold the bag. The toddler waters the “Water” cup with a spoon.'),
+   ('Minutes 12–17 – Diary.', 'The older child draws day 0 and writes the guess.'),
+   ('Minutes 17–20 – Tidy up.', 'Count the leftover beans, put the bag up high, everyone washes hands.')], [
+   ('Every day (2 minutes):', 'the older child draws 1 picture; the toddler points to “where’s the plant”. Keep the cotton in the “Water” cup damp.'),
+   ('Send the other parent one line:', 'which cup the child thinks will sprout.')])),
+ sec(8, 'Review', ul(['<strong>After 1 day:</strong> compare the 2 cups. Is there any difference yet?',
+   '<strong>After 1 week:</strong> the child tells the result: was the guess right or different? Next week’s lesson K4 measures the sprouts.'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{E} A test where “only one thing changes” (here, water) is a simple way for children to practise a fair comparison.',
+   f'{E} Under this project’s safety rule, dry beans count as small objects that are dangerous for children under 3; an adult holds the beans.',
+   f'{E} Sprouting time depends on the seed and the temperature; we do not give a number of days so the child can observe for themselves.']))
+ ], prev=(T3, 'T3 – Look at the goal, then go'), nxt=(G3, 'G3 – Secret good deeds'), week=3, draft=True, updated=UPD)
+
+# ---------- G3 (dịch 10/12/2026) ----------
+lesson(G3, 'G3', 'Secret good deeds',
+ 'Values lesson for week 3: the child does a secret good deed for someone at home and notices the joy of helping.',
+ ['Strand C – Values and mindfulness', 'Week 3, session 3', '15–25 minutes'], [
+ sec(1, 'Goals', ul(['<strong>Older child:</strong> does 1 secret good deed a day for 3 days, without needing praise, and talks about how it felt.',
+   '<strong>Toddler:</strong> carries 1 light object to someone when asked.'])),
+ sec(2, 'Get ready (5 minutes)', ul(['The story below.', '1 small notebook as the older child’s “secret notebook”.', '1–2 light, big objects (a towel, a small cushion) for the toddler to carry.'])),
+ sec(3, 'Opening (2 minutes)', '<p>“Has anyone ever done something kind for you without you knowing who it was?” Then tell the story.</p>'),
+ sec(4, 'Main activity', '<h3>Story: Muop the Cat and Grandpa’s slippers</h3>' +
+   """<blockquote class="story">
+<p>Whenever Muop the Cat’s grandpa came back from the garden, his slippers always ended up one here, one there.</p>
+<p>One morning Muop got up early. Quietly, Muop lined up Grandpa’s slippers neatly by the door, toes pointing out so Grandpa could slip them on easily.</p>
+<p>Grandpa came out and was surprised: “Who lined up my slippers?” Muop hid behind the door, smiling, and said nothing.</p>
+<p>Grandpa put on his slippers and whistled as he walked. Muop felt warm inside, like early-morning sunshine.</p>
+<p>From that day on, every morning Muop had a secret job. Muop didn’t need anyone’s praise. Seeing Grandpa happy was enough.</p>
+</blockquote><p class="small muted">A new story written for daynentang.com.</p>""" +
+   '<h3>Older child (10–15 minutes)</h3>' + ol([
+   'Ask: “Why didn’t Muop tell Grandpa? What made Muop happy?”',
+   'Think of 5 small good deeds together that can be done in secret: line up slippers, fold a towel, pour a glass of water ready, put the toddler’s toys away, make a drawing as a gift.',
+   'The child picks 3 deeds for the next 3 days and writes or draws them in the secret notebook.',
+   'Every evening, the child tells you in private: what they did, how the person reacted, how they felt.']) +
+   '<h3>Toddler (5 minutes)</h3>' + ol(['Ask: “Can you take the towel to Mum?” Point to the person.', 'The person says: “Thank you for helping!”',
+   'Repeat 2–3 times with different people at home.'])),
+ sec(5, 'Questions to talk about', ol(['How does it feel to help someone when nobody knows?', 'Who at home often does “secret” good deeds for you?',
+   'Outside our family, who could you help?'])),
+ sec(6, 'Safety', ul(['Good deeds must be safe: no carrying hot water, no climbing, no knives or scissors.', 'The toddler only carries light, soft things.', SMALL_EN])),
+ sec(7, 'For the parent teaching alone', mom_en('the story, a small notebook, 1 towel. 15–20 minutes in total.', [
+   ('Minutes 0–2 – Opening.', 'Ask: “Has anyone done something kind for you without you knowing?”'),
+   ('Minutes 2–6 – Story.', 'Read the Muop the Cat story slowly.'),
+   ('Minutes 6–9 – Toddler carries things.', '2–3 turns; the person thanks the toddler.'),
+   ('Minutes 9–17 – Secret notebook.', 'The older child picks 3 deeds for 3 days and writes them in the notebook.'),
+   ('Minutes 17–20 – Set a time to talk.', 'Agree that every evening the child tells you in private.')], [
+   ('Important:', 'no presents or sweets for good deeds. Just say thank you and ask how the child feels (see sources).'),
+   ('If you discover a secret good deed:', 'pretend you don’t know and say out loud: “Who helped me? I’m so happy!”'),
+   ('Send the other parent one line:', 'the child’s first secret good deed.')])),
+ sec(8, 'Review', ul(['<strong>After 1 day:</strong> in the evening, ask the older child privately: “What was today’s secret job?”',
+   '<strong>After 1 week:</strong> the child picks 1 good deed for someone outside the family, for example thanking the cleaner or giving a drawing to a neighbour.'])),
+ sec(9, 'After-session journal', JOURNAL_EN),
+ sec(10, 'Sources and labels', ul([
+   f'{V} 20-month-olds who were given a material reward for helping later helped less; children given verbal praise or no reward kept helping (Warneken &amp; Tomasello 2008, <em>Developmental Psychology</em> 44(6): 1785–1788, {WARNEKEN08}).',
+   f'{I} That is why this lesson gives no rewards for good deeds; the study was done with very young children in a laboratory.',
+   f'{E} The “Muop the Cat” story is completely new, written for this project.']))
+ ], prev=(K3, 'K3 – Bean seeds sprouting'), nxt=vi('tuan-4/t4-truoc-trong-sau', 'Week 4: T4 – Before – During – After'), week=3, draft=True, updated=UPD)
 
 print('EN pages built')
