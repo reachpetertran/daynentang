@@ -210,7 +210,7 @@ page('/en/', 'Day Nen Tang – foundations for life, free self-study – daynent
 
 # ======================= Gia đình =======================
 FAM = [
- ('Family 2–8: The Foundation Hand', 'Self-reliant habits, hands-on science and kind values through 30 minutes of play.', '12 weeks', '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/', 'Some lessons in English'),
+ ('Family 2–8: The Foundation Hand', 'Self-reliant habits, hands-on science and kind values through 30 minutes of play.', '16 weeks', '/en/courses/family-2-8/', '/khoa-hoc/gia-dinh-2-8/', 'Some lessons in English'),
  ('Our family values', 'Agree on 3–5 family values and house rules; a 15-minute family meeting each week.', '4 weeks', None, '/khoa-hoc/gia-tri-nha-minh/', ''),
  ('Our family money', 'A monthly budget, an emergency fund, teaching children to earn, save and spend.', '6 weeks', None, '/khoa-hoc/tien-nha-minh/', ''),
  ('Sharing housework fairly', 'Divide housework fairly; age-appropriate chore charts for children.', '4 weeks', None, '/khoa-hoc/viec-nha-chia-deu/', ''),
@@ -420,9 +420,9 @@ self-reliant habits, a curious, testing mind, and kind values. And there is less
 <div class="table-wrap"><table>
 <tbody>
 <tr><th>For</th><td>Parents, grandparents and carers of children aged 2–8</td></tr>
-<tr><th>Length</th><td>12 weeks × 3 sessions × 30 minutes. About 30 minutes of preparation per week</td></tr>
+<tr><th>Length</th><td>12 core weeks + 4 extension weeks, each with 3 sessions × 30 minutes. About 30 minutes of preparation per week</td></tr>
 <tr><th>You need</th><td>Things already at home, paper, chunky crayons. Children need no screens</td></tr>
-<tr><th>Status</th><td>All 12 weeks written in Vietnamese. Week 1 is translated and was tried in one family. The habits lessons of weeks 3, 5, 7 and 9 are translated but not yet tried</td></tr>
+<tr><th>Status</th><td>All 16 weeks written in Vietnamese (weeks 13–16 added December 2026, Vietnamese only). Week 1 is translated and was tried in one family. The habits lessons of weeks 3, 5, 7 and 9 are translated but not yet tried</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -451,6 +451,7 @@ Linked lessons are in English: all of week 1 and the habits (T) lessons of weeks
 <div class="table-wrap"><table>
 <thead><tr><th>Week</th><th>T – Habits</th><th>K – Science</th><th>G – Values</th><th>Measurable goal</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
+<p>Weeks 13–16, “The hand goes further”, are an optional extension in Vietnamese only: packing your own bag, how long a minute is, needs and wants, sorting household waste, sound, dissolving, air and fair tests. See the <a href="{VB}" hreflang="vi">Vietnamese course page</a>.</p>
 <p class="small muted">“Older child” = about 7 years old; “toddler” = about 2 years old. Adjust to your own children’s ages.</p>
 
 <h2>One 30-minute session</h2>

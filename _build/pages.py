@@ -15,7 +15,7 @@ tay_html = ban_tay(NGON, 'Bàn tay nền tảng: bấm từng ngón để xem th
                    'Bàn tay nền tảng của khóa Gia đình 2–8 tuổi. Bấm từng ngón tay.', 'Xem bài')
 
 KHOA = [  # tên, số tuần, mô tả, nhóm tuổi, màu, hình, link
- ('Gia đình 2–8 tuổi: Bàn tay nền tảng', 12, '3 buổi mỗi tuần, 30 phút. Thói quen tự chủ, tư duy khám phá, giá trị tử tế bằng đồ có sẵn trong nhà. Trẻ không cần màn hình.', '2-8', 'sun', 'tay', U28),
+ ('Gia đình 2–8 tuổi: Bàn tay nền tảng', 16, '3 buổi mỗi tuần, 30 phút. Thói quen tự chủ, tư duy khám phá, giá trị tử tế bằng đồ có sẵn trong nhà. Trẻ không cần màn hình.', '2-8', 'sun', 'tay', U28),
  ('Gia đình 0–2 tuổi – Giao và Đáp', 8, '5 phút mỗi ngày: đáp lại lời "giao" của em bé, đọc sách từ sớm, vận động, ngủ an toàn.', '0-2', 'coral', 'cham', '/khoa-hoc/gia-dinh-0-2/'),
  ('Gia đình có con 10–14', 7, 'Thời gian riêng, lắng nghe để con muốn kể, điện thoại và mạng xã hội, áp lực bạn bè.', '10-14', 'plum', 'song', '/khoa-hoc/gia-dinh-10-14/'),
  ('Giá trị nhà mình', 4, 'Chọn 3–5 giá trị, biến thành việc làm, đặt nội quy và họp gia đình 15 phút mỗi tuần.', 'ca-nha', 'coral', 'tim', '/khoa-hoc/gia-tri-nha-minh/'),
@@ -85,7 +85,7 @@ page('/', 'Dạy Nền Tảng – nền tảng làm người, tự học miễn 
 
 # ---------------- Gia đình ----------------
 FAMILY = [
- ('G3','Gia đình 2–8 tuổi','Thói quen tự chủ, khám phá khoa học, giá trị tử tế qua 30 phút chơi.','12 tuần','/khoa-hoc/gia-dinh-2-8/',True),
+ ('G3','Gia đình 2–8 tuổi','Thói quen tự chủ, khám phá khoa học, giá trị tử tế qua 30 phút chơi.','16 tuần','/khoa-hoc/gia-dinh-2-8/',True),
  ('G1','Giá trị nhà mình','Cả nhà thống nhất 3–5 giá trị và nội quy; họp gia đình 15 phút mỗi tuần.','4 tuần','/khoa-hoc/gia-tri-nha-minh/',True),
  ('G6','Tiền nhà mình','Bảng thu chi tháng, quỹ khẩn cấp, dạy con làm – tiết kiệm – chi.','6 tuần','/khoa-hoc/tien-nha-minh/',True),
  ('G7','Việc nhà chia đều','Phân công việc nhà công bằng; bảng việc nhà theo tuổi cho con.','4 tuần','/khoa-hoc/viec-nha-chia-deu/',True),
@@ -230,6 +230,7 @@ Tài liệu của tổ chức khác thuộc quyền của họ; chúng tôi ch�
 <li>28/10/2026: Mở khóa Việc nhà chia đều (4 tuần, 8 bài, bản chưa dạy thử) kèm 18 hình và Bảng việc nhà.</li>
 <li>28/10/2026: Mở khóa Tiền nhà mình (6 tuần, 12 bài, bản chưa dạy thử) kèm 26 hình, Bảng thu chi và Hũ ba ngăn.</li>
 <li>28/10/2026: Mở khóa Giá trị nhà mình (4 tuần, 8 bài, bản chưa dạy thử) kèm 26 hình, Phiếu giá trị và Biên bản họp gia đình.</li>
+<li>10/12/2026: Thêm 4 tuần mở rộng "Bàn tay đi xa" (tuần 13–16, bản chưa dạy thử) cho khóa Gia đình 2–8, kèm 12 hình.</li>
 <li>28/10/2026: Thêm bài tuần 9–12 (bản chưa dạy thử) kèm 36 hình; khóa Gia đình 2–8 đủ 12 tuần.</li>
 <li>28/10/2026: Thêm bài tuần 5–8 (bản chưa dạy thử) kèm 36 hình, có sơ đồ quy trình và sơ đồ nguyên lý; thêm 3 sơ đồ ở trang khóa học.</li>
 <li>28/10/2026: Thêm 36 hình minh họa tự vẽ cho 12 bài học (cùng giấy phép CC BY-NC-SA 4.0; nhân vật là con vật tự sáng tác, không dùng ảnh trẻ em).</li>

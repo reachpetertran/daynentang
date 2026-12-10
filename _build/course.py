@@ -16,12 +16,19 @@ WEEKS = [
  ('9','<a href="tuan-9/t9-cham-cay-cua-minh/">Chăm cây của mình: ngủ, ăn, vận động</a>','<a href="tuan-9/k9-khung-long-va-hoa-thach/">Khủng long và hóa thạch</a>','<a href="tuan-9/g9-di-cham-an-cham/">Đi chậm, ăn chậm</a>','Giờ ngủ đều ≥5/7 ngày (cả hai bé)'),
  ('10','<a href="tuan-10/t10-goc-binh-tinh/">Góc bình tĩnh khi giận</a>','<a href="tuan-10/k10-thiet-ke-thuyen/">Thiết kế thuyền chở nhiều đồ nhất</a>','<a href="tuan-10/g10-giu-loi-hua/">Giữ lời hứa nhỏ</a>','7t: tự dùng góc bình tĩnh 1 lần. 2t: chấp nhận ôm hoặc thở cùng'),
  ('11','<a href="tuan-11/t11-chau-rau-gia-dinh/">Cả bàn tay: chậu rau gia đình</a>','<a href="tuan-11/k11-con-hoi-con-thu/">Con hỏi – con thử</a>','<a href="tuan-11/g11-tu-te-voi-chinh-minh/">Tử tế với chính mình</a>','7t: tự đặt câu hỏi và dự đoán. 2t: gọi tên 3 bộ phận cây'),
- ('12','<a href="tuan-12/t12-le-ban-tay-nen-tang/">Lễ Bàn tay nền tảng</a>','<a href="tuan-12/k12-trien-lam-khoa-hoc/">Triển lãm khoa học gia đình</a>','<a href="tuan-12/g12-on-gia-tri-va-uoc-nguyen/">Ôn 4 giá trị, vẽ ước nguyện</a>','Đánh giá cuối khóa'),
+ ('12','<a href="tuan-12/t12-le-ban-tay-nen-tang/">Lễ Bàn tay nền tảng</a>','<a href="tuan-12/k12-trien-lam-khoa-hoc/">Triển lãm khoa học gia đình</a>','<a href="tuan-12/g12-on-gia-tri-va-uoc-nguyen/">Ôn 4 giá trị, vẽ ước nguyện</a>','Đánh giá sau 12 tuần'),
+]
+EXT_WEEKS = [
+ ('13','<a href="tuan-13/t13-tu-xep-tui-di-choi/">Tự xếp túi đi chơi</a>','<a href="tuan-13/k13-dien-thoai-coc-giay/">Điện thoại cốc giấy</a>','<a href="tuan-13/g13-thay-phien/">Đến lượt ai? Thay phiên</a>','7t: tự xếp túi theo danh sách 2 lần. 2t: cho 2 món vào túi'),
+ ('14','<a href="tuan-14/t14-mot-phut-dai-bao-lau/">Một phút dài bao lâu?</a>','<a href="tuan-14/k14-tan-hay-khong-tan/">Tan hay không tan?</a>','<a href="tuan-14/g14-ai-dang-can-giup/">Ai đang cần giúp?</a>','7t: tự giúp người 2 lần. 2t: nhặt đồ rơi đưa lại'),
+ ('15','<a href="tuan-15/t15-can-hay-muon/">Cần hay muốn?</a>','<a href="tuan-15/k15-khong-khi-co-that-khong/">Không khí có thật không?</a>','<a href="tuan-15/g15-rac-nha-minh-di-dau/">Rác nhà mình đi đâu?</a>','7t: chờ 7 ngày cho món "muốn"; tắt vòi khi đánh răng ≥5/7 ngày'),
+ ('16','<a href="tuan-16/t16-ke-hoach-theo-ban-tay/">Kế hoạch theo bàn tay</a>','<a href="tuan-16/k16-thu-cong-bang/">Thử công bằng</a>','<a href="tuan-16/g16-thu-cam-on/">Thư cảm ơn, nhìn lại 16 tuần</a>','Đánh giá sau 16 tuần'),
 ]
 rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in WEEKS)
+ext_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT_WEEKS)
 
 page(BASE, 'Gia đình 2–8 tuổi: Bàn tay nền tảng',
- 'Khóa 12 tuần miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
+ 'Khóa 12 tuần (thêm 4 tuần mở rộng) miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
 f'''
 <p class="eyebrow">Gia đình · Khóa G3 · Đang thử nghiệm</p>
 <h1>Gia đình 2–8 tuổi: Bàn tay nền tảng</h1>
@@ -31,9 +38,9 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <tbody>
 <tr><th>Dành cho</th><td>Bố mẹ, ông bà, người chăm sóc trẻ 2–8 tuổi</td></tr>
-<tr><th>Thời lượng</th><td>12 tuần × 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
+<tr><th>Thời lượng</th><td>12 tuần chính + 4 tuần mở rộng, mỗi tuần 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
 <tr><th>Cần có</th><td>Đồ có sẵn trong nhà, giấy, bút sáp to. Trẻ không cần màn hình</td></tr>
-<tr><th>Tình trạng</th><td>Đủ 12 tuần (tuần 2–12 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
+<tr><th>Tình trạng</th><td>Đủ 16 tuần (tuần 2–16 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -61,6 +68,11 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
+<h3>Mở rộng 4 tuần: Bàn tay đi xa (tuần 13–16)</h3>
+<p>Sau Lễ Bàn tay nền tảng, con mang năm thói quen ra những việc mới: đi chơi, thời gian, tiền, đồ dùng chung và người khác. Làm tiếp ngay hoặc nghỉ vài tuần rồi làm đều được.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
+<tbody>{ext_rows}</tbody></table></div>
 <p class="small muted">7t = con khoảng 7 tuổi; 2t = con khoảng 2 tuổi. Điều chỉnh theo tuổi con nhà bạn.</p>
 
 <h2>Một buổi 30 phút</h2>
@@ -77,7 +89,7 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <p>Gặp khó khăn hay nghĩ ra cách hay? <a href="/chia-se/?bai=chung#gui">Chia sẻ</a> ẩn danh hoặc công khai. Chia sẻ của các gia đình giúp chúng tôi sửa bài sát thực tế hơn.</p>
 
 <h2>Theo dõi tiến bộ</h2>
-<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12: 0 = chưa, 1 = cần nhắc, 2 = tự làm.
+<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12 (và tuần 16 nếu làm phần mở rộng): 0 = chưa, 1 = cần nhắc, 2 = tự làm.
 Ghi thêm số lần bố mẹ khen cụ thể và số lần la mắng trong 3 ngày. Đây là cách tự theo dõi, không phải bài kiểm tra.</p>
 
 <h2>Căn cứ phương pháp</h2>
