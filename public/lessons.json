@@ -1,0 +1,2177 @@
+{
+ "phien_ban": "v1",
+ "site": "daynentang.com",
+ "giay_phep": "CC BY-NC-SA 4.0",
+ "so_bai": 225,
+ "bai": [
+  {
+   "id": "15-phut-moi-ngay/tuan-1/an-uong-khi-lam-ca",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 1,
+   "tieu_de": "Bài 3: Ăn, uống khi làm ca",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 3: uống nước đủ khi làm ca, hộp cơm an toàn theo năm chìa khóa của WHO.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-1/an-uong-khi-lam-ca/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-1/gio-cua-minh",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 1,
+   "tieu_de": "Bài 1: 15 phút của mình",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 1: chọn giờ và chỗ cố định cho 15 phút tự học, viết kế hoạch Nếu… thì…, bắt đầu Sổ 15 phút.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-1/gio-cua-minh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-1/lam-viec-khi-nong",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 1,
+   "tieu_de": "Bài 5: Làm việc khi trời nóng",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 5: làm việc khi trời nóng, uống nước, nghỉ mát, nhận ra kiệt sức vì nóng và sốc nhiệt.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-1/lam-viec-khi-nong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-1/nghi-ngan-gian-co",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 1,
+   "tieu_de": "Bài 4: Nghỉ ngắn, giãn cơ",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 4: nghỉ ngắn giữa ca, năm động tác giãn cơ nhẹ cho cổ, vai, cổ tay, lưng, bắp chân.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-1/nghi-ngan-gian-co/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-1/ngu-du-khi-lam-ca",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 1,
+   "tieu_de": "Bài 2: Ngủ đủ khi làm ca",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 2: ngủ đủ khi làm ca, chuẩn bị chỗ ngủ ban ngày tối, yên, mát, ghi giờ ngủ 3 ngày.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-1/ngu-du-khi-lam-ca/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-2/do-bao-ho-tieng-on",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 2,
+   "tieu_de": "Bài 7: Đồ bảo hộ và tiếng ồn",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 7: đồ bảo hộ đúng việc, phép thử 1 mét cho tiếng ồn, chăm sóc đồ bảo hộ.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-2/do-bao-ho-tieng-on/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-2/dung-viec-va-bao-cao",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 2,
+   "tieu_de": "Bài 8: Dừng việc nguy hiểm, báo cáo",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 8: quyền dừng việc khi thấy rõ nguy cơ đe dọa tính mạng, báo cáo ba phần, báo cả suýt tai nạn.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-2/dung-viec-va-bao-cao/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-2/len-mot-bac",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 2,
+   "tieu_de": "Bài 10: Lên một bậc trong nghề",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 10: chọn một kỹ năng kế tiếp để lên một bậc trong nghề, hỏi tổ trưởng ba câu, lập kế hoạch 4 tuần.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-2/len-mot-bac/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-2/nhan-ra-nguy-co",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 2,
+   "tieu_de": "Bài 6: Nhận ra nguy cơ",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 6: năm câu hỏi trước việc mới, săn sáu mối nguy thường gặp ở chỗ làm.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-2/nhan-ra-nguy-co/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-2/on-de-nho-lau",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 2,
+   "tieu_de": "Bài 9: Học 15 phút, nhớ lâu",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 9: học 15 phút để nhớ lâu bằng tự hỏi – tự trả lời và ôn giãn cách.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-2/on-de-nho-lau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-3/chia-luong",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 3,
+   "tieu_de": "Bài 12: Chia lương, đọc phiếu lương",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 12: chia lương bốn phần ngay khi nhận, quỹ dự phòng, đọc phiếu lương và so với sổ giờ làm.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-3/chia-luong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-3/chu-tin",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 3,
+   "tieu_de": "Bài 14: Chữ tín ở chỗ làm",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 14: chữ tín ở chỗ làm qua bốn việc nhỏ: đúng giờ, giữ lời, nói thật, nhận lỗi bốn bước.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-3/chu-tin/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-3/luong-di-dau",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 3,
+   "tieu_de": "Bài 11: Tiền đi đâu?",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 11: ghi chi 7 ngày để thấy tiền đi đâu, phân biệt cần và muốn.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-3/luong-di-dau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-3/tranh-bay-tien",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 3,
+   "tieu_de": "Bài 13: Tránh bẫy tiền và bẫy việc làm",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 13: nhận ra lừa đảo việc làm, không đặt cọc, không giao bản chính giấy tờ, tránh vay nóng.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-3/tranh-bay-tien/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-3/tu-te-noi-lam",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 3,
+   "tieu_de": "Bài 15: Tử tế nơi làm việc",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 15: tử tế nơi làm việc, chỉ việc cho người mới, cảm ơn cụ thể, xử lý khi bị quấy rối.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-3/tu-te-noi-lam/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-4/gan-con-khi-o-xa",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 4,
+   "tieu_de": "Bài 18: Gần con khi ở xa",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 18: gần con khi ở xa, cuộc gọi 10 phút với câu hỏi mở, giờ gọi cố định, nhờ người chăm con đồng hành.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-4/gan-con-khi-o-xa/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-4/goi-ten-cam-xuc",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 4,
+   "tieu_de": "Bài 16: Gọi tên cảm xúc, thở chậm",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 16: dừng tay, gọi tên cảm xúc, thở chậm 1–3 phút trước khi nói hay làm.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-4/goi-ten-cam-xuc/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-4/khi-qua-tai",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 4,
+   "tieu_de": "Bài 17: Khi quá tải, khi nào cần giúp",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 17: nhận ra quá tải kéo dài, ba bậc tìm giúp, khi nào cần gọi ngay.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-4/khi-qua-tai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-4/nguoi-co-the-nho",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 4,
+   "tieu_de": "Bài 19: Người có thể nhờ",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 19: vòng người có thể nhờ, ghi 3 người, giữ quan hệ bằng việc nhỏ đều đặn.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-4/nguoi-co-the-nho/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "15-phut-moi-ngay/tuan-4/xem-lai-bon-tuan",
+   "khoa": "15-phut-moi-ngay",
+   "tuan": 4,
+   "tieu_de": "Bài 20: Xem lại bốn tuần, giữ thói quen",
+   "mo_ta": "Khóa 15 phút mỗi ngày, bài 20: xem lại bốn tuần, chấm 0–1–2, chọn ba thói quen giữ trong 30 ngày tới.",
+   "url": "https://daynentang.com/khoa-hoc/15-phut-moi-ngay/tuan-4/xem-lai-bon-tuan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-1/tam-tri-cung-can-cham",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Tâm trí cũng cần chăm",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 1: tâm trí cũng cần chăm mỗi ngày; nhiệt kế tâm trí 0–10; dấu hiệu nên gặp nhân viên y tế.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-1/tam-tri-cung-can-cham/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-2/goi-ten-tho-cham",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Gọi tên cảm xúc, thở chậm",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 2: gọi tên cảm xúc bằng một câu ngắn và thở chậm một phút.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-2/goi-ten-tho-cham/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-3/neo-lai",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Neo lại khi cảm xúc dâng cao",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 3: neo lại khi cảm xúc dâng cao bằng ba bước Chậm – Để ý – Quay về và cách gọi tên 5–4–3–2–1.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-4/viec-nho-co-y-nghia",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Một việc nhỏ có ý nghĩa mỗi ngày",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 4: kích hoạt hành vi – làm một việc nhỏ có ý nghĩa mỗi ngày theo kế hoạch, không chờ có hứng.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-4/viec-nho-co-y-nghia/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-5/giac-ngu",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Giấc ngủ khi lòng không yên",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 5: giờ dậy cố định, giường để ngủ, dậy khi nằm lâu không ngủ được, một ngày giúp giấc ngủ.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-5/giac-ngu/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-6/lo-lang-vong-vo",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Lo lắng và suy nghĩ vòng vo",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 6: phân biệt lo làm được và lo không làm được; giờ lo 15 phút; để ý nghĩ trôi qua.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-6/lo-lang-vong-vo/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-7/giai-quyet-van-de",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Giải quyết vấn đề từng bước",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 7: giải quyết một vấn đề nhỏ theo 5 bước; tách vấn đề to thành phần tự lo, phần cần giúp, phần để sau.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-7/giai-quyet-van-de/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-8/ket-noi",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Kết nối, người mình có thể nhờ",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 8: vẽ vòng người có thể nhờ, câu mở lời ngắn, và cách nghe khi người khác kể.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-8/ket-noi/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-9/ruou-bia-man-hinh",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Rượu bia, chất kích thích, màn hình khi buồn",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 9: rượu bia, thuốc lá, chất kích thích, lướt mạng khi buồn; dịu ngắn nặng dài; câu ",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-9/ruou-bia-man-hinh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "cham-tam-tri-co-ban/tuan-10/ke-hoach-giu-vung",
+   "khoa": "cham-tam-tri-co-ban",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Kế hoạch giữ vững và khi nào cần giúp",
+   "mo_ta": "Khóa Chăm tâm trí cơ bản, bài 10: viết Kế hoạch giữ vững 6 bước lúc bình tĩnh; khi nào cần giúp ngay; cách hỏi thẳng và ở bên người đang khó.",
+   "url": "https://daynentang.com/khoa-hoc/cham-tam-tri-co-ban/tuan-10/ke-hoach-giu-vung/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-1/nhan-ra-loi-giao",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Nhận ra lời \"giao\" của con",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 1: nhận ra lời ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-1/nhan-ra-loi-giao/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-2/dap-lai",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Đáp lại",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 2: đáp lại lời giao của con bằng nụ cười, cái chạm, lời nói, ngay và ấm áp.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-2/dap-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-3/goi-ten",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Gọi tên",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 3: gọi tên đồ vật, việc làm và cảm xúc của con; nói to việc mình đang làm.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-3/goi-ten/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-4/thay-phien-va-cho",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Thay phiên và chờ",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 4: thay phiên và chờ: đến lượt con thì bố mẹ chờ đếm thầm 5–10, chơi ú òa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-4/thay-phien-va-cho/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-5/ket-thuc-va-bat-dau",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Kết thúc và bắt đầu",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 5: nhận ra khi con muốn dừng hay muốn đổi trò; để con dẫn; kèm hướng dẫn ngủ an toàn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-5/ket-thuc-va-bat-dau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-6/doc-sach-hat-ke",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Đọc sách, hát, kể chuyện",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 6: đọc sách, hát, kể chuyện cùng con từ lúc mới sinh; làm sách tranh từ đồ trong nhà.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-6/doc-sach-hat-ke/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-7/van-dong-do-choi-tu-lam",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Vận động và đồ chơi tự làm",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 7: vận động mỗi ngày theo tuổi và đồ chơi tự làm an toàn từ đồ có sẵn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-7/van-dong-do-choi-tu-lam/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met",
+   "khoa": "gia-dinh-0-2",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Khi con khóc, khi bố mẹ mệt",
+   "mo_ta": "Khóa Gia đình 0–2 tuổi, bài 8: kế hoạch khi con khóc mãi, chăm sóc bố mẹ, mốc phát triển và đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-1/hieu-tuoi-10-14",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Hiểu tuổi 10–14 và thời gian riêng",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 1: hiểu những thay đổi của tuổi 10–14 và bắt đầu thời gian riêng 15 phút với con.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-1/hieu-tuoi-10-14/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-2/lang-nghe-de-con-ke",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Lắng nghe để con muốn kể",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 2: lắng nghe để con muốn kể: dừng việc, nghe hết, nhắc lại, hỏi thêm, khuyên sau.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-2/lang-nghe-de-con-ke/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-3/thoa-thuan-nha-minh",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Thỏa thuận nhà mình",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 3: cùng con viết thỏa thuận nhà mình: luật rõ, đặc quyền, hậu quả nói trước, cả nhà ký.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-3/thoa-thuan-nha-minh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-4/giai-quyet-van-de-cung-nhau",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Giải quyết vấn đề cùng nhau",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 4: hậu quả hợp lý thay cho trừng phạt và năm bước giải quyết vấn đề cùng con.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-4/giai-quyet-van-de-cung-nhau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Điện thoại, mạng xã hội, an toàn trên mạng",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 5: kế hoạch dùng thiết bị gia đình, giấc ngủ, và an toàn trên mạng.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-6/ban-be-ruou-bia-thuoc-la",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Bạn bè, rượu bia, thuốc lá điện tử",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 6: áp lực bạn bè, rượu bia, thuốc lá điện tử; tập cách nói không và mật mã gọi đón.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-6/ban-be-ruou-bia-thuoc-la/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-10-14/tuan-7/cam-xuc-va-tuong-lai",
+   "khoa": "gia-dinh-10-14",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Cảm xúc, khi nào cần giúp, và tương lai",
+   "mo_ta": "Khóa Gia đình có con 10–14, bài 7: cảm xúc và căng thẳng, dấu hiệu cần tìm giúp, mục tiêu tương lai và đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-10-14/tuan-7/cam-xuc-va-tuong-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-1/g1-noi-that-long-nhe",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 1,
+   "tieu_de": "Nói thật, lòng nhẹ",
+   "mo_ta": "Bài giá trị trung thực với truyện ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-1/g1-noi-that-long-nhe/",
+   "chua_day_thu": false,
+   "ma": "G1",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-1/k1-noi-hay-chim",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 1,
+   "tieu_de": "Nổi hay chìm?",
+   "mo_ta": "Bài khoa học bằng tay: con đoán rồi thử vật nổi hay chìm trong chậu nước. Có hướng dẫn an toàn nước và phần cho mẹ dạy.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-1/k1-noi-hay-chim/",
+   "chua_day_thu": false,
+   "ma": "K1",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-1/t1-minh-tu-lam-duoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 1,
+   "tieu_de": "Mình tự làm được",
+   "mo_ta": "Bài 1 khóa Gia đình 2–8 tuổi: con tự làm việc buổi sáng, con nhỏ tự cất đồ chơi. Có hướng dẫn cho mẹ dạy theo từng phút.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-1/t1-minh-tu-lam-duoc/",
+   "chua_day_thu": false,
+   "ma": "T1",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-2/g2-ba-dieu-cam-on",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 2,
+   "tieu_de": "Ba điều cảm ơn",
+   "mo_ta": "Bài giá trị tuần 2: thói quen ba điều cảm ơn trước giờ ngủ và một phút thở bong bóng.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-2/g2-ba-dieu-cam-on/",
+   "chua_day_thu": true,
+   "ma": "G2",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-2/k2-nuoc-rot-dong-tham",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 2,
+   "tieu_de": "Nước: rót, đong, thấm",
+   "mo_ta": "Bài khoa học tuần 2: con đoán rồi thử cốc nào chứa nhiều nước hơn, vật nào thấm nhiều nước nhất.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-2/k2-nuoc-rot-dong-tham/",
+   "chua_day_thu": true,
+   "ma": "K2",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-2/t2-thu-sai-thu-lai",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 2,
+   "tieu_de": "Thử – sai – thử lại",
+   "mo_ta": "Bài thói quen tuần 2: khi làm chưa được, con thử cách khác. Thử thách tháp giấy cho con lớn, tháp cốc cho con nhỏ.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-2/t2-thu-sai-thu-lai/",
+   "chua_day_thu": true,
+   "ma": "T2",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-3/g3-viec-tot-bi-mat",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 3,
+   "tieu_de": "Việc tốt bí mật",
+   "mo_ta": "Bài giá trị tuần 3: con làm việc tốt bí mật cho người trong nhà và tự cảm nhận niềm vui khi giúp người.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-3/g3-viec-tot-bi-mat/",
+   "chua_day_thu": true,
+   "ma": "G3",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-3/k3-hat-dau-nay-mam",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 3,
+   "tieu_de": "Hạt đậu nảy mầm",
+   "mo_ta": "Bài khoa học tuần 3: gieo hạt đậu xanh, đoán hạt cần gì để nảy mầm, bắt đầu nhật ký mầm.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-3/k3-hat-dau-nay-mam/",
+   "chua_day_thu": true,
+   "ma": "K3",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-3/t3-nhin-dich-roi-di",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 3,
+   "tieu_de": "Nhìn đích rồi đi",
+   "mo_ta": "Bài thói quen tuần 3: con nhìn đích trước khi làm. Trò ném tất vào rổ và bảng ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-3/t3-nhin-dich-roi-di/",
+   "chua_day_thu": true,
+   "ma": "T3",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-4/g4-dung-tho-noi",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 4,
+   "tieu_de": "Dừng – Thở – Nói",
+   "mo_ta": "Bài giá trị tuần 4: gọi tên cảm xúc và tập Dừng – Thở – Nói khi giận hoặc buồn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-4/g4-dung-tho-noi/",
+   "chua_day_thu": true,
+   "ma": "G4",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-4/k4-mam-cao-bao-nhieu",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 4,
+   "tieu_de": "Mầm cao bao nhiêu?",
+   "mo_ta": "Bài khoa học tuần 4: đo mầm đậu bằng que, khối Lego hoặc thước; vẽ biểu đồ cột đầu tiên.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-4/k4-mam-cao-bao-nhieu/",
+   "chua_day_thu": true,
+   "ma": "K4",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-4/t4-truoc-trong-sau",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 4,
+   "tieu_de": "Trước – Trong – Sau",
+   "mo_ta": "Bài thói quen tuần 4: lập kế hoạch Trước – Trong – Sau cho giờ chơi; con nhỏ tập ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-4/t4-truoc-trong-sau/",
+   "chua_day_thu": true,
+   "ma": "T4",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-5/g5-viec-nha-cua-con",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 5,
+   "tieu_de": "Việc nhà của con",
+   "mo_ta": "Bài giá trị tuần 5: trách nhiệm qua việc nhà vừa sức. Con chọn việc nhà của mình và tự đánh dấu mỗi ngày.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-5/g5-viec-nha-cua-con/",
+   "chua_day_thu": true,
+   "ma": "G5",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-5/k5-anh-sang-va-bong",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 5,
+   "tieu_de": "Ánh sáng và bóng",
+   "mo_ta": "Bài khoa học tuần 5: ánh sáng và bóng. Con dịch đèn gần xa, quan sát bóng to nhỏ, và xem bóng ngoài trời thay đổi trong ngày.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-5/k5-anh-sang-va-bong/",
+   "chua_day_thu": true,
+   "ma": "K5",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-5/t5-viec-quan-trong-lam-truoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 5,
+   "tieu_de": "Việc quan trọng làm trước",
+   "mo_ta": "Bài thói quen tuần 5: việc quan trọng làm trước. Trò ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-5/t5-viec-quan-trong-lam-truoc/",
+   "chua_day_thu": true,
+   "ma": "T5",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-6/g6-nhan-loi-va-sua-loi",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 6,
+   "tieu_de": "Nhận lỗi và sửa lỗi",
+   "mo_ta": "Bài giá trị tuần 6: nhận lỗi và sửa lỗi qua năm bước. Bố mẹ chê việc làm, không gắn nhãn con.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-6/g6-nhan-loi-va-sua-loi/",
+   "chua_day_thu": true,
+   "ma": "G6",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-6/k6-doc-va-luc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 6,
+   "tieu_de": "Dốc và lực",
+   "mo_ta": "Bài khoa học tuần 6: dốc và lực. Con thả xe trên dốc thấp và dốc cao, đo quãng đường và tập thí nghiệm công bằng.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-6/k6-doc-va-luc/",
+   "chua_day_thu": true,
+   "ma": "K6",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-6/t6-den-do-den-xanh",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 6,
+   "tieu_de": "Đèn đỏ – Đèn xanh",
+   "mo_ta": "Bài thói quen tuần 6: chờ lượt và tự dừng qua trò Đèn đỏ – Đèn xanh. Cuối tuần chấm bảng quan sát giữa khóa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-6/t6-den-do-den-xanh/",
+   "chua_day_thu": true,
+   "ma": "T6",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-7/g7-tham-tu-cam-xuc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 7,
+   "tieu_de": "Thám tử cảm xúc",
+   "mo_ta": "Bài giá trị tuần 7: thám tử cảm xúc. Con nhìn mặt, cơ thể và tình huống để đoán cảm xúc người khác, rồi hỏi và giúp.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-7/g7-tham-tu-cam-xuc/",
+   "chua_day_thu": true,
+   "ma": "G7",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-7/k7-tui-bi-an",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 7,
+   "tieu_de": "Túi bí ẩn",
+   "mo_ta": "Bài khoa học tuần 7: dùng các giác quan qua trò túi bí ẩn. Con sờ, ngửi, nghe để đoán đồ vật.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-7/k7-tui-bi-an/",
+   "chua_day_thu": true,
+   "ma": "K7",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-7/t7-gay-noi-chuyen",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 7,
+   "tieu_de": "Gậy nói chuyện",
+   "mo_ta": "Bài thói quen tuần 7: lắng nghe bằng gậy nói chuyện. Ai cầm gậy thì nói, người khác nghe và nhắc lại ý.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-7/t7-gay-noi-chuyen/",
+   "chua_day_thu": true,
+   "ma": "T7",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-8/g8-cam-on-nguoi-lao-dong",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 8,
+   "tieu_de": "Cảm ơn người lao động",
+   "mo_ta": "Bài giá trị tuần 8: biết ơn người lao động quanh nhà. Con nhận ra ai giúp mình, cảm ơn bằng lời và vẽ thiệp tặng.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-8/g8-cam-on-nguoi-lao-dong/",
+   "chua_day_thu": true,
+   "ma": "G8",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-8/k8-thoi-tiet",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 8,
+   "tieu_de": "Thời tiết quanh nhà",
+   "mo_ta": "Bài khoa học tuần 8: thời tiết quanh nhà. Con quan sát trời mỗi sáng, ghi bảng ký hiệu và làm cốc đo mưa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-8/k8-thoi-tiet/",
+   "chua_day_thu": true,
+   "ma": "K8",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-8/t8-anh-huong-dan-em",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 8,
+   "tieu_de": "Anh hướng dẫn em",
+   "mo_ta": "Bài thói quen tuần 8: anh hướng dẫn em theo 4 bước. Cả hai cùng học; người lớn vẫn trông em.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-8/t8-anh-huong-dan-em/",
+   "chua_day_thu": true,
+   "ma": "T8",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-9/g9-di-cham-an-cham",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 9,
+   "tieu_de": "Đi chậm, ăn chậm",
+   "mo_ta": "Bài giá trị tuần 9: chánh niệm qua đi chậm, ăn chậm. Một kỹ năng ngắn để con biết dừng lại và nhận ra.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-9/g9-di-cham-an-cham/",
+   "chua_day_thu": true,
+   "ma": "G9",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-9/k9-khung-long-va-hoa-thach",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 9,
+   "tieu_de": "Khủng long và hóa thạch",
+   "mo_ta": "Bài khoa học tuần 9: khủng long và hóa thạch. Con in dấu đồ vật lên đất nặn và tập ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-9/k9-khung-long-va-hoa-thach/",
+   "chua_day_thu": true,
+   "ma": "K9",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-9/t9-cham-cay-cua-minh",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 9,
+   "tieu_de": "Chăm cây của mình",
+   "mo_ta": "Bài thói quen tuần 9: chăm cây của mình. Con hiểu mình cần ngủ, ăn, vận động như cây cần nước và nắng; lập nếp trước giờ ngủ.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-9/t9-cham-cay-cua-minh/",
+   "chua_day_thu": true,
+   "ma": "T9",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-10/g10-giu-loi-hua",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 10,
+   "tieu_de": "Giữ lời hứa nhỏ",
+   "mo_ta": "Bài giá trị tuần 10: giữ lời hứa nhỏ. Con và bố mẹ cùng tập hứa điều nhỏ và làm đúng, để cả nhà tin nhau hơn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-10/g10-giu-loi-hua/",
+   "chua_day_thu": true,
+   "ma": "G10",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-10/k10-thiet-ke-thuyen",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 10,
+   "tieu_de": "Thiết kế thuyền",
+   "mo_ta": "Bài khoa học tuần 10: thiết kế thuyền chở nhiều đồ nhất. Con làm kỹ sư nhí theo vòng Hỏi – Nghĩ – Làm – Thử – Sửa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-10/k10-thiet-ke-thuyen/",
+   "chua_day_thu": true,
+   "ma": "K10",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-10/t10-goc-binh-tinh",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 10,
+   "tieu_de": "Góc bình tĩnh",
+   "mo_ta": "Bài thói quen tuần 10: góc bình tĩnh. Con dùng nhiệt kế cơn giận và góc bình tĩnh để tự lấy lại bình tĩnh, không phải chỗ phạt.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-10/t10-goc-binh-tinh/",
+   "chua_day_thu": true,
+   "ma": "T10",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-11/g11-tu-te-voi-chinh-minh",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 11,
+   "tieu_de": "Tử tế với chính mình",
+   "mo_ta": "Bài giá trị tuần 11: tử tế với chính mình. Khi thất bại, con tập nói với mình lời tử tế như nói với bạn thân.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-11/g11-tu-te-voi-chinh-minh/",
+   "chua_day_thu": true,
+   "ma": "G11",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-11/k11-con-hoi-con-thu",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 11,
+   "tieu_de": "Con hỏi – con thử",
+   "mo_ta": "Bài khoa học tuần 11: con hỏi – con thử. Con biến câu hỏi của mình thành câu ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-11/k11-con-hoi-con-thu/",
+   "chua_day_thu": true,
+   "ma": "K11",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-11/t11-chau-rau-gia-dinh",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 11,
+   "tieu_de": "Chậu rau gia đình",
+   "mo_ta": "Bài thói quen tuần 11: dự án chậu rau gia đình. Con dùng cả năm ngón tay của Bàn tay nền tảng trong một dự án thật.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-11/t11-chau-rau-gia-dinh/",
+   "chua_day_thu": true,
+   "ma": "T11",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-12/g12-on-gia-tri-va-uoc-nguyen",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 12,
+   "tieu_de": "Ôn giá trị và ước nguyện",
+   "mo_ta": "Bài giá trị tuần 12: ôn bốn giá trị, vẽ ước nguyện và đánh giá cuối khóa bằng bảng quan sát.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-12/g12-on-gia-tri-va-uoc-nguyen/",
+   "chua_day_thu": true,
+   "ma": "G12",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-12/k12-trien-lam-khoa-hoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 12,
+   "tieu_de": "Triển lãm khoa học gia đình",
+   "mo_ta": "Bài khoa học tuần 12: triển lãm khoa học gia đình. Con chọn thí nghiệm hay nhất, làm áp phích và tự giải thích cho khách.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-12/k12-trien-lam-khoa-hoc/",
+   "chua_day_thu": true,
+   "ma": "K12",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-12/t12-le-ban-tay-nen-tang",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 12,
+   "tieu_de": "Lễ Bàn tay nền tảng",
+   "mo_ta": "Bài thói quen tuần 12: lễ Bàn tay nền tảng. Con kể lại 5 ngón tay, cả nhà khen cụ thể, và chọn thói quen giữ tiếp.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-12/t12-le-ban-tay-nen-tang/",
+   "chua_day_thu": true,
+   "ma": "T12",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-13/g13-thay-phien",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 13,
+   "tieu_de": "Đến lượt ai? Thay phiên vui vẻ",
+   "mo_ta": "Bài giá trị tuần 13: thay phiên vui vẻ. Anh em dùng đồng hồ cát hoặc đếm to để biết khi nào đến lượt mình.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-13/g13-thay-phien/",
+   "chua_day_thu": true,
+   "ma": "G13",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-13/k13-dien-thoai-coc-giay",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 13,
+   "tieu_de": "Điện thoại cốc giấy",
+   "mo_ta": "Bài khoa học tuần 13: điện thoại cốc giấy. Con tìm ra âm thanh là rung động, và dây căng truyền tiếng rõ hơn dây chùng.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-13/k13-dien-thoai-coc-giay/",
+   "chua_day_thu": true,
+   "ma": "K13",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-13/t13-tu-xep-tui-di-choi",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 13,
+   "tieu_de": "Tự xếp túi đi chơi",
+   "mo_ta": "Bài thói quen tuần 13: con tự xếp túi đi chơi theo danh sách tự vẽ. Ngón cái (tự làm) và ngón trỏ (nhìn đích) cùng làm việc.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-13/t13-tu-xep-tui-di-choi/",
+   "chua_day_thu": true,
+   "ma": "T13",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-14/g14-ai-dang-can-giup",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 14,
+   "tieu_de": "Ai đang cần giúp?",
+   "mo_ta": "Bài giá trị tuần 14: ai đang cần giúp? Con tập nhìn thấy người cần giúp, hỏi trước rồi giúp vừa sức mình.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-14/g14-ai-dang-can-giup/",
+   "chua_day_thu": true,
+   "ma": "G14",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-14/k14-tan-hay-khong-tan",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 14,
+   "tieu_de": "Tan hay không tan?",
+   "mo_ta": "Bài khoa học tuần 14: tan hay không tan? Con thả đường, muối, cát, dầu ăn vào nước, ghi kết quả và tìm cách lấy lại muối.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-14/k14-tan-hay-khong-tan/",
+   "chua_day_thu": true,
+   "ma": "K14",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-14/t14-mot-phut-dai-bao-lau",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 14,
+   "tieu_de": "Một phút dài bao lâu?",
+   "mo_ta": "Bài thói quen tuần 14: một phút dài bao lâu? Con đoán thời gian của việc hằng ngày, đo bằng đồng hồ và đoán lại.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-14/t14-mot-phut-dai-bao-lau/",
+   "chua_day_thu": true,
+   "ma": "T14",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-15/g15-rac-nha-minh-di-dau",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 15,
+   "tieu_de": "Rác nhà mình đi đâu?",
+   "mo_ta": "Bài giá trị tuần 15: rác nhà mình đi đâu? Con tập chia rác thành ba nhóm, tắt vòi nước khi đánh răng và giữ gìn đồ dùng chung.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-15/g15-rac-nha-minh-di-dau/",
+   "chua_day_thu": true,
+   "ma": "G15",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-15/k15-khong-khi-co-that-khong",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 15,
+   "tieu_de": "Không khí có thật không?",
+   "mo_ta": "Bài khoa học tuần 15: không khí có thật không? Con úp cốc có giấy xuống nước mà giấy vẫn khô, và dùng quạt giấy để ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-15/k15-khong-khi-co-that-khong/",
+   "chua_day_thu": true,
+   "ma": "K15",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-15/t15-can-hay-muon",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 15,
+   "tieu_de": "Cần hay muốn?",
+   "mo_ta": "Bài thói quen tuần 15: cần hay muốn? Con chia đồ vật vào hai rổ, chọn một món ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-15/t15-can-hay-muon/",
+   "chua_day_thu": true,
+   "ma": "T15",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-16/g16-thu-cam-on",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 16,
+   "tieu_de": "Thư cảm ơn và nhìn lại 16 tuần",
+   "mo_ta": "Bài giá trị tuần 16: viết thư cảm ơn một người trong gia đình và nhìn lại 16 tuần bằng bảng quan sát.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-16/g16-thu-cam-on/",
+   "chua_day_thu": true,
+   "ma": "G16",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-16/k16-thu-cong-bang",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 16,
+   "tieu_de": "Thử công bằng: mỗi lần đổi một thứ",
+   "mo_ta": "Bài khoa học tuần 16: thử công bằng. Con chọn lại một thí nghiệm cũ và mỗi lần chỉ đổi một thứ để tìm ra điều gì làm kết quả thay đổi.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-16/k16-thu-cong-bang/",
+   "chua_day_thu": true,
+   "ma": "K16",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-16/t16-ke-hoach-theo-ban-tay",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 16,
+   "tieu_de": "Kế hoạch theo bàn tay",
+   "mo_ta": "Bài thói quen tuần 16: kế hoạch theo bàn tay. Con dùng cả năm ngón tay để tự lập và làm theo kế hoạch một buổi sáng cuối tuần.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-16/t16-ke-hoach-theo-ban-tay/",
+   "chua_day_thu": true,
+   "ma": "T16",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-17/g17-moi-nguoi-mot-khac",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 17,
+   "tieu_de": "Mỗi người một khác",
+   "mo_ta": "Bài giá trị tuần 17: mỗi người một khác. Con tìm điều giống và điều khác giữa mình và người khác, và tập nói ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-17/g17-moi-nguoi-mot-khac/",
+   "chua_day_thu": true,
+   "ma": "G17",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-17/k17-ai-song-quanh-nha",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 17,
+   "tieu_de": "Ai sống quanh nhà mình?",
+   "mo_ta": "Bài khoa học tuần 17: ai sống quanh nhà mình? Con đi tìm sinh vật nhỏ, đếm chân, phân biệt côn trùng và nhện, nhìn mà không bắt.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-17/k17-ai-song-quanh-nha/",
+   "chua_day_thu": true,
+   "ma": "K17",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-17/t17-so-quan-sat-2-phut",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 17,
+   "tieu_de": "Sổ quan sát 2 phút mỗi tối",
+   "mo_ta": "Bài thói quen tuần 17: mỗi tối con ghi 2 phút vào sổ quan sát (trời, trăng, một cái cây). Ghi đều mỗi ngày, rồi tuần 20 đọc lại xem sổ kể gì.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-17/t17-so-quan-sat-2-phut/",
+   "chua_day_thu": true,
+   "ma": "T17",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-18/g18-can-dam-nho",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 18,
+   "tieu_de": "Can đảm nhỏ",
+   "mo_ta": "Bài giá trị tuần 18: can đảm nhỏ. Can đảm là làm điều đúng hoặc điều mới dù hơi sợ, không phải làm điều nguy hiểm.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-18/g18-can-dam-nho/",
+   "chua_day_thu": true,
+   "ma": "G18",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-18/k18-hat-bay-xa",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 18,
+   "tieu_de": "Hạt bay xa: chong chóng giấy",
+   "mo_ta": "Bài khoa học tuần 18: hạt bay xa. Con làm chong chóng giấy giống hạt có cánh, thử cánh dài và cánh ngắn, xem cái nào rơi chậm hơn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-18/k18-hat-bay-xa/",
+   "chua_day_thu": true,
+   "ma": "K18",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-18/t18-viec-to-cat-nho",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 18,
+   "tieu_de": "Việc to, cắt nhỏ",
+   "mo_ta": "Bài thói quen tuần 18: việc to, cắt nhỏ. Con chia một việc lớn (dọn góc đồ chơi) thành 3–4 bước nhỏ, làm từng bước và tích.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-18/t18-viec-to-cat-nho/",
+   "chua_day_thu": true,
+   "ma": "T18",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-19/g19-vui-khi-ban-lam-duoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 19,
+   "tieu_de": "Vui khi bạn làm được",
+   "mo_ta": "Bài giá trị tuần 19: vui khi bạn làm được. Con tập nhận ra điểm mạnh của người khác và nói lời khen cụ thể, kể cả khi mình chưa làm được.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-19/g19-vui-khi-ban-lam-duoc/",
+   "chua_day_thu": true,
+   "ma": "G19",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-19/k19-dat-nao-giu-nuoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 19,
+   "tieu_de": "Đất nào giữ nước cho cây?",
+   "mo_ta": "Bài khoa học tuần 19: đất nào giữ nước cho cây? Con rót nước qua cát, đất vườn và sỏi, đo nước chảy ra, rồi chọn loại đất cho chậu cây.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-19/k19-dat-nao-giu-nuoc/",
+   "chua_day_thu": true,
+   "ma": "K19",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-19/t19-tu-doc-lai-tu-sua",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 19,
+   "tieu_de": "Tự đọc lại, tự sửa",
+   "mo_ta": "Bài thói quen tuần 19: tự đọc lại, tự sửa. Trước khi nói ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-19/t19-tu-doc-lai-tu-sua/",
+   "chua_day_thu": true,
+   "ma": "T19",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-20/g20-mon-qua-khong-can-mua",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 20,
+   "tieu_de": "Món quà không cần mua và nhìn lại 20 tuần",
+   "mo_ta": "Bài giá trị tuần 20: món quà không cần mua. Con tặng thời gian và việc làm cho một người, rồi cả nhà nhìn lại 20 tuần.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-20/g20-mon-qua-khong-can-mua/",
+   "chua_day_thu": true,
+   "ma": "G20",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-20/k20-so-quan-sat-ke-gi",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 20,
+   "tieu_de": "Sổ quan sát kể gì?",
+   "mo_ta": "Bài khoa học tuần 20: sổ quan sát kể gì? Con đếm các trang đã ghi từ tuần 17, vẽ biểu đồ cột và tìm ra điều sổ cho biết.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-20/k20-so-quan-sat-ke-gi/",
+   "chua_day_thu": true,
+   "ma": "K20",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-20/t20-con-lam-thay-giao",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 20,
+   "tieu_de": "Con làm thầy giáo",
+   "mo_ta": "Bài thói quen tuần 20: con làm thầy giáo. Con chọn một bài đã học, chuẩn bị và dạy lại cho bố mẹ hoặc ông bà trong 10 phút.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-20/t20-con-lam-thay-giao/",
+   "chua_day_thu": true,
+   "ma": "T20",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-21/g21-gan-nuoc-co-nguoi-lon",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 21,
+   "tieu_de": "Gần nước luôn có người lớn",
+   "mo_ta": "Bài giá trị tuần 21: gần nước luôn có người lớn. Con học 3 luật nước an toàn và tập cách giúp bạn mà không tự xuống nước.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-21/g21-gan-nuoc-co-nguoi-lon/",
+   "chua_day_thu": true,
+   "ma": "G21",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-21/k21-nuoc-bay-di-dau",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 21,
+   "tieu_de": "Nước bay đi đâu?",
+   "mo_ta": "Bài khoa học tuần 21: nước bay đi đâu? Hai cốc nước giống nhau, một cốc đậy, một cốc để hở, con đánh dấu mực nước mỗi tối và tìm câu trả lời.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-21/k21-nuoc-bay-di-dau/",
+   "chua_day_thu": true,
+   "ma": "K21",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-21/t21-binh-nuoc-cua-con",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 21,
+   "tieu_de": "Bình nước của con",
+   "mo_ta": "Bài thói quen tuần 21: con tự rót đầy bình nước, mang theo và uống vào những lúc cố định trong ngày, không chờ khát mới uống.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-21/t21-binh-nuoc-cua-con/",
+   "chua_day_thu": true,
+   "ma": "T21",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-22/g22-hoi-truoc-khi-muon",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 22,
+   "tieu_de": "Hỏi trước khi mượn",
+   "mo_ta": "Bài giá trị tuần 22: hỏi trước khi mượn. Con tập 3 bước: hỏi, chờ câu trả lời, trả lại đúng hẹn; và tập nghe câu ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-22/g22-hoi-truoc-khi-muon/",
+   "chua_day_thu": true,
+   "ma": "G22",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-22/k22-mau-nao-nong-hon",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 22,
+   "tieu_de": "Màu nào nóng hơn dưới nắng?",
+   "mo_ta": "Bài khoa học tuần 22: màu nào nóng hơn dưới nắng? Con đặt khối đá lên giấy đen và giấy trắng ngoài nắng, đo xem khối nào tan trước.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-22/k22-mau-nao-nong-hon/",
+   "chua_day_thu": true,
+   "ma": "K22",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-22/t22-mu-bong-ram-nuoc",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 22,
+   "tieu_de": "Mũ, bóng râm, nước",
+   "mo_ta": "Bài thói quen tuần 22: trước khi ra nắng, con tự kiểm 3 thứ: mũ, chỗ có bóng râm, bình nước. Thói quen nhỏ cho cả mùa hè.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-22/t22-mu-bong-ram-nuoc/",
+   "chua_day_thu": true,
+   "ma": "T22",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-23/g23-ket-thuc-va-bat-dau",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 23,
+   "tieu_de": "Kết thúc và bắt đầu",
+   "mo_ta": "Bài giá trị tuần 23: kết thúc và bắt đầu. Hết năm lớp 2, con gọi tên cảm xúc khi chia tay, làm trang ",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-23/g23-ket-thuc-va-bat-dau/",
+   "chua_day_thu": true,
+   "ma": "G23",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-23/k23-cau-giay",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 23,
+   "tieu_de": "Cầu giấy chở được bao nhiêu?",
+   "mo_ta": "Bài khoa học tuần 23: cầu giấy chở được bao nhiêu? Con làm 2 cây cầu bằng cùng một tờ giấy, một tờ phẳng, một tờ gấp nếp, rồi thử bằng thìa nước.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-23/k23-cau-giay/",
+   "chua_day_thu": true,
+   "ma": "K23",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-23/t23-lich-he-cua-con",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 23,
+   "tieu_de": "Lịch hè của con",
+   "mo_ta": "Bài thói quen tuần 23: con cùng bố mẹ làm lịch hè bằng hình, mỗi ngày có giờ ngủ dậy, việc nhà, đọc sách, chơi ngoài trời và một việc con chọn.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-23/t23-lich-he-cua-con/",
+   "chua_day_thu": true,
+   "ma": "T23",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-24/g24-nhin-lai-24-tuan",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 24,
+   "tieu_de": "Nhìn lại 24 tuần, chào hè",
+   "mo_ta": "Bài giá trị tuần 24: nhìn lại 24 tuần, chào hè. Cả nhà kể điều mình tự hào, con chọn 3 thói quen mang theo vào mùa hè, bố mẹ nhìn lại cả khóa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-24/g24-nhin-lai-24-tuan/",
+   "chua_day_thu": true,
+   "ma": "G24",
+   "mach": "Giá trị"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-24/k24-mai-che-cho-vien-da",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 24,
+   "tieu_de": "Mái che cho khối đá",
+   "mo_ta": "Bài khoa học tuần 24: mái che cho khối đá. Con thiết kế và làm một mái che từ đồ có sẵn, rồi thử xem khối đá dưới mái che có tan chậm hơn khối đá ngoài nắng không.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-24/k24-mai-che-cho-vien-da/",
+   "chua_day_thu": true,
+   "ma": "K24",
+   "mach": "Khoa học"
+  },
+  {
+   "id": "gia-dinh-2-8/tuan-24/t24-giu-gio-ngu-mua-he",
+   "khoa": "gia-dinh-2-8",
+   "tuan": 24,
+   "tieu_de": "Giữ giờ ngủ mùa hè",
+   "mo_ta": "Bài thói quen tuần 24: giữ giờ ngủ mùa hè. Nghỉ học không có nghĩa là thức khuya: con tự làm thẻ giờ đi ngủ và giờ dậy, và giữ đều cả tuần.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-2-8/tuan-24/t24-giu-gio-ngu-mua-he/",
+   "chua_day_thu": true,
+   "ma": "T24",
+   "mach": "Thói quen"
+  },
+  {
+   "id": "gia-dinh-va-cong-dong/tuan-1/ong-ba-va-chuyen-gia-dinh",
+   "khoa": "gia-dinh-va-cong-dong",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Ông bà và chuyện gia đình",
+   "mo_ta": "Khóa Gia đình và cộng đồng, bài 1: con phỏng vấn ông bà về chuyện gia đình; bố mẹ và ông bà thống nhất vài điều khi chăm cháu.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-va-cong-dong/tuan-1/ong-ba-va-chuyen-gia-dinh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-va-cong-dong/tuan-2/ho-hang-hang-xom",
+   "khoa": "gia-dinh-va-cong-dong",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Họ hàng, hàng xóm: mạng lưới giúp nhau",
+   "mo_ta": "Khóa Gia đình và cộng đồng, bài 2: lập danh sách người có thể nhờ, và giữ quan hệ cho – nhận với họ hàng, hàng xóm.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-va-cong-dong/tuan-2/ho-hang-hang-xom/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-va-cong-dong/tuan-3/ke-hoach-man-hinh-gia-dinh",
+   "khoa": "gia-dinh-va-cong-dong",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Kế hoạch màn hình gia đình",
+   "mo_ta": "Khóa Gia đình và cộng đồng, bài 3: cả nhà làm kế hoạch màn hình gia đình theo tuổi từng con, bố mẹ làm gương.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-va-cong-dong/tuan-3/ke-hoach-man-hinh-gia-dinh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-dinh-va-cong-dong/tuan-4/giup-cong-dong",
+   "khoa": "gia-dinh-va-cong-dong",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Cả nhà giúp cộng đồng",
+   "mo_ta": "Khóa Gia đình và cộng đồng, bài 4: cả nhà chọn và làm một việc tốt cho cộng đồng, kể lại, và đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/gia-dinh-va-cong-dong/tuan-4/giup-cong-dong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-1/1a-bo-me-chon-gia-tri",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 1,
+   "tieu_de": "Bố mẹ chọn giá trị",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 1A: bố mẹ ngồi với nhau 30 phút, chọn 3–5 giá trị chung và đổi thành lời con hiểu.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-1/1a-bo-me-chon-gia-tri/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-1/1b-mai-nha-gia-tri",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 1,
+   "tieu_de": "Mái nhà giá trị",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 1B: cả nhà 15–20 phút. Bố mẹ kể chuyện thật, con vẽ Mái nhà giá trị và dán lên tường.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-1/1b-mai-nha-gia-tri/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-2/2a-gia-tri-thanh-viec-lam",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 2,
+   "tieu_de": "Giá trị thành việc làm",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 2A: bố mẹ biến mỗi giá trị thành việc nhìn thấy được, và viết sẵn câu ",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-2/2a-gia-tri-thanh-viec-lam/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-2/2b-tham-tu-gia-tri",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 2,
+   "tieu_de": "Thám tử giá trị",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 2B: trò Thám tử giá trị. Cả nhà tìm và kể việc tốt của nhau, rồi đóng vai tình huống.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-2/2b-tham-tu-gia-tri/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-3/3a-soan-noi-quy",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 3,
+   "tieu_de": "Soạn nội quy nhà mình",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 3A: bố mẹ soạn 3–5 nội quy đi ra từ giá trị, nói điều cần làm, có lời khen và hậu quả nhỏ báo trước.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-3/3a-soan-noi-quy/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-3/3b-ca-nha-thong-qua-noi-quy",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 3,
+   "tieu_de": "Cả nhà thông qua nội quy",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 3B: cả nhà đọc nội quy, con góp ý, vẽ tranh cho mỗi luật và in dấu tay đồng ý.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-3/3b-ca-nha-thong-qua-noi-quy/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-4/4a-thiet-ke-buoi-hop",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 4,
+   "tieu_de": "Thiết kế buổi họp 15 phút",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 4A: bố mẹ thiết kế buổi họp gia đình 15 phút mỗi tuần và chọn một nghi thức gia đình.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-4/4a-thiet-ke-buoi-hop/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "gia-tri-nha-minh/tuan-4/4b-hop-gia-dinh-dau-tien",
+   "khoa": "gia-tri-nha-minh",
+   "tuan": 4,
+   "tieu_de": "Họp gia đình đầu tiên",
+   "mo_ta": "Khóa Giá trị nhà mình, bài 4B: buổi họp gia đình 15 phút đầu tiên, con lớn làm thư ký, cả nhà hoàn thành Mái nhà giá trị.",
+   "url": "https://daynentang.com/khoa-hoc/gia-tri-nha-minh/tuan-4/4b-hop-gia-dinh-dau-tien/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-1/minh-la-ai",
+   "khoa": "hieu-minh",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Mình là ai",
+   "mo_ta": "Khóa Hiểu mình, bài 1: tìm điểm mạnh của mình bằng bằng chứng từ việc đã làm và hỏi người khác thấy gì.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-1/minh-la-ai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-2/dieu-minh-coi-trong",
+   "khoa": "hieu-minh",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Điều mình coi trọng",
+   "mo_ta": "Khóa Hiểu mình, bài 2: chọn 3 giá trị của mình, biến giá trị thành việc làm, xử lý khi hai giá trị mâu thuẫn.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-2/dieu-minh-coi-trong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-3/cam-xuc-tuoi-moi-lon",
+   "khoa": "hieu-minh",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Cảm xúc tuổi mới lớn",
+   "mo_ta": "Khóa Hiểu mình, bài 3: gọi tên cảm xúc, nhiệt kế cảm xúc 1–5, chuỗi Chuyện – Nghĩ – Cảm – Làm, thở chậm 1 phút.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-3/cam-xuc-tuoi-moi-lon/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-4/nao-dang-lon-minh-dang-hoc",
+   "khoa": "hieu-minh",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Não đang lớn, mình đang học",
+   "mo_ta": "Khóa Hiểu mình, bài 4: não tuổi teen đang thay đổi, học từ một lần chưa được bằng 4 câu hỏi và đổi cách làm.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-4/nao-dang-lon-minh-dang-hoc/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-5/cham-co-the-minh",
+   "khoa": "hieu-minh",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Chăm cơ thể mình",
+   "mo_ta": "Khóa Hiểu mình, bài 5: ngủ 8–10 giờ, vận động 60 phút, giờ tắt máy, nhật ký ngủ 7 ngày.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-5/cham-co-the-minh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-6/mang-xa-hoi-va-hinh-anh-ban-than",
+   "khoa": "hieu-minh",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Mạng xã hội và hình ảnh bản thân",
+   "mo_ta": "Khóa Hiểu mình, bài 6: mạng xã hội, so sánh, ảnh đã chỉnh, đếm giờ dùng và dọn nguồn theo dõi.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-6/mang-xa-hoi-va-hinh-anh-ban-than/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-7/muc-tieu-va-tro-ngai",
+   "khoa": "hieu-minh",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Mục tiêu và trở ngại",
+   "mo_ta": "Khóa Hiểu mình, bài 7: đặt mục tiêu theo 4 bước Mong muốn – Kết quả tốt nhất – Trở ngại – Nếu… thì….",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-7/muc-tieu-va-tro-ngai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "hieu-minh/tuan-8/khi-nao-can-giup",
+   "khoa": "hieu-minh",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Khi nào cần giúp, mình một năm tới",
+   "mo_ta": "Khóa Hiểu mình, bài 8: dấu hiệu cần nhờ giúp, cách mở lời, người tin cậy, thư gửi mình một năm sau.",
+   "url": "https://daynentang.com/khoa-hoc/hieu-minh/tuan-8/khi-nao-can-giup/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-1/co-the-minh-dang-lon",
+   "khoa": "lon-len-an-toan",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Cơ thể mình đang lớn",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 1: dậy thì là gì, năm việc chăm cơ thể mỗi ngày, và hỏi người lớn tin cậy.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-1/co-the-minh-dang-lon/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-2/ranh-gioi-co-the",
+   "khoa": "lon-len-an-toan",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Cơ thể của mình, ranh giới của mình",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 2: vùng riêng tư, bí mật vui và bí mật phải kể, bàn tay 5 người lớn tin cậy.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-2/ranh-gioi-co-the/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-3/an-toan-tren-mang",
+   "khoa": "lon-len-an-toan",
+   "tuan": 3,
+   "tieu_de": "Bài 3: An toàn trên mạng",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 3: giữ kín thông tin cá nhân, mật khẩu, ảnh, người lạ trên mạng, quy tắc Dừng – Chặn – Chụp – Kể.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-3/an-toan-tren-mang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-4/nhan-ra-lua-dao",
+   "khoa": "lon-len-an-toan",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Nhận ra lừa đảo và dụ dỗ",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 4: năm dấu hiệu lừa đảo, ",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-4/nhan-ra-lua-dao/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-5/ban-be-va-bat-nat",
+   "khoa": "lon-len-an-toan",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Bạn bè và bắt nạt",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 5: bắt nạt trực tiếp và trên mạng, bốn vai, ba câu nói của người giúp, báo cho ai.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-5/ban-be-va-bat-nat/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-6/noi-khong-van-giu-ban",
+   "khoa": "lon-len-an-toan",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Nói \"không\" mà vẫn giữ bạn",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 6: áp lực bạn bè, rượu bia, thuốc lá điện tử, ma túy; bốn cách nói không và mật mã gọi đón.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-6/noi-khong-van-giu-ban/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-7/an-toan-duong-nuoc-dien",
+   "khoa": "lon-len-an-toan",
+   "tuan": 7,
+   "tieu_de": "Bài 7: An toàn đường, nước, điện",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 7: mũ bảo hiểm, qua đường, an toàn ở gần nước, điện và cháy, checklist ra khỏi nhà.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-7/an-toan-duong-nuoc-dien/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "lon-len-an-toan/tuan-8/cam-xuc-va-khi-can-giup",
+   "khoa": "lon-len-an-toan",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Cảm xúc và khi nào cần giúp",
+   "mo_ta": "Khóa Lớn lên an toàn, bài 8: gọi tên cảm xúc, cách tự bình tĩnh, dấu hiệu cần nhờ giúp, Bản đồ an toàn của tôi.",
+   "url": "https://daynentang.com/khoa-hoc/lon-len-an-toan/tuan-8/cam-xuc-va-khi-can-giup/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "nha-gon-nha-an-toan/tuan-1/ra-soat-an-toan",
+   "khoa": "nha-gon-nha-an-toan",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Rà soát an toàn từng phòng",
+   "mo_ta": "Khóa Nhà gọn, nhà an toàn, bài 1: đi một vòng nhà ngang tầm mắt con, tìm và sửa nguy cơ về nước, ngã, bỏng, ngộ độc, đồ đổ.",
+   "url": "https://daynentang.com/khoa-hoc/nha-gon-nha-an-toan/tuan-1/ra-soat-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "nha-gon-nha-an-toan/tuan-2/phong-chay-va-thoat-nan",
+   "khoa": "nha-gon-nha-an-toan",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Phòng cháy và kế hoạch thoát nạn",
+   "mo_ta": "Khóa Nhà gọn, nhà an toàn, bài 2: phòng cháy trong nhà, sạc xe điện an toàn, kế hoạch thoát nạn và tập cùng con.",
+   "url": "https://daynentang.com/khoa-hoc/nha-gon-nha-an-toan/tuan-2/phong-chay-va-thoat-nan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "nha-gon-nha-an-toan/tuan-3/nha-gon-bua-an-toan",
+   "khoa": "nha-gon-nha-an-toan",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Nhà gọn và bữa ăn an toàn",
+   "mo_ta": "Khóa Nhà gọn, nhà an toàn, bài 3: gọn nhà theo vòng ",
+   "url": "https://daynentang.com/khoa-hoc/nha-gon-nha-an-toan/tuan-3/nha-gon-bua-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "nha-gon-nha-an-toan/tuan-4/bao-tri-va-so-cuu",
+   "khoa": "nha-gon-nha-an-toan",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Lịch bảo trì, tủ thuốc và sơ cứu",
+   "mo_ta": "Khóa Nhà gọn, nhà an toàn, bài 4: lịch bảo trì nhà, tủ thuốc gia đình, sơ cứu bỏng và đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/nha-gon-nha-an-toan/tuan-4/bao-tri-va-so-cuu/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-1/1a-tien-di-dau",
+   "khoa": "tien-nha-minh",
+   "tuan": 1,
+   "tieu_de": "Tiền nhà mình đi đâu",
+   "mo_ta": "Khóa Tiền nhà mình, bài 1A: bố mẹ ghi tiền vào – tiền ra và ghi mọi khoản chi trong 7 ngày, không phán xét.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-1/1a-tien-di-dau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-1/1b-tien-doi-lay-do",
+   "khoa": "tien-nha-minh",
+   "tuan": 1,
+   "tieu_de": "Tiền đổi lấy đồ",
+   "mo_ta": "Khóa Tiền nhà mình, bài 1B: con hiểu tiền đổi lấy đồ và tiền đến từ lao động, qua trò chơi cửa hàng trong nhà.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-1/1b-tien-doi-lay-do/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-2/2a-bang-thu-chi-thang",
+   "khoa": "tien-nha-minh",
+   "tuan": 2,
+   "tieu_de": "Bảng thu chi tháng",
+   "mo_ta": "Khóa Tiền nhà mình, bài 2A: bố mẹ lập bảng thu chi tháng theo ba nhóm và áp dụng ",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-2/2a-bang-thu-chi-thang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-2/2b-can-hay-muon",
+   "khoa": "tien-nha-minh",
+   "tuan": 2,
+   "tieu_de": "Cần hay muốn",
+   "mo_ta": "Khóa Tiền nhà mình, bài 2B: con phân biệt ",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-2/2b-can-hay-muon/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-3/3a-quy-khan-cap",
+   "khoa": "tien-nha-minh",
+   "tuan": 3,
+   "tieu_de": "Quỹ khẩn cấp",
+   "mo_ta": "Khóa Tiền nhà mình, bài 3A: bố mẹ bắt đầu quỹ khẩn cấp từ một khoản nhỏ, tách riêng và đặt luật dùng quỹ.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-3/3a-quy-khan-cap/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-3/3b-hu-ba-ngan",
+   "khoa": "tien-nha-minh",
+   "tuan": 3,
+   "tieu_de": "Hũ ba ngăn",
+   "mo_ta": "Khóa Tiền nhà mình, bài 3B: con làm hũ ba ngăn Tiết kiệm – Tiêu – Chia sẻ và vẽ thanh mục tiêu.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-3/3b-hu-ba-ngan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-4/4a-vay-an-toan",
+   "khoa": "tien-nha-minh",
+   "tuan": 4,
+   "tieu_de": "Vay an toàn, tránh tín dụng đen",
+   "mo_ta": "Khóa Tiền nhà mình, bài 4A: bố mẹ liệt kê khoản nợ, hiểu trần lãi suất theo luật và nhận diện tín dụng đen, app vay biến tướng.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-4/4a-vay-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-4/4b-muon-roi-tra",
+   "khoa": "tien-nha-minh",
+   "tuan": 4,
+   "tieu_de": "Mượn rồi trả",
+   "mo_ta": "Khóa Tiền nhà mình, bài 4B: con hiểu mượn thì phải trả, và tiền lãi là giá của việc dùng đồ người khác.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-4/4b-muon-roi-tra/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-5/5a-di-cho-co-ke-hoach",
+   "khoa": "tien-nha-minh",
+   "tuan": 5,
+   "tieu_de": "Đi chợ có kế hoạch",
+   "mo_ta": "Khóa Tiền nhà mình, bài 5A: bố mẹ lên thực đơn tuần, viết danh sách đi chợ, so giá theo đơn vị và chờ trước món mua lớn.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-5/5a-di-cho-co-ke-hoach/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-5/5b-con-di-cho",
+   "khoa": "tien-nha-minh",
+   "tuan": 5,
+   "tieu_de": "Con đi chợ cùng bố mẹ",
+   "mo_ta": "Khóa Tiền nhà mình, bài 5B: con đi chợ cùng bố mẹ với danh sách tranh và một ngân sách nhỏ.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-5/5b-con-di-cho/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-6/6a-hop-tien-hang-thang",
+   "khoa": "tien-nha-minh",
+   "tuan": 6,
+   "tieu_de": "Họp tiền hằng tháng",
+   "mo_ta": "Khóa Tiền nhà mình, bài 6A: bố mẹ họp tiền 20 phút mỗi tháng và chấm phiếu tự đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-6/6a-hop-tien-hang-thang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tien-nha-minh/tuan-6/6b-ngan-chia-se",
+   "khoa": "tien-nha-minh",
+   "tuan": 6,
+   "tieu_de": "Ngăn Chia sẻ và con kể lại",
+   "mo_ta": "Khóa Tiền nhà mình, bài 6B: con chọn cách dùng ngăn Chia sẻ và kể lại ba điều đã học về tiền.",
+   "url": "https://daynentang.com/khoa-hoc/tien-nha-minh/tuan-6/6b-ngan-chia-se/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-1/muc-tieu-hoc-ky",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Mục tiêu học kỳ và vòng tự học",
+   "mo_ta": "Khóa Tự học – tự quản, bài 1: viết mục tiêu học kỳ đo được, chia ngược thành mốc và việc tuần này, làm quen vòng tự học.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-1/muc-tieu-hoc-ky/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-2/lich-tuan",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Lịch tuần và ước lượng thời gian",
+   "mo_ta": "Khóa Tự học – tự quản, bài 2: xếp lịch tuần theo thứ tự việc cố định – khối học chính – chỗ trống, sửa thói quen đoán thiếu thời gian.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-2/lich-tuan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-3/doc-va-ghi-chu",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Đọc và ghi chú chủ động",
+   "mo_ta": "Khóa Tự học – tự quản, bài 3: đọc chủ động bằng câu hỏi, gấp sách nói lại, ghi chú hai cột, tóm tắt bằng lời mình.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-3/doc-va-ghi-chu/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-4/on-tap-nho-lau",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Ôn tập để nhớ lâu",
+   "mo_ta": "Khóa Tự học – tự quản, bài 4: tự kiểm tra bằng thẻ hỏi – đáp và ôn giãn cách thay vì đọc lại và học dồn.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-4/on-tap-nho-lau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-5/tap-trung-va-dien-thoai",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Tập trung và điện thoại",
+   "mo_ta": "Khóa Tự học – tự quản, bài 5: khối tập trung 25–50 phút, cất điện thoại xa, tắt thông báo, ghi ý chen ngang ra giấy.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-5/tap-trung-va-dien-thoai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-6/lam-viec-nhom",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Làm việc nhóm",
+   "mo_ta": "Khóa Tự học – tự quản, bài 6: họp nhóm đầu tiên, bảng phân công, xử lý bất đồng và khi bạn chưa làm phần mình.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-6/lam-viec-nhom/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-7/thi-cu",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Thi cử: ôn sớm, thi bình tĩnh, thi trung thực",
+   "mo_ta": "Khóa Tự học – tự quản, bài 7: lịch ôn ba tuần, làm đề bấm giờ, phân loại lỗi, bình tĩnh trong phòng thi, tuân thủ quy chế.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-7/thi-cu/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-8/ngu-an-van-dong",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Ngủ, ăn, vận động mùa học",
+   "mo_ta": "Khóa Tự học – tự quản, bài 8: ngủ đủ theo tuổi, vận động mỗi tuần, ăn đủ bữa, không thức trắng mùa thi.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-8/ngu-an-van-dong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-9/tien-hoc-sinh-sinh-vien",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Tiền học sinh – sinh viên",
+   "mo_ta": "Khóa Tự học – tự quản, bài 9: ghi chi 7 ngày, chia tiền tháng theo 4 phần, cần và muốn, nhận ra lừa đảo nhắm vào học sinh, sinh viên.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-9/tien-hoc-sinh-sinh-vien/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-hoc-tu-quan/tuan-10/khi-qua-tai",
+   "khoa": "tu-hoc-tu-quan",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Khi quá tải, xem lại học kỳ",
+   "mo_ta": "Khóa Tự học – tự quản, bài 10: dấu hiệu quá tải, cách giảm tải, xin gia hạn, tìm người giúp, xem lại học kỳ.",
+   "url": "https://daynentang.com/khoa-hoc/tu-hoc-tu-quan/tuan-10/khi-qua-tai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-1/viec-minh-muon-tu-lam",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Việc mình muốn tự làm",
+   "mo_ta": "Khóa Tự lập từng bước, bài 1: chọn một việc muốn tự làm, vừa sức, làm hằng ngày; viết mục tiêu đo được.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-1/viec-minh-muon-tu-lam/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-2/chia-thanh-buoc-nho",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Chia việc thành bước nhỏ",
+   "mo_ta": "Khóa Tự lập từng bước, bài 2: chia một việc thành 4–8 bước nhỏ; mỗi bước một động từ; cách tập từ bước cuối.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-2/chia-thanh-buoc-nho/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-3/giup-vua-du",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Giúp vừa đủ, rồi giảm dần",
+   "mo_ta": "Khóa Tự lập từng bước, bài 3: năm mức hỗ trợ, chờ trước khi giúp, giảm dần hỗ trợ, khen việc tự làm.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-3/giup-vua-du/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-4/tu-cham-soc",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Tự chăm sóc: ăn, mặc, vệ sinh",
+   "mo_ta": "Khóa Tự lập từng bước, bài 4: tập một việc tự chăm sóc trong 7 ngày; đồ hỗ trợ đơn giản; an toàn khi tắm và uống thuốc.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-4/tu-cham-soc/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-5/an-toan-di-lai",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 5,
+   "tieu_de": "Bài 5: An toàn trong nhà và khi đi lại",
+   "mo_ta": "Khóa Tự lập từng bước, bài 5: rà soát nhà để giảm té ngã, thẻ thông tin khi đi, thói quen Trước – Trong – Sau.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-5/an-toan-di-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-6/noi-dieu-minh-can",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Nói điều mình cần, nói \"không\"",
+   "mo_ta": "Khóa Tự lập từng bước, bài 6: câu nhờ giúp ba phần, nói ",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-6/noi-dieu-minh-can/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-7/tien-va-di-cho",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Tiền và đi chợ",
+   "mo_ta": "Khóa Tự lập từng bước, bài 7: đi chợ có danh sách, đếm tiền, kiểm tiền thừa, giữ mã PIN và OTP, ghi thu chi.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-7/tien-va-di-cho/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-8/lich-hinh-anh",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Lịch hình ảnh, giữ thói quen",
+   "mo_ta": "Khóa Tự lập từng bước, bài 8: lịch hình ảnh buổi sáng, gắn việc mới sau việc đã quen, giữ thói quen 7 ngày.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-8/lich-hinh-anh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-9/quyen-va-ho-tro",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Quyền cơ bản và nơi tìm hỗ trợ",
+   "mo_ta": "Khóa Tự lập từng bước, bài 9: một số quyền trong Luật Người khuyết tật 2010, xác định mức độ khuyết tật ở xã, chuẩn bị đi hỏi hỗ trợ.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-9/quyen-va-ho-tro/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-lap-tung-buoc/tuan-10/buoc-tiep-theo",
+   "khoa": "tu-lap-tung-buoc",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Xem lại, chọn bước tiếp theo",
+   "mo_ta": "Khóa Tự lập từng bước, bài 10: so mức hỗ trợ trước và sau, chọn việc tiếp theo, làm tự đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/tu-lap-tung-buoc/tuan-10/buoc-tiep-theo/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-1/tu-tin-luyen-duoc",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Tự tin là kỹ năng luyện được",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 1: tự tin lớn lên qua từng lần làm được; tìm điểm mạnh có bằng chứng, tập tư thế và giọng nói.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-1/tu-tin-luyen-duoc/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-2/noi-ro-ranh-gioi",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Nói rõ, giữ ranh giới",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 2: ba cách đáp lời, câu ranh giới ba phần, nhắc lại khi bị ép, nói ",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-2/noi-ro-ranh-gioi/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-3/thoat-ra-keu-cuu",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Tin cảm giác, thoát ra và kêu cứu",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 3: tin cảm giác bất an, rời đi sớm, kêu cứu đúng cách, ba động tác thoát ra và luật tập an toàn.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-3/thoat-ra-keu-cuu/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-4/khi-bi-quay-roi",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Khi bị quấy rối ở nơi công cộng và chỗ làm",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 4: nhận ra quấy rối, bốn việc làm khi bị quấy rối, ghi lại để báo, bốn cách giúp khi thấy người khác bị quấy rối.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-4/khi-bi-quay-roi/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-5/di-lai-an-toan",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Đi lại an toàn",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 5: thói quen Trước – Trong – Sau mỗi chuyến đi, kiểm tra xe công nghệ, đi đêm, mật mã gọi đón.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-5/di-lai-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-6/an-toan-tren-mang",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 6,
+   "tieu_de": "Bài 6: An toàn trên mạng và ảnh riêng tư",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 6: cài đặt riêng tư, lừa tình qua mạng, bị dọa tung ảnh riêng tư: không trả tiền, giữ bằng chứng, báo, gỡ ảnh.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-6/an-toan-tren-mang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-7/quan-he-lanh-manh",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Mối quan hệ lành mạnh",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 7: dấu hiệu mối quan hệ lành mạnh và kiểm soát, bạo lực không phải lỗi của bạn, ai có thể giúp.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-7/quan-he-lanh-manh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-8/bay-viec-lam",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Bẫy việc làm và mua bán người",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 8: dấu hiệu lừa việc làm và mua bán người, sáu câu hỏi trước khi nhận việc xa, giữ giấy tờ gốc, gọi 111.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-8/bay-viec-lam/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-9/tien-cua-minh",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Tiền của mình",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 9: biết mình có bao nhiêu, quỹ dự phòng riêng, giữ giấy tờ và mật khẩu, không đứng tên vay hộ.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-9/tien-cua-minh/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "tu-tin-an-toan/tuan-10/ke-hoach-an-toan",
+   "khoa": "tu-tin-an-toan",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Kế hoạch an toàn của tôi",
+   "mo_ta": "Khóa Tự tin – an toàn, bài 10: kế hoạch an toàn một trang, ba người có thể nhờ, khi buồn lo kéo dài, tự đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/tu-tin-an-toan/tuan-10/ke-hoach-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-1/bat-dau-an-toan",
+   "khoa": "van-dong-an-toan",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Bắt đầu an toàn",
+   "mo_ta": "Khóa Vận động an toàn, bài 1: vì sao nên vận động khi sức yếu; phiếu Trước khi tập; đèn xanh – vàng – đỏ; tập thử 5 phút trên ghế.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-1/bat-dau-an-toan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-2/ngoi-it-lai",
+   "khoa": "van-dong-an-toan",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Ngồi ít lại, đứng dậy thường hơn",
+   "mo_ta": "Khóa Vận động an toàn, bài 2: ngồi lì ít lại; mỗi giờ đứng dậy một lần; gắn việc đứng dậy với việc hằng ngày; câu Nếu… thì….",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-2/ngoi-it-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-3/tho-va-khoi-dong",
+   "khoa": "van-dong-an-toan",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Thở chậm và khởi động nhẹ",
+   "mo_ta": "Khóa Vận động an toàn, bài 3: thở chậm trên ghế; không nín thở khi gắng sức; khởi động 5 phút trước khi tập, thả lỏng sau khi tập.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-3/tho-va-khoi-dong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-4/suc-chan",
+   "khoa": "van-dong-an-toan",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Sức chân: đứng lên, ngồi xuống",
+   "mo_ta": "Khóa Vận động an toàn, bài 4: đứng lên – ngồi xuống ghế 4 bước; nhón gót vịn ghế; ba mức; tự đo 30 giây để so mình với mình.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-4/suc-chan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-5/thang-bang",
+   "khoa": "van-dong-an-toan",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Thăng bằng có vịn ghế",
+   "mo_ta": "Khóa Vận động an toàn, bài 5: bốn bậc thăng bằng luôn vịn ghế; đi nối gót dọc bàn bếp; chỗ tập an toàn; tập từ 3 ngày mỗi tuần.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-5/thang-bang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-6/suc-tay",
+   "khoa": "van-dong-an-toan",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Sức tay và sức nắm",
+   "mo_ta": "Khóa Vận động an toàn, bài 6: sức tay và sức nắm bằng đồ trong nhà: co tay với chai nước, đẩy tường, bóp khăn cuộn.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-6/suc-tay/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-7/di-bo-tang-dan",
+   "khoa": "van-dong-an-toan",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Đi bộ an toàn, tăng dần",
+   "mo_ta": "Khóa Vận động an toàn, bài 7: phép thử nói chuyện; đi bộ ở mức vừa, tăng dần mỗi tuần; chia nhỏ trong ngày; đi bộ an toàn khi trời nóng.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-7/di-bo-tang-dan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-8/gian-co-khop",
+   "khoa": "van-dong-an-toan",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Giãn cơ, giữ khớp dễ cử động",
+   "mo_ta": "Khóa Vận động an toàn, bài 8: giãn cơ nhẹ sau khi đi bộ; với tay lên cao, duỗi chân, giãn bắp chân; xoay khớp; nên và không nên.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-8/gian-co-khop/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-9/phong-te-nga",
+   "khoa": "van-dong-an-toan",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Phòng té ngã, đứng dậy sau khi ngã",
+   "mo_ta": "Khóa Vận động an toàn, bài 9: ba cách giảm té ngã; sáu bước đứng dậy sau khi ngã; làm gì khi không dậy được; khi nào gọi 115.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-9/phong-te-nga/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "van-dong-an-toan/tuan-10/ke-hoach-tuan",
+   "khoa": "van-dong-an-toan",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Kế hoạch tuần của tôi",
+   "mo_ta": "Khóa Vận động an toàn, bài 10: viết lịch tuần đủ bốn loại vận động; đo lại 30 giây; khi nào giảm mức; giữ thói quen nhiều năm.",
+   "url": "https://daynentang.com/khoa-hoc/van-dong-an-toan/tuan-10/ke-hoach-tuan/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-1/1a-nhin-thay-moi-viec",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 1,
+   "tieu_de": "Nhìn thấy mọi việc",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 1A: bố mẹ liệt kê mọi việc nhà, cả phần làm và phần nghĩ, và ước số giờ mỗi người đang làm.",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-1/1a-nhin-thay-moi-viec/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-1/1b-san-viec-nha",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 1,
+   "tieu_de": "Săn việc nhà",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 1B: con đi ",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-1/1b-san-viec-nha/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-2/2a-chia-lai-cong-bang",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 2,
+   "tieu_de": "Chia lại cho công bằng",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 2A: bố mẹ chia lại việc theo ",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-2/2a-chia-lai-cong-bang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-2/2b-bang-viec-cua-con",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 2,
+   "tieu_de": "Bảng việc của con",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 2B: con chọn việc của mình theo tuổi, học việc qua bốn bước và tự đánh dấu bảng việc.",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-2/2b-bang-viec-cua-con/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-3/3a-day-con-lam-viec-nha",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 3,
+   "tieu_de": "Dạy con làm việc nhà",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 3A: bố mẹ thống nhất cách dạy con làm việc nhà: chấp nhận chưa hoàn hảo, khen cụ thể, không trả tiền cho việc chung.",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-3/3a-day-con-lam-viec-nha/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-3/3b-muoi-phut-don-nha",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 3,
+   "tieu_de": "Mười phút dọn nhà",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 3B: cả nhà dọn nhà 10 phút theo nhạc, mỗi người một khu hợp sức mình.",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-3/3b-muoi-phut-don-nha/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-4/4a-xem-lai-phan-cong",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 4,
+   "tieu_de": "Xem lại phân công",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 4A: bố mẹ xem lại phân công sau 3 tuần, xử lý khi một người quá tải và chấm phiếu cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-4/4a-xem-lai-phan-cong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "viec-nha-chia-deu/tuan-4/4b-ngay-cam-on-viec-nha",
+   "khoa": "viec-nha-chia-deu",
+   "tuan": 4,
+   "tieu_de": "Ngày cảm ơn việc nhà",
+   "mo_ta": "Khóa Việc nhà chia đều, bài 4B: cả nhà làm thẻ cảm ơn cho việc nhà của nhau và dán bảng ",
+   "url": "https://daynentang.com/khoa-hoc/viec-nha-chia-deu/tuan-4/4b-ngay-cam-on-viec-nha/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-1/hai-nguoi-mot-doi",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Hai người, một đội",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 1: bốn phần của đồng nuôi dạy, tìm điểm giống và khác về nuôi con, đứng cùng một phía.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-1/hai-nguoi-mot-doi/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-2/cam-on-va-dap-lai",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Cảm ơn và đáp lại nhau",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 2: đáp lại lời mời nhỏ của nhau và cảm ơn cụ thể mỗi ngày.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-2/cam-on-va-dap-lai/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-3/noi-khi-bat-dong",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 3,
+   "tieu_de": "Bài 3: Nói khi bất đồng",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 3: mở lời nhẹ khi bất đồng và luyện người nói – người nghe.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-4/khi-nong-gian",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Khi nóng giận: tạm dừng và hàn gắn",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 4: tín hiệu tạm dừng khi nóng giận, quay lại sau 20 phút, và câu hàn gắn.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-5/truoc-mat-con",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Trước mặt con",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 5: bất đồng trước mặt con: bàn riêng, không kéo con về phe, để con thấy bố mẹ làm lành.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-5/truoc-mat-con/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vo-chong-dong-long/tuan-6/hop-vo-chong",
+   "khoa": "vo-chong-dong-long",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Họp vợ chồng và giữ đều",
+   "mo_ta": "Khóa Vợ chồng đồng lòng, bài 6: họp vợ chồng 20 phút mỗi tuần, kế hoạch khi đi công tác, và đánh giá cuối khóa.",
+   "url": "https://daynentang.com/khoa-hoc/vo-chong-dong-long/tuan-6/hop-vo-chong/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-1/bac-thang-ky-nang",
+   "khoa": "vung-nghe",
+   "tuan": 1,
+   "tieu_de": "Bài 1: Nghề mình chọn và bậc thang kỹ năng",
+   "mo_ta": "Khóa Vững nghề, bài 1: chia nghề thành các kỹ năng nhỏ, xếp thành bậc thang, chọn một kỹ năng luyện tháng này với mức đạt đo được.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-1/bac-thang-ky-nang/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-2/hoc-tay-nghe",
+   "khoa": "vung-nghe",
+   "tuan": 2,
+   "tieu_de": "Bài 2: Học tay nghề: xem – làm cùng – tự làm – tự kiểm",
+   "mo_ta": "Khóa Vững nghề, bài 2: học kỹ năng tay theo bốn bước, luyện có chủ đích, ghi nhật ký luyện, biết lúc nào phải dừng để hỏi.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-2/hoc-tay-nghe/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-3/an-toan-truoc-het",
+   "khoa": "vung-nghe",
+   "tuan": 3,
+   "tieu_de": "Bài 3: An toàn trước hết",
+   "mo_ta": "Khóa Vững nghề, bài 3: năm câu hỏi trước việc mới, đồ bảo hộ, rà soát mối nguy, quyền dừng việc khi thấy rõ nguy hiểm.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-3/an-toan-truoc-het/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-4/lam-dung-lan-dau",
+   "khoa": "vung-nghe",
+   "tuan": 4,
+   "tieu_de": "Bài 4: Làm đúng ngay lần đầu",
+   "mo_ta": "Khóa Vững nghề, bài 4: hiểu yêu cầu trước khi làm, làm mẫu đầu, tự kiểm theo danh sách, giữ chỗ làm gọn theo 5S.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-4/lam-dung-lan-dau/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-5/chinh-truc-trong-nghe",
+   "khoa": "vung-nghe",
+   "tuan": 5,
+   "tieu_de": "Bài 5: Chính trực trong nghề",
+   "mo_ta": "Khóa Vững nghề, bài 5: đúng giờ, nói thật về việc mình làm, không làm dối, nhận lỗi bốn bước, khi bị bảo làm sai.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-5/chinh-truc-trong-nghe/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-6/hoi-bao-cao-gop-y",
+   "khoa": "vung-nghe",
+   "tuan": 6,
+   "tieu_de": "Bài 6: Hỏi, báo cáo, nhận góp ý",
+   "mo_ta": "Khóa Vững nghề, bài 6: hỏi có chuẩn bị, nhắc lại lệnh, báo cáo ba phần, nhận góp ý, khi bị xúc phạm hay quấy rối.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-6/hoi-bao-cao-gop-y/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-7/quyen-co-ban",
+   "khoa": "vung-nghe",
+   "tuan": 7,
+   "tieu_de": "Bài 7: Học nghề, thực tập, làm thêm: quyền cơ bản",
+   "mo_ta": "Khóa Vững nghề, bài 7: hỏi rõ trước khi nhận học nghề, tập nghề, làm thêm; không đặt cọc, không giao giấy tờ gốc; quy định cho người dưới 18 tuổi.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-7/quyen-co-ban/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-8/suc-khoe-nghe",
+   "khoa": "vung-nghe",
+   "tuan": 8,
+   "tieu_de": "Bài 8: Giữ sức khỏe khi làm nghề",
+   "mo_ta": "Khóa Vững nghề, bài 8: nâng vật đúng cách, đổi tư thế, bảo vệ mắt, tai, phổi, tay chân, ngủ đủ và vận động khi làm nghề.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-8/suc-khoe-nghe/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-9/dong-luong-dau-tien",
+   "khoa": "vung-nghe",
+   "tuan": 9,
+   "tieu_de": "Bài 9: Đồng lương đầu tiên",
+   "mo_ta": "Khóa Vững nghề, bài 9: đọc phiếu lương, ghi chi 7 ngày, chia lương theo 4 phần, tránh vay nặng lãi, nhận ra lừa đảo việc làm.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-9/dong-luong-dau-tien/",
+   "chua_day_thu": true
+  },
+  {
+   "id": "vung-nghe/tuan-10/ho-so-ky-nang",
+   "khoa": "vung-nghe",
+   "tuan": 10,
+   "tieu_de": "Bài 10: Hồ sơ kỹ năng và bước tiếp theo",
+   "mo_ta": "Khóa Vững nghề, bài 10: hồ sơ kỹ năng một trang, kể chuyện khi phỏng vấn, chứng chỉ kỹ năng nghề, kế hoạch khi quá tải.",
+   "url": "https://daynentang.com/khoa-hoc/vung-nghe/tuan-10/ho-so-ky-nang/",
+   "chua_day_thu": true
+  }
+ ]
+}

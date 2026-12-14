@@ -269,3 +269,31 @@ open(os.path.join(ROOT,'_headers'),'w').write('''/*
   X-Frame-Options: DENY
 ''')
 print(len(urls), 'pages')
+
+# ---------- lessons.json: danh sách bài cho app tre.daynentang.com gộp vào lộ trình (định dạng chung v1) ----------
+import json, re, html as _html
+def _lessons_json():
+    kh = os.path.join(ROOT, 'khoa-hoc'); out = []
+    for khoa in sorted(os.listdir(kh)):
+        d = os.path.join(kh, khoa)
+        if not os.path.isdir(d): continue
+        for tuan in sorted(os.listdir(d), key=lambda x: (len(x), x)):
+            m = re.fullmatch(r'tuan-(\d+)', tuan)
+            if not m: continue
+            for slug in sorted(os.listdir(os.path.join(d, tuan))):
+                f = os.path.join(d, tuan, slug, 'index.html')
+                if not os.path.isfile(f): continue
+                s = open(f, encoding='utf-8').read()
+                h1 = re.search(r'<h1>(.*?)</h1>', s, re.S); ds = re.search(r'<meta name="description" content="([^"]*)"', s)
+                b = dict(id=f'{khoa}/{tuan}/{slug}', khoa=khoa, tuan=int(m.group(1)),
+                         tieu_de=_html.unescape(re.sub('<[^>]+>', '', h1.group(1)).strip()) if h1 else slug,
+                         mo_ta=_html.unescape(ds.group(1)) if ds else '', url=f'{SITE}/khoa-hoc/{khoa}/{tuan}/{slug}/',
+                         chua_day_thu='Bản chưa dạy thử' in s)
+                mc = re.match(r'([tkg])(\d+)-', slug)
+                if khoa == 'gia-dinh-2-8' and mc:
+                    b['ma'] = mc.group(1).upper() + mc.group(2); b['mach'] = {'t': 'Thói quen', 'k': 'Khoa học', 'g': 'Giá trị'}[mc.group(1)]
+                out.append(b)
+    data = dict(phien_ban='v1', site='daynentang.com', giay_phep='CC BY-NC-SA 4.0', so_bai=len(out), bai=out)
+    json.dump(data, open(os.path.join(ROOT, 'lessons.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(len(out), 'bài trong lessons.json')
+_lessons_json()
