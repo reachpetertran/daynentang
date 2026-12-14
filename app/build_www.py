@@ -22,6 +22,11 @@ APP_NAME = "Dạy Nền Tảng"
 SKIP_DIRS = {"chia-se"}
 SKIP_FILES = {"_headers", "robots.txt", "sitemap.xml", "404.html"}
 
+# Giao diện Nền: trang riêng của app lấy đúng thuộc tính <html> và các file CSS như trang chủ website
+_HOME = (SRC / "index.html").read_text(encoding="utf-8")
+HTML_ATTRS = "".join(f' {k}="{v}"' for k, v in re.findall(r'(data-[a-z-]+)="([^"]*)"', re.search(r"<html[^>]*>", _HOME).group(0)))
+SHEETS = "\n".join(re.findall(r'<link rel="stylesheet" href="/assets/[^"]+">', _HOME))
+
 ICONS = {
     "home": '<path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/>',
     "book": '<path d="M4 5.5c2.5-1 5.5-1 8 .5 2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5zM12 6v13"/>',
@@ -155,13 +160,13 @@ def transform(text: str, rel: str) -> str:
 
 def page(title: str, body: str, lang="vi") -> str:
     return f"""<!doctype html>
-<html lang="{lang}">
+<html lang="{lang}"{HTML_ATTRS}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} – {APP_NAME}</title>
-<meta name="theme-color" content="#1b2a41">
-<link rel="stylesheet" href="/assets/style.css">
+<meta name="theme-color" content="#ffffff">
+{SHEETS}
 </head>
 <body>
 <header class="site-head"></header>
