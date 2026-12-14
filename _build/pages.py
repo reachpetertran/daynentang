@@ -1,12 +1,40 @@
 from common import page, HELP_BOX, PRINT_ROW
 
-# ---------------- Trang chủ ----------------
+# ---------------- Trang chủ (giao diện "Nền", 09/12/2026) ----------------
+from html import escape as _e
+U28 = '/khoa-hoc/gia-dinh-2-8/'
+NGON = [  # năm ngón = năm thói quen của khóa 2–8 (xem course.py); hình học ở nen_home.py
+ ('Ngón cái', 'Mình tự làm được', 'Tuần 1. Con tự làm một việc đã chọn.', U28 + 'tuan-1/t1-minh-tu-lam-duoc/'),
+ ('Ngón trỏ', 'Nhìn đích rồi đi', 'Tuần 3. Con tự đặt một mục tiêu nhỏ và tự kiểm.', U28 + 'tuan-3/t3-nhin-dich-roi-di/'),
+ ('Ngón giữa', 'Việc quan trọng làm trước', 'Tuần 5. Đá to vào hộp trước, giấy vụn sau.', U28 + 'tuan-5/t5-viec-quan-trong-lam-truoc/'),
+ ('Ngón áp út', 'Nghe – hiểu – cùng vui', 'Tuần 7. Nghe hết, nhắc lại ý người khác, rồi mới nói ý mình.', U28 + 'tuan-7/t7-gay-noi-chuyen/'),
+ ('Ngón út', 'Chăm cây của mình', 'Tuần 9. Ngủ, ăn, vận động, bình tĩnh: chăm cơ thể như chăm cây.', U28 + 'tuan-9/t9-cham-cay-cua-minh/'),
+]
+from nen_home import ban_tay, bia
+tay_html = ban_tay(NGON, 'Bàn tay nền tảng: bấm từng ngón để xem thói quen', 'Năm ngón tay là năm thói quen',
+                   'Bàn tay nền tảng của khóa Gia đình 2–8 tuổi. Bấm từng ngón tay.', 'Xem bài')
+
+KHOA = [  # tên, số tuần, mô tả, nhóm tuổi, màu, hình, link
+ ('Gia đình 2–8 tuổi: Bàn tay nền tảng', 16, '3 buổi mỗi tuần, 30 phút. Thói quen tự chủ, tư duy khám phá, giá trị tử tế bằng đồ có sẵn trong nhà. Trẻ không cần màn hình.', '2-8', 'sun', 'tay', U28),
+ ('Gia đình 0–2 tuổi – Giao và Đáp', 8, '5 phút mỗi ngày: đáp lại lời "giao" của em bé, đọc sách từ sớm, vận động, ngủ an toàn.', '0-2', 'coral', 'cham', '/khoa-hoc/gia-dinh-0-2/'),
+ ('Gia đình có con 10–14', 7, 'Thời gian riêng, lắng nghe để con muốn kể, điện thoại và mạng xã hội, áp lực bạn bè.', '10-14', 'plum', 'song', '/khoa-hoc/gia-dinh-10-14/'),
+ ('Giá trị nhà mình', 4, 'Chọn 3–5 giá trị, biến thành việc làm, đặt nội quy và họp gia đình 15 phút mỗi tuần.', 'ca-nha', 'coral', 'tim', '/khoa-hoc/gia-tri-nha-minh/'),
+ ('Tiền nhà mình', 6, 'Ghi thu chi, quỹ khẩn cấp, tránh tín dụng đen. Con học cần – muốn và hũ ba ngăn.', 'ca-nha 2-8', 'teal', 'xu', '/khoa-hoc/tien-nha-minh/'),
+ ('Việc nhà chia đều', 4, 'Nhìn thấy mọi việc nhà kể cả phần nghĩ, chia lại cho công bằng, dạy con làm việc theo tuổi.', 'ca-nha 2-8', 'sun', 'soc', '/khoa-hoc/viec-nha-chia-deu/'),
+ ('Vợ chồng đồng lòng', 6, 'Hai người một đội khi nuôi con, mở lời nhẹ khi bất đồng, tạm dừng khi giận, không kéo con vào.', 'ca-nha', 'plum', 'tim', '/khoa-hoc/vo-chong-dong-long/'),
+ ('Nhà gọn, nhà an toàn', 4, 'Rà soát an toàn từng phòng, phòng cháy và sạc xe điện, lịch bảo trì, sơ cứu bỏng.', 'ca-nha 0-2 2-8', 'grass', 'soc', '/khoa-hoc/nha-gon-nha-an-toan/'),
+ ('Gia đình và cộng đồng', 4, 'Ông bà và chuyện gia đình, mạng lưới giúp nhau, kế hoạch màn hình gia đình, cả nhà làm việc tốt.', 'ca-nha', 'teal', 'cham', '/khoa-hoc/gia-dinh-va-cong-dong/'),
+]
+khoa_html = ''.join(
+  f'<a class="khoa" href="{l}" data-tuoi="{t}"><span class="bia">{bia(h, m)}</span><span class="noi"><h3>{_e(n)}</h3><p>{_e(d)}</p>'
+  f'<span class="chan"><span class="tag">Đang thử nghiệm · đủ {w} tuần</span></span></span></a>'
+  for n,w,d,t,m,h,l in KHOA)
+
 page('/', 'Dạy Nền Tảng – nền tảng làm người, tự học miễn phí – daynentang.com',
  'Khóa học miễn phí, dựa trên bằng chứng, giúp gia đình và mỗi người tự học năng lực, đạo đức, tinh thần, thể chất.',
- '''
-<section class="hero">
+ f'''
+<section class="hero-nen band"><div class="rong">
   <div>
-    <p class="eyebrow">Tự học miễn phí</p>
     <h1>Nền tảng làm người, bắt đầu từ gia đình</h1>
     <p class="lead">daynentang.com giúp mỗi gia đình và mỗi người tự học bốn nền tảng: năng lực, đạo đức, tinh thần, thể chất.
     Mỗi bài dựa trên bằng chứng và dùng được ngay, kể cả khi không có tiền, không có thầy.</p>
@@ -16,80 +44,48 @@ page('/', 'Dạy Nền Tảng – nền tảng làm người, tự học miễn 
       <a class="btn warm" href="/can-giup-ngay/">Tôi cần giúp ngay</a>
     </div>
   </div>
-  <img src="/assets/logo/daynentang-logo.svg" alt="Logo Dạy Nền Tảng: núi, mặt trời và các con vật dưới dải băng chữ" width="400" height="428">
-</section>
+  {tay_html}
+</div></section>
 
-<h2>Mỗi khóa hứa hai điều</h2>
-<div class="two">
-  <div class="card"><h3>Giúp ngay</h3><p>Một kết quả thực tế bạn thấy được trong 1–2 tuần.</p></div>
-  <div class="card"><h3>Xây lâu dài</h3><p>Một cách nghĩ và một kỹ năng dùng được nhiều năm.</p></div>
-</div>
+<section class="band"><div class="rong">
+  <h2>Mỗi khóa hứa hai điều</h2>
+  <div class="hua">
+    <div class="card"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="32" fill="#fde3e9" stroke="#1f2a48" stroke-width="3"/><path d="M38 14 24 40h12l-4 18 16-28H36z" fill="#e8506e" stroke="#1f2a48" stroke-width="3" stroke-linejoin="round"/></svg>
+      <div><h3>Giúp ngay</h3><p>Một kết quả thực tế bạn thấy được trong 1–2 tuần.</p></div></div>
+    <div class="card"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="32" fill="#d3f2ec" stroke="#1f2a48" stroke-width="3"/><path d="M36 58V30M36 38c-10 0-14-8-14-14 8 0 14 4 14 14zM36 32c0-10 6-16 16-16 0 8-6 16-16 16z" fill="#12a08a" stroke="#1f2a48" stroke-width="3" stroke-linejoin="round"/></svg>
+      <div><h3>Xây lâu dài</h3><p>Một cách nghĩ và một kỹ năng dùng được nhiều năm.</p></div></div>
+  </div>
+</div></section>
 
-<h2>Khóa đang mở</h2>
-<a class="card" href="/khoa-hoc/gia-dinh-2-8/">
-  <span class="tag">Đang thử nghiệm · đủ 12 tuần</span>
-  <h3>Gia đình 2–8 tuổi: Bàn tay nền tảng</h3>
-  <p>12 tuần, 3 buổi mỗi tuần, 30 phút mỗi buổi. Bố mẹ dạy con thói quen tự chủ, tư duy khám phá và giá trị tử tế bằng đồ có sẵn trong nhà. Trẻ không cần màn hình.</p>
-</a>
-<a class="card" href="/khoa-hoc/gia-tri-nha-minh/">
-  <span class="tag">Đang thử nghiệm · đủ 4 tuần</span>
-  <h3>Giá trị nhà mình</h3>
-  <p>4 tuần, mỗi tuần 1 buổi bố mẹ và 1 buổi cả nhà. Chọn 3–5 giá trị, biến thành việc làm, đặt nội quy và họp gia đình 15 phút mỗi tuần.</p>
-</a>
-<a class="card" href="/khoa-hoc/tien-nha-minh/">
-  <span class="tag">Đang thử nghiệm · đủ 6 tuần</span>
-  <h3>Tiền nhà mình</h3>
-  <p>6 tuần: ghi thu chi, bảng tháng, quỹ khẩn cấp, tránh tín dụng đen, đi chợ có kế hoạch. Con học cần – muốn và hũ ba ngăn.</p>
-</a>
-<a class="card" href="/khoa-hoc/viec-nha-chia-deu/">
-  <span class="tag">Đang thử nghiệm · đủ 4 tuần</span>
-  <h3>Việc nhà chia đều</h3>
-  <p>4 tuần: nhìn thấy mọi việc nhà kể cả phần nghĩ, chia lại cho công bằng, dạy con làm việc theo tuổi, dọn nhà 10 phút mỗi ngày.</p>
-</a>
-<a class="card" href="/khoa-hoc/gia-dinh-0-2/">
-  <span class="tag">Đang thử nghiệm · đủ 8 tuần</span>
-  <h3>Gia đình 0–2 tuổi – Giao và Đáp</h3>
-  <p>8 tuần, 5 phút mỗi ngày: nhận ra và đáp lại lời "giao" của em bé, đọc sách từ sớm, vận động, ngủ an toàn, kế hoạch khi con khóc.</p>
-</a>
-<a class="card" href="/khoa-hoc/gia-dinh-10-14/">
-  <span class="tag">Đang thử nghiệm · đủ 7 tuần</span>
-  <h3>Gia đình có con 10–14</h3>
-  <p>7 tuần: thời gian riêng, lắng nghe để con muốn kể, thỏa thuận nhà mình, điện thoại và mạng xã hội, áp lực bạn bè, cảm xúc.</p>
-</a>
-<a class="card" href="/khoa-hoc/vo-chong-dong-long/">
-  <span class="tag">Đang thử nghiệm · đủ 6 tuần</span>
-  <h3>Vợ chồng đồng lòng</h3>
-  <p>6 tuần: hai người một đội khi nuôi con, cảm ơn nhau, mở lời nhẹ khi bất đồng, tạm dừng khi giận, không kéo con vào.</p>
-</a>
-<a class="card" href="/khoa-hoc/nha-gon-nha-an-toan/">
-  <span class="tag">Đang thử nghiệm · đủ 4 tuần</span>
-  <h3>Nhà gọn, nhà an toàn</h3>
-  <p>4 tuần: rà soát an toàn từng phòng, phòng cháy và sạc xe điện, nhà gọn và bữa ăn an toàn, lịch bảo trì, sơ cứu bỏng.</p>
-</a>
-<a class="card" href="/khoa-hoc/gia-dinh-va-cong-dong/">
-  <span class="tag">Đang thử nghiệm · đủ 4 tuần</span>
-  <h3>Gia đình và cộng đồng</h3>
-  <p>4 tuần: ông bà và chuyện gia đình, mạng lưới giúp nhau, kế hoạch màn hình gia đình, cả nhà làm việc tốt.</p>
-</a>
+<section class="band dai-khoa" id="khoa-hoc"><div class="rong">
+  <h2>Khóa đang mở cho gia đình</h2>
+  <div class="loc" role="group" aria-label="Lọc theo tuổi con" id="locKhoa" hidden>
+    <span class="small muted">Con nhà bạn:</span>
+    <button type="button" aria-pressed="true" data-loc="tat">Tất cả</button><button type="button" aria-pressed="false" data-loc="0-2">0–2 tuổi</button>
+    <button type="button" aria-pressed="false" data-loc="2-8">2–8 tuổi</button><button type="button" aria-pressed="false" data-loc="10-14">10–14 tuổi</button><button type="button" aria-pressed="false" data-loc="ca-nha">Cả nhà</button>
+  </div>
+  <div class="luoi" id="luoiKhoa">{khoa_html}</div>
+</div></section>
 
-<h2>Bốn trụ cột</h2>
-<div class="grid">
-  <div class="card"><h3>Năng lực</h3><p>Tự phục vụ, lập kế hoạch, ưu tiên, quản lý tiền và việc nhà.</p></div>
-  <div class="card"><h3>Đạo đức</h3><p>Trung thực, biết ơn, tử tế, trách nhiệm, tinh thần lao động.</p></div>
-  <div class="card"><h3>Tinh thần</h3><p>Gọi tên cảm xúc, thở ngắn, bình tĩnh khi giận, biết khi nào cần giúp.</p></div>
-  <div class="card"><h3>Thể chất</h3><p>Giấc ngủ, vận động, bữa cơm chung, an toàn trong nhà.</p></div>
-</div>
-
-<div class="box">
-  <h3>Cách chúng tôi làm</h3>
-  <p>Mỗi bài ghi nguồn và nhãn mức độ chắc chắn. Chúng tôi chỉ mượn ý tưởng từ chương trình có bản quyền và viết lại hoàn toàn.
-  Bài được gia đình người soạn dạy thử trước khi đăng. <a href="/gioi-thieu/">Đọc nguyên tắc</a>.</p>
-</div>
-''', current='/')
+<section class="band"><div class="rong">
+  <h2>Bốn trụ cột</h2>
+  <div class="tru">
+    <div class="card mau-T"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 16l3-8 4 5 3-9"/></svg></div><h3>Năng lực</h3><p>Tự phục vụ, lập kế hoạch, ưu tiên, quản lý tiền và việc nhà.</p></div>
+    <div class="card mau-G"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/></svg></div><h3>Đạo đức</h3><p>Trung thực, biết ơn, tử tế, trách nhiệm, tinh thần lao động.</p></div>
+    <div class="card mau-K"><div class="dau-tru"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div><h3>Tinh thần</h3><p>Gọi tên cảm xúc, thở ngắn, bình tĩnh khi giận, biết khi nào cần giúp.</p></div>
+    <div class="card mau-X"><div class="dau-tru"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v6M8 21l4-8 4 8M7 10h10"/></svg></div><h3>Thể chất</h3><p>Giấc ngủ, vận động, bữa cơm chung, an toàn trong nhà.</p></div>
+  </div>
+  <div class="box">
+    <h3>Cách chúng tôi làm</h3>
+    <p>Mỗi bài ghi nguồn và nhãn mức độ chắc chắn. Chúng tôi chỉ mượn ý tưởng từ chương trình có bản quyền và viết lại hoàn toàn.
+    Bài được gia đình người soạn dạy thử trước khi đăng. <a href="/gioi-thieu/">Đọc nguyên tắc</a>.</p>
+  </div>
+</div></section>
+''', current='/', full=True, scripts=('/assets/trang-chu.js',))
 
 # ---------------- Gia đình ----------------
 FAMILY = [
- ('G3','Gia đình 2–8 tuổi','Thói quen tự chủ, khám phá khoa học, giá trị tử tế qua 30 phút chơi.','12 tuần','/khoa-hoc/gia-dinh-2-8/',True),
+ ('G3','Gia đình 2–8 tuổi','Thói quen tự chủ, khám phá khoa học, giá trị tử tế qua 30 phút chơi.','20 tuần','/khoa-hoc/gia-dinh-2-8/',True),
  ('G1','Giá trị nhà mình','Cả nhà thống nhất 3–5 giá trị và nội quy; họp gia đình 15 phút mỗi tuần.','4 tuần','/khoa-hoc/gia-tri-nha-minh/',True),
  ('G6','Tiền nhà mình','Bảng thu chi tháng, quỹ khẩn cấp, dạy con làm – tiết kiệm – chi.','6 tuần','/khoa-hoc/tien-nha-minh/',True),
  ('G7','Việc nhà chia đều','Phân công việc nhà công bằng; bảng việc nhà theo tuổi cho con.','4 tuần','/khoa-hoc/viec-nha-chia-deu/',True),
@@ -234,6 +230,8 @@ Tài liệu của tổ chức khác thuộc quyền của họ; chúng tôi ch�
 <li>28/10/2026: Mở khóa Việc nhà chia đều (4 tuần, 8 bài, bản chưa dạy thử) kèm 18 hình và Bảng việc nhà.</li>
 <li>28/10/2026: Mở khóa Tiền nhà mình (6 tuần, 12 bài, bản chưa dạy thử) kèm 26 hình, Bảng thu chi và Hũ ba ngăn.</li>
 <li>28/10/2026: Mở khóa Giá trị nhà mình (4 tuần, 8 bài, bản chưa dạy thử) kèm 26 hình, Phiếu giá trị và Biên bản họp gia đình.</li>
+<li>10/12/2026: Thêm 4 tuần mở rộng thứ hai "Bàn tay quan sát" (tuần 17–20, bản chưa dạy thử) cho khóa Gia đình 2–8, kèm 12 hình.</li>
+<li>10/12/2026: Thêm 4 tuần mở rộng "Bàn tay đi xa" (tuần 13–16, bản chưa dạy thử) cho khóa Gia đình 2–8, kèm 12 hình.</li>
 <li>28/10/2026: Thêm bài tuần 9–12 (bản chưa dạy thử) kèm 36 hình; khóa Gia đình 2–8 đủ 12 tuần.</li>
 <li>28/10/2026: Thêm bài tuần 5–8 (bản chưa dạy thử) kèm 36 hình, có sơ đồ quy trình và sơ đồ nguyên lý; thêm 3 sơ đồ ở trang khóa học.</li>
 <li>28/10/2026: Thêm 36 hình minh họa tự vẽ cho 12 bài học (cùng giấy phép CC BY-NC-SA 4.0; nhân vật là con vật tự sáng tác, không dùng ảnh trẻ em).</li>
