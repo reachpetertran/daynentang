@@ -30,12 +30,19 @@ EXT2_WEEKS = [
  ('19','<a href="tuan-19/t19-tu-doc-lai-tu-sua/">Tự đọc lại, tự sửa</a>','<a href="tuan-19/k19-dat-nao-giu-nuoc/">Đất nào giữ nước cho cây?</a>','<a href="tuan-19/g19-vui-khi-ban-lam-duoc/">Vui khi bạn làm được</a>','7t: tự sửa trước khi nộp 3 lần; 3 lời khen cụ thể'),
  ('20','<a href="tuan-20/t20-con-lam-thay-giao/">Con làm thầy giáo</a>','<a href="tuan-20/k20-so-quan-sat-ke-gi/">Sổ quan sát kể gì?</a>','<a href="tuan-20/g20-mon-qua-khong-can-mua/">Món quà không cần mua, nhìn lại 20 tuần</a>','Nhìn lại sau 20 tuần'),
 ]
+EXT3_WEEKS = [
+ ('21','<a href="tuan-21/t21-binh-nuoc-cua-con/">Bình nước của con</a>','<a href="tuan-21/k21-nuoc-bay-di-dau/">Nước bay đi đâu?</a>','<a href="tuan-21/g21-gan-nuoc-co-nguoi-lon/">Gần nước luôn có người lớn</a>','7t: uống đủ 4 mốc ≥5/7 ngày; nói lại 3 luật nước. 2t: gọi "Mẹ ơi" khi thấy chậu nước'),
+ ('22','<a href="tuan-22/t22-mu-bong-ram-nuoc/">Mũ, bóng râm, nước</a>','<a href="tuan-22/k22-mau-nao-nong-hon/">Màu nào nóng hơn dưới nắng?</a>','<a href="tuan-22/g22-hoi-truoc-khi-muon/">Hỏi trước khi mượn</a>','7t: tự kiểm 3 thứ trước khi ra nắng 5 lần; hỏi mượn đúng cách 3 lần'),
+ ('23','<a href="tuan-23/t23-lich-he-cua-con/">Lịch hè của con</a>','<a href="tuan-23/k23-cau-giay/">Cầu giấy chở được bao nhiêu?</a>','<a href="tuan-23/g23-ket-thuc-va-bat-dau/">Kết thúc và bắt đầu</a>','7t: tự nói việc tiếp theo theo lịch hè; gọi tên 2 cảm xúc khi chia tay lớp'),
+ ('24','<a href="tuan-24/t24-giu-gio-ngu-mua-he/">Giữ giờ ngủ mùa hè</a>','<a href="tuan-24/k24-mai-che-cho-vien-da/">Mái che cho khối đá</a>','<a href="tuan-24/g24-nhin-lai-24-tuan/">Nhìn lại 24 tuần, chào hè</a>','Nhìn lại sau 24 tuần'),
+]
 rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in WEEKS)
 ext_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT_WEEKS)
 ext2_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT2_WEEKS)
+ext3_rows = ''.join(f'<tr><td>{w}</td><td>{t}</td><td>{k}</td><td>{g}</td><td>{m}</td></tr>' for w,t,k,g,m in EXT3_WEEKS)
 
 page(BASE, 'Gia đình 2–8 tuổi: Bàn tay nền tảng',
- 'Khóa 12 tuần (thêm 8 tuần mở rộng) miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
+ 'Khóa 12 tuần (thêm 12 tuần mở rộng) miễn phí cho bố mẹ: dạy con 2–8 tuổi thói quen tự chủ, khám phá khoa học và giá trị tử tế bằng đồ có sẵn trong nhà.',
 f'''
 <p class="eyebrow">Gia đình · Khóa G3 · Đang thử nghiệm</p>
 <h1>Gia đình 2–8 tuổi: Bàn tay nền tảng</h1>
@@ -45,9 +52,9 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <tbody>
 <tr><th>Dành cho</th><td>Bố mẹ, ông bà, người chăm sóc trẻ 2–8 tuổi</td></tr>
-<tr><th>Thời lượng</th><td>12 tuần chính + 8 tuần mở rộng, mỗi tuần 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
+<tr><th>Thời lượng</th><td>12 tuần chính + 12 tuần mở rộng, mỗi tuần 3 buổi × 30 phút. Bố mẹ chuẩn bị khoảng 30 phút mỗi tuần</td></tr>
 <tr><th>Cần có</th><td>Đồ có sẵn trong nhà, giấy, bút sáp to. Trẻ không cần màn hình</td></tr>
-<tr><th>Tình trạng</th><td>Đủ 20 tuần (tuần 2–20 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
+<tr><th>Tình trạng</th><td>Đủ 24 tuần (tuần 2–24 là bản chưa dạy thử, sẽ sửa theo nhật ký dạy thật)</td></tr>
 </tbody></table></div>
 
 <div class="two">
@@ -85,6 +92,11 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <div class="table-wrap"><table>
 <thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
 <tbody>{ext2_rows}</tbody></table></div>
+<h3>Mở rộng 4 tuần: Bàn tay mùa hè (tuần 21–24)</h3>
+<p>Những tuần cuối năm học, khi trời bắt đầu nóng: bình nước, luật nước an toàn, che nắng, giờ ngủ, lịch hè và chia tay lớp học. Hai bài khoa học dùng khối đá để thấy sức nóng của nắng.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tuần</th><th>T – Thói quen</th><th>K – Khoa học</th><th>G – Giá trị</th><th>Mục tiêu đo được</th></tr></thead>
+<tbody>{ext3_rows}</tbody></table></div>
 <p class="small muted">7t = con khoảng 7 tuổi; 2t = con khoảng 2 tuổi. Điều chỉnh theo tuổi con nhà bạn.</p>
 
 <h2>Một buổi 30 phút</h2>
@@ -101,7 +113,7 @@ thói quen tự chủ, tư duy khám phá và giá trị tử tế. Đồng th�
 <p>Gặp khó khăn hay nghĩ ra cách hay? <a href="/chia-se/?bai=chung#gui">Chia sẻ</a> ẩn danh hoặc công khai. Chia sẻ của các gia đình giúp chúng tôi sửa bài sát thực tế hơn.</p>
 
 <h2>Theo dõi tiến bộ</h2>
-<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12 (và tuần 16, 20 nếu làm phần mở rộng): 0 = chưa, 1 = cần nhắc, 2 = tự làm.
+<p>Chấm <a href="/cong-cu/bang-quan-sat/">bảng quan sát</a> ở tuần 0, 6 và 12 (và tuần 16, 20, 24 nếu làm phần mở rộng): 0 = chưa, 1 = cần nhắc, 2 = tự làm.
 Ghi thêm số lần bố mẹ khen cụ thể và số lần la mắng trong 3 ngày. Đây là cách tự theo dõi, không phải bài kiểm tra.</p>
 
 <h2>Căn cứ phương pháp</h2>
