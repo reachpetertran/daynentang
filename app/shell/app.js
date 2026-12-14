@@ -211,7 +211,7 @@
   // ---------- Dấu ✓ cạnh link tới bài, truyện đã xong ----------
   [].forEach.call(document.querySelectorAll('main a[href]'), function (x) {
     if (x.closest('.app-tools,.app-continue,.app-course,.app-list,.app-crumb,.app-progress')) return;
-    var p = x.pathname.replace(/index\.html$/, '');
+    var p = (x.pathname || new URL(x.getAttribute('href'), location.href).pathname).replace(/index\.html$/, '');
     if (st.done[p] && p !== path) { var t = x.querySelector('h3,strong') || x; t.insertAdjacentHTML('beforeend', ' <span class="app-tick" aria-label="✓">✓</span>'); }
   });
 })();
